@@ -65,6 +65,18 @@ One signature move per page, carried through every section. Two compete; zero is
 
 Build with `references/taste-rules.md` and the project's tokens, then go through the "Distinctiveness" section of `references/anti-slop.md` on the rendered page. If the page fails it, push the signature move further instead of adding decoration.
 
+### 5. The spectacle pass (before you call it done)
+
+A landing can be correct, distinctive and still polite. Polite looks like the brand's best photo framed full-bleed with a thin white headline laid over it, a giant word in a light weight that never becomes the image, or a strong idea built at half the size it wants. Before the last review round, make the fold the screen someone would screenshot and send to a friend. Name that moment in one sentence; if you cannot, the page is not there yet.
+
+Get at least two of these four into the fold:
+- **Scale**: the headline or one key word at 160-280px on desktop (64px and up at 390), or an image that fills the fold and bleeds off its edges. A light weight at that size only counts when the word itself is the image.
+- **Depth**: something stands in front of the type. Cut the subject out of the brand's own photo (`scripts/backdrop.py`) and stand it over a giant word, overlapping the letters; or set the product window over the headline. Layers make a poster; a photo behind text makes a banner.
+- **Colour with conviction**: one saturated field taken from the brand (its logo, its photos, its world) fills the fold. A grey photograph or a pale neutral is not a colour decision.
+- **One moment of motion**: one short scene that plays once (the stamp coming down, the lunge landing, the counter running), with `prefers-reduced-motion` respected. Fades on scroll do not count.
+
+Then push the signature move one notch past where it feels safe: double the scale, take the colour full-bleed, let the cut-out break out of its frame and over the next section. Strong real assets (people, objects, archive photographs) are the reason to go big, not a reason to frame them politely. Elegance still rules: one bold decision at full strength, refined type, restraint around it. Walls of heavy caps, stacked effects or red-pen annotations are loud, not spectacular.
+
 ## Directions
 
 | Direction | The bet | Look at (find_refs) |

@@ -57,6 +57,7 @@ The fix is not another style. It is real material: the product rendered at full 
 - [ ] Nothing fades in on scroll just to fade in. Content is readable without waiting.
 
 ## Distinctiveness (landing pages)
+- [ ] Spectacle: would someone screenshot the fold and send it to a friend? Name the moment in one sentence. If the fold is the brand's photo with a headline laid over it, or the idea is built at half the size it wants, the page is polite: run the spectacle pass in `landing-concepts.md` (scale, depth, colour, motion: two of the four in the fold).
 - [ ] Swap test: put a competitor's logo on the page. If it still works, the page has no idea of its own. Push the signature move.
 - [ ] The fold makes one bet you can say in a sentence ("the headline is an audited document"), and it comes from the product or its customers, not from a trend.
 - [ ] One signature move, visible in the hero and carried into at least two sections below. Not a hero idea followed by a generic SaaS page.

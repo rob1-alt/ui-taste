@@ -36,6 +36,9 @@ def main() -> None:
     if len(sys.argv) < 3:
         sys.exit(__doc__)
     kind, query = sys.argv[1].lower(), " ".join(sys.argv[2:])
+    if Path.cwd().resolve().is_relative_to(HERE.parent):
+        sys.exit("Run this from the project you are building (it writes ui-taste-brief.md and refs.png there), "
+                 f"calling it by its full path: python3 {HERE / 'start.py'} {kind} \"...\"")
     out = []
     out.append(f"# ui taste, start: {kind}\n")
     out.append(f"Skill folder: {HERE.parent}  (scripts: {HERE})\n")
@@ -58,7 +61,11 @@ def main() -> None:
 
     out.append(section(REF / "taste-rules.md", "4. Type", "1. One idea") if kind in MARKETING else "")
     out.append((REF / "anti-slop.md").read_text())
-    print("\n".join(x for x in out if x))
+    # The rules and checklist run to 25-30 KB: too long for one tool output, so they go to a file
+    # read once, next to refs.png. Only the references are printed.
+    brief = Path.cwd() / "ui-taste-brief.md"
+    brief.write_text("\n".join(x for x in out if x))
+    print(f"# ui taste, start: {kind}\n\nRules and review checklist for this page: {brief}")
 
     sheet = Path.cwd() / "refs.png"
     q = query if kind == "other" else f"{kind} {query}"
@@ -68,10 +75,15 @@ def main() -> None:
     print(r.stdout.strip() or r.stderr.strip())
     print(
         "\n# Next\n"
-        f"1. Open {sheet} (one Read). Write one line per reference on what it does that a default page does not.\n"
+        f"1. Open {brief} and {sheet} together (one message, two Reads). Write one line per reference on what it does "
+        "that a default page does not.\n"
+        + ("   These references match the product's words. Once you pick a direction, search by it "
+           f"(python3 {HERE / 'find_refs.py'} \"<direction>\" --sheet {sheet}): the best reference is often from another "
+           "industry.\n" if kind in MARKETING else "") +
         "2. Decide the concept and the signature move, then write the whole page in one Write.\n"
         f"3. python3 {HERE / 'shot.py'} <your page> --ref <the reference id you leaned on>, open review.png, "
-        "fix everything it shows in one pass, shoot once more. Two rounds are usually enough."
+        "fix everything it shows in one pass, shoot once more. Two rounds are usually enough"
+        + ("; before the last one, run the spectacle pass (landing-concepts.md, step 5)." if kind in MARKETING else ".")
     )
 
 

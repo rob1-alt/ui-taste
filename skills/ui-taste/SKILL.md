@@ -11,15 +11,15 @@ References are evidence for a decision, never a template. Never copy a brand's l
 
 ## Workflow
 
-**Start with one call** (from this skill's folder, or with its full path):
+**Start with one call** (from your project folder; `<skill>` is this skill's folder):
 
 ```bash
-python3 scripts/start.py landing "<the product and the brief, in a few words>"     # or pricing, dashboard, other
+python3 <skill>/scripts/start.py landing "<the product and the brief, in a few words>"     # or pricing, dashboard, other
 ```
 
-It prints the rules for that kind of page, the review checklist and the three closest library screens with their measured tokens, and writes `refs.png` with those screens side by side. Open `refs.png` (one Read) and do not reopen the reference files it already printed. Then the shortest good path is: decide the concept, write the whole page in one Write, `shot.py`, open `review.png`, fix everything in one pass, shoot once more.
+It writes `ui-taste-brief.md` (the rules for that kind of page and the review checklist) and `refs.png` (the closest library screens side by side), and prints the references with their measured tokens. Open `ui-taste-brief.md` and `refs.png` together (one message, two Reads) and do not reopen the reference files the brief already holds. For a landing, the brief's references match the product's words; search again by the direction you choose (`find_refs.py "<direction>" --sheet refs.png`), since the best reference is often from another industry. Then the shortest good path is: decide the concept, write the whole page in one Write, `shot.py`, open `review.png`, fix everything in one pass, shoot once more.
 
-Work in few steps: every tool call you can make independently goes in the same message (read the two or three reference files you need together, run `find_refs.py --sheet` once rather than opening each screenshot, open `review.png` rather than each shot). Run commands with paths relative to this skill's folder, one command per call, without shell variables or `cd … &&` chains.
+Work in few steps: every tool call you can make independently goes in the same message (read the two or three reference files you need together, run `find_refs.py --sheet` once rather than opening each screenshot, open `review.png` rather than each shot). Run every command from the project you are building in (that is where `refs.png`, `review.png` and the shots are written), calling the scripts by their full path in this skill's folder: one command per call, without shell variables or `cd … &&` chains. Never write project files into the skill's folder.
 
 ### 1. Inspect the project first
 
@@ -35,10 +35,10 @@ The project's system wins over any reference. If there is no system at all, or i
 Search the library when outside evidence can settle a specific question: how dense a pricing table should be, how a changelog entry is laid out, what a dark hero needs to stay readable, how a docs sidebar groups pages.
 
 ```bash
-python3 scripts/find_refs.py "pricing page with comparison table" --sheet refs.png
-python3 scripts/find_refs.py "changelog" --platform both
-python3 scripts/find_refs.py "dark landing hero" --limit 2
-python3 scripts/find_refs.py --list          # what the library covers
+python3 <skill>/scripts/find_refs.py "pricing page with comparison table" --sheet refs.png
+python3 <skill>/scripts/find_refs.py "changelog" --platform both
+python3 <skill>/scripts/find_refs.py "dark landing hero" --limit 2
+python3 <skill>/scripts/find_refs.py --list          # what the library covers
 ```
 
 Each result gives the screenshot paths, and `--sheet refs.png` puts the tops of all results side by side in one image: open that with the Read tool (look, do not guess). Each result also gives the patterns, why the screen is in the library, and the tokens measured on the live page (fonts, h1/h2/body sizes, line heights, background and text colours, button radius, height and padding, content width).
@@ -73,14 +73,15 @@ Photos, artworks, illustrations and 3D belong to the client: never generate or f
 Render the screen and look at it. This step is not optional and is where most of the quality comes from:
 
 ```bash
-python3 scripts/shot.py index.html --ref <the library id you leaned on>     # or a dev-server URL
+python3 <skill>/scripts/shot.py index.html --ref <the library id you leaned on>     # or a dev-server URL
 ```
 
 It writes `review.png`, one image with your fold beside the reference's fold at the same scale, then your whole page at 1440 and at 390. Open that one file with the Read tool; the full-size shots sit next to it if a detail needs a closer look. If Playwright is missing, install it (`pip install playwright pillow && python3 -m playwright install chromium`); only if that is impossible say plainly that the page was not reviewed.
 
-Then two passes, and at least one round of changes:
+Then these passes, and at least one round of changes:
 1. **The bar.** Look at the side-by-side. If a designer had to pick one of the two folds, would they pick yours? If not, name what the reference does that yours does not (the headline is twice as big, the image takes the fold, one colour is used with conviction, the product is real and dense) and change the page. A tidy page that loses the side-by-side is not done.
 2. **The checklist.** Go through `references/anti-slop.md` and fix every item that applies.
+3. **The spectacle (landings and marketing pages).** Distinctive is not enough: the fold must be a screen someone would screenshot. Run the spectacle pass in `references/landing-concepts.md` (scale, depth with a cut-out in front of the type, a colour field, one moment of motion: two of the four), and push the signature move one notch past safe before the last round.
 
 Make every change one review calls for in one pass (one Write of the file, or one edit script), then shoot again. Two rounds are usually enough. Report what you saw, what you changed, and the final side-by-side.
 

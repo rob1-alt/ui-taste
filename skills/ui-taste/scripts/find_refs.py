@@ -55,8 +55,30 @@ SYNONYMS = {
 }
 
 
+# Words every brief contains: they matched Asana and Config for "AI-powered automated pentesting".
+STOP = {"ai", "ai-powered", "powered", "automated", "automation", "platform", "app", "tool", "tools", "software",
+        "teams", "team", "for", "the", "and", "with", "your", "our", "new", "best", "modern", "simple", "saas",
+        "startup", "company", "product", "products", "solution", "solutions", "online", "agent", "agents"}
+
+# A domain word in the brief also searches the words the library notes use for that domain.
+DOMAINS = {
+    "security": ["pentest", "pentesting", "penetration", "cybersecurity", "cyber", "vulnerability", "vulnerabilities",
+                 "appsec", "infosec", "exploit", "secrets", "vpn", "privacy", "encryption", "soc", "threat"],
+    "finance": ["fintech", "bank", "banking", "payments", "payment", "invoicing", "invoice", "accounting", "treasury"],
+    "health": ["healthcare", "medical", "clinic", "patients", "biotech", "pharma"],
+    "legal": ["law", "lawyers", "contracts", "compliance"],
+}
+
+
 def tokens(text: str) -> list[str]:
     return [t for t in re.split(r"[^a-z0-9#.+-]+", text.lower()) if len(t) > 1]
+
+
+def expand(query: str) -> str:
+    """Add each domain's name when the brief uses one of its words ("pentest" also searches "security")."""
+    q = query.lower()
+    extra = [d for d, words in DOMAINS.items() if not has(q, d) and any(has(q, w) for w in words)]
+    return " ".join([query, *extra])
 
 
 def haystack(item: dict) -> str:
@@ -77,7 +99,7 @@ def has(q: str, phrase: str) -> bool:
 
 
 def score(item: dict, query: str) -> float:
-    q = query.lower()
+    q = expand(query).lower()
     s = 0.0
     for typ, words in SYNONYMS.items():
         if item["type"] == typ and any(has(q, w) for w in words):
@@ -89,7 +111,7 @@ def score(item: dict, query: str) -> float:
         if has(q, plain) or has(q, tag) or (plain.endswith("s") and has(q, plain[:-1])):
             s += 6
     hay = haystack(item)
-    for word in set(tokens(q)):
+    for word in set(tokens(q)) - STOP:
         if word in hay:
             s += 1.5 if len(word) > 3 else 0.5
     # A dark or light request matches the measured background.
