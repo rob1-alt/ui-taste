@@ -16325,5 +16325,96 @@
    "photographer"
   ],
   "note": "A photographer shows one book in yellow, then a yellow map dotted with the places of his 50 walking days and a long project text: one project presented through its method."
+ },
+ {
+  "site": "Netcraft Solutions",
+  "type": "landing",
+  "url": "https://netcraft.solutions",
+  "tags": [
+   "two-color",
+   "blue",
+   "cream",
+   "grid-lines",
+   "monospace",
+   "b2b",
+   "security",
+   "brutalist",
+   "client-logos"
+  ],
+  "note": "Two colours only, royal blue and cream, and every section drawn as cells of one visible grid: the services, the client logos and the \"why us\" block all sit in ruled boxes. Stacked horizontal stripes stand in for imagery, so a cybersecurity firm gets a look without stock photos of padlocks."
+ },
+ {
+  "site": "Opera Neon",
+  "type": "landing",
+  "url": "https://www.operaneon.com",
+  "tags": [
+   "dark",
+   "product",
+   "browser",
+   "ai",
+   "crosshair-marks",
+   "floating-labels",
+   "video"
+  ],
+  "note": "An AI browser shown as one screenshot with its features pinned around it as small coloured labels (deep research, long memory, scheduled tasks), on a dark grain background ruled by crosshair marks at the grid corners. The feature list is the hero, not a section under it."
+ },
+ {
+  "site": "Shapes by Hydro",
+  "type": "landing",
+  "url": "https://www.shapesbyhydro.com/en",
+  "tags": [
+   "editorial",
+   "brand-magazine",
+   "light",
+   "monospace",
+   "metadata",
+   "article-grid",
+   "industry"
+  ],
+  "note": "An aluminium producer's site as a design magazine: lead article with a big photo, then cards with category, author and date in small mono caps. The brand earns attention with stories about objects made from its metal instead of a product page."
+ },
+ {
+  "site": "SLOWRAT",
+  "type": "landing",
+  "url": "https://slowrat.com",
+  "tags": [
+   "studio",
+   "work-list",
+   "outcome-captions",
+   "serif",
+   "beige",
+   "case-studies",
+   "languages"
+  ],
+  "note": "Each project opens with one sentence on what changed for the client (\"a cybersecurity firm that went from blending in to winning enterprise clients\") above its images. The work list reads as results, not as thumbnails; the language switch sits in small pill buttons beside the intro."
+ },
+ {
+  "site": "Teri Sanders",
+  "type": "landing",
+  "url": "https://teriksandersstudio.com",
+  "tags": [
+   "personal",
+   "artist",
+   "painter",
+   "image-strip",
+   "huge-name",
+   "statement",
+   "brown"
+  ],
+  "note": "A painter's site that opens on a strip of painting thumbnails at different heights, then the name set huge across the page and a long statement in large type on brown. The work comes first and small; the name and the voice carry the scale."
+ },
+ {
+  "site": "The Black Dial",
+  "type": "landing",
+  "url": "http://theblackdial.com",
+  "tags": [
+   "photography",
+   "dark",
+   "archive-grid",
+   "count",
+   "index-as-page",
+   "categories"
+  ],
+  "note": "A product photographer's whole archive as one dense grid of 112 small thumbnails on black, with three category words and the image count at the bottom. No hero, no featured project: volume is the argument."
  }
 ]

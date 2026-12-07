@@ -69218,6 +69218,141 @@
     }
   },
   {
+    "id": "netcraft-solutions-landing",
+    "site": "Netcraft Solutions",
+    "url": "https://netcraft.solutions",
+    "type": "landing",
+    "tags": [
+      "two-color",
+      "blue",
+      "cream",
+      "grid-lines",
+      "monospace",
+      "b2b",
+      "security",
+      "brutalist",
+      "client-logos"
+    ],
+    "note": "Two colours only, royal blue and cream, and every section drawn as cells of one visible grid: the services, the client logos and the \"why us\" block all sit in ruled boxes. Stacked horizontal stripes stand in for imagery, so a cybersecurity firm gets a look without stock photos of padlocks.",
+    "captured": "2026-12-07",
+    "screens": {
+      "desktop": {
+        "file": "screens/netcraft-solutions-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/netcraft-solutions-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Netcraft Solutions / Cybersecurity & Network Architecture That Outsmarts Complexity",
+      "fonts": [
+        "Modern Gothic Mono Regular",
+        "Modern Gothic Regular",
+        "sans-serif"
+      ],
+      "type": {
+        "h1": {
+          "font": "Modern Gothic Regular",
+          "size": 48,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.96px",
+          "color": "rgb(252, 255, 218)"
+        },
+        "h2": {
+          "font": "Modern Gothic Regular",
+          "size": 48,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.96px",
+          "color": "rgb(20, 63, 153)"
+        },
+        "h3": {
+          "font": "Modern Gothic Medium",
+          "size": 29,
+          "weight": "500",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.288px",
+          "color": "rgb(252, 255, 218)"
+        },
+        "body": {
+          "font": "Modern Gothic Bold",
+          "size": 13,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(20, 63, 153)"
+        }
+      },
+      "colors": {
+        "background": "#1a1f47",
+        "surfaces": [
+          "#1a1f47",
+          "#143f99",
+          "#fcffda",
+          "#ff594a",
+          "#efefef"
+        ],
+        "text": [
+          "#fcffda",
+          "#143f99",
+          "#6170bb"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "BOOK A CONSULTATION",
+          "bg": "#ff594a",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 29,
+          "paddingX": 10,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "BOOK A CONSULTATION",
+          "bg": "#ff594a",
+          "color": "#000000",
+          "radius": "0px",
+          "height": 29,
+          "paddingX": 10,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "BOOK A CONSULTATION",
+          "bg": "#143f99",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 29,
+          "paddingX": 10,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "BOOK A CONSULTATION",
+          "bg": "#ff594a",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 30,
+          "paddingX": 10,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 960
+    }
+  },
+  {
     "id": "netlify-landing",
     "site": "Netlify",
     "url": "https://www.netlify.com",
@@ -73460,6 +73595,159 @@
       },
       "buttons": [],
       "contentWidth": 1140
+    }
+  },
+  {
+    "id": "opera-neon-landing",
+    "site": "Opera Neon",
+    "url": "https://www.operaneon.com",
+    "type": "landing",
+    "tags": [
+      "dark",
+      "product",
+      "browser",
+      "ai",
+      "crosshair-marks",
+      "floating-labels",
+      "video"
+    ],
+    "note": "An AI browser shown as one screenshot with its features pinned around it as small coloured labels (deep research, long memory, scheduled tasks), on a dark grain background ruled by crosshair marks at the grid corners. The feature list is the hero, not a section under it.",
+    "captured": "2026-12-07",
+    "screens": {
+      "desktop": {
+        "file": "screens/opera-neon-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/opera-neon-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Opera Neon. This browser is built to act. | Opera Neon",
+      "fonts": [
+        "Funktional Grotesk",
+        "Fragment Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Funktional Grotesk",
+          "size": 64,
+          "weight": "400",
+          "lineHeight": 0.9,
+          "letterSpacing": "-1.6px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Funktional Grotesk",
+          "size": 64,
+          "weight": "400",
+          "lineHeight": 0.9,
+          "letterSpacing": "-2.56px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": {
+          "font": "Funktional Grotesk",
+          "size": 32,
+          "weight": "400",
+          "lineHeight": 0.9,
+          "letterSpacing": "-0.8px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Fragment Mono",
+          "size": 14,
+          "weight": "400",
+          "lineHeight": 1,
+          "letterSpacing": "-0.35px",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#393732",
+        "surfaces": [
+          "#2d2b26",
+          "#3a3733",
+          "#ea591a",
+          "#1b1a18",
+          "#ffffff"
+        ],
+        "text": [
+          "#ffffff",
+          "#1b1a18"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "",
+          "bg": "#1b1a18",
+          "color": "#ffffff",
+          "radius": "15984px",
+          "height": 34,
+          "paddingX": 0,
+          "font": "Funktional Grotesk",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Opera Neon",
+          "bg": "#1b1a18",
+          "color": "#ffffff",
+          "radius": "15984px",
+          "height": 34,
+          "paddingX": 12,
+          "font": "Funktional Grotesk",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Menu",
+          "bg": "#1b1a18",
+          "color": "#ffffff",
+          "radius": "15984px",
+          "height": 34,
+          "paddingX": 12,
+          "font": "Funktional Grotesk",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Get Opera Neon",
+          "bg": "#ea591a",
+          "color": "#1b1a18",
+          "radius": "15984px",
+          "height": 34,
+          "paddingX": 12,
+          "font": "Funktional Grotesk",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Play",
+          "bg": "#ffffff",
+          "color": "#1b1a18",
+          "radius": "15984px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "Funktional Grotesk",
+          "size": 14,
+          "weight": "400"
+        },
+        {
+          "label": "Take survey",
+          "bg": "#ea591a",
+          "color": "#1b1a18",
+          "radius": "15984px",
+          "height": 34,
+          "paddingX": 12,
+          "font": "Funktional Grotesk",
+          "size": 16,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1440
     }
   },
   {
@@ -88874,6 +89162,87 @@
     }
   },
   {
+    "id": "shapes-by-hydro-landing",
+    "site": "Shapes by Hydro",
+    "url": "https://www.shapesbyhydro.com/en",
+    "type": "landing",
+    "tags": [
+      "editorial",
+      "brand-magazine",
+      "light",
+      "monospace",
+      "metadata",
+      "article-grid",
+      "industry"
+    ],
+    "note": "An aluminium producer's site as a design magazine: lead article with a big photo, then cards with category, author and date in small mono caps. The brand earns attention with stories about objects made from its metal instead of a product page.",
+    "captured": "2026-12-07",
+    "screens": {
+      "desktop": {
+        "file": "screens/shapes-by-hydro-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/shapes-by-hydro-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Shapes by Hydro",
+      "fonts": [
+        "Shapes Gerhard",
+        "Shapes Bureau Sans"
+      ],
+      "type": {
+        "h1": {
+          "font": "Shapes Bureau Sans",
+          "size": 36,
+          "weight": "600",
+          "lineHeight": 0.95,
+          "letterSpacing": "-1.8px",
+          "color": "rgb(39, 36, 34)"
+        },
+        "h2": {
+          "font": "Shapes Gerhard",
+          "size": 13,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(39, 36, 34)"
+        },
+        "h3": {
+          "font": "Shapes Bureau Sans",
+          "size": 24,
+          "weight": "600",
+          "lineHeight": 1,
+          "letterSpacing": "-0.72px",
+          "color": "rgb(39, 36, 34)"
+        },
+        "body": {
+          "font": "Shapes Gerhard",
+          "size": 13,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(39, 36, 34)"
+        }
+      },
+      "colors": {
+        "background": "#d8d6d1",
+        "surfaces": [
+          "#ecebe8"
+        ],
+        "text": [
+          "#272422"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1440
+    }
+  },
+  {
     "id": "shed-landing",
     "site": "Shed",
     "url": "https://shed.design",
@@ -90557,6 +90926,137 @@
           "radius": "100px",
           "height": 35,
           "paddingX": 16,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "slowrat-landing",
+    "site": "SLOWRAT",
+    "url": "https://slowrat.com",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "work-list",
+      "outcome-captions",
+      "serif",
+      "beige",
+      "case-studies",
+      "languages"
+    ],
+    "note": "Each project opens with one sentence on what changed for the client (\"a cybersecurity firm that went from blending in to winning enterprise clients\") above its images. The work list reads as results, not as thumbnails; the language switch sits in small pill buttons beside the intro.",
+    "captured": "2026-12-07",
+    "screens": {
+      "desktop": {
+        "file": "screens/slowrat-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/slowrat-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "SLOWRAT • Brand Identity & Web Design Studio in Prague",
+      "fonts": [
+        "PP Editorial New Regular",
+        "SuisseIntl-Bold ¶",
+        "sans-serif"
+      ],
+      "type": {
+        "h1": {
+          "font": "SuisseIntl-Bold ¶",
+          "size": 43,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "-0.86px",
+          "color": "rgb(45, 45, 45)"
+        },
+        "h2": {
+          "font": "PP Editorial New Regular",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.48px",
+          "color": "rgb(45, 45, 45)"
+        },
+        "h3": {
+          "font": "SuisseIntl-Bold ¶",
+          "size": 12,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "0.12px",
+          "color": "rgb(45, 45, 45)"
+        },
+        "body": {
+          "font": "SuisseIntl-Bold ¶",
+          "size": 12,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "-0.24px",
+          "color": "rgb(238, 235, 225)"
+        }
+      },
+      "colors": {
+        "background": "#eeebe1",
+        "surfaces": [
+          "#eeebe1",
+          "#000000",
+          "#fd78ff",
+          "#2d2d2d"
+        ],
+        "text": [
+          "#2d2d2d",
+          "#eeebe1"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "",
+          "bg": "#2d2d2d",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 28,
+          "paddingX": 0,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "SERVICES",
+          "bg": "#2d2d2d",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 66,
+          "paddingX": 0,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "WORK",
+          "bg": "#2d2d2d",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 52,
+          "paddingX": 0,
+          "font": "sans-serif",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "ABOUT",
+          "bg": "#2d2d2d",
+          "color": "#0000ee",
+          "radius": "0px",
+          "height": 41,
+          "paddingX": 0,
           "font": "sans-serif",
           "size": 12,
           "weight": "400"
@@ -99528,6 +100028,75 @@
     }
   },
   {
+    "id": "teri-sanders-landing",
+    "site": "Teri Sanders",
+    "url": "https://teriksandersstudio.com",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "artist",
+      "painter",
+      "image-strip",
+      "huge-name",
+      "statement",
+      "brown"
+    ],
+    "note": "A painter's site that opens on a strip of painting thumbnails at different heights, then the name set huge across the page and a long statement in large type on brown. The work comes first and small; the name and the voice carry the scale.",
+    "captured": "2026-12-07",
+    "screens": {
+      "desktop": {
+        "file": "screens/teri-sanders-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/teri-sanders-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Teri Sanders | New York Visual Artist & Portrait Painter",
+      "fonts": [
+        "Graphik"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "Graphik",
+          "size": 24,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(37, 22, 5)"
+        },
+        "h3": {
+          "font": "Graphik",
+          "size": 65,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "-2.8px",
+          "color": "rgb(246, 241, 235)"
+        },
+        "body": null
+      },
+      "colors": {
+        "background": "#f6f1eb",
+        "surfaces": [
+          "#251605",
+          "#f9c3e1",
+          "#f6f1eb"
+        ],
+        "text": [
+          "#251605",
+          "#f6f1eb"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1440
+    }
+  },
+  {
     "id": "termino-landing",
     "site": "TERMINO",
     "url": "https://termino.gmbh",
@@ -99907,6 +100476,60 @@
         "text": [
           "#000000",
           "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "the-black-dial-landing",
+    "site": "The Black Dial",
+    "url": "http://theblackdial.com",
+    "type": "landing",
+    "tags": [
+      "photography",
+      "dark",
+      "archive-grid",
+      "count",
+      "index-as-page",
+      "categories"
+    ],
+    "note": "A product photographer's whole archive as one dense grid of 112 small thumbnails on black, with three category words and the image count at the bottom. No hero, no featured project: volume is the argument.",
+    "captured": "2026-12-07",
+    "screens": {
+      "desktop": {
+        "file": "screens/the-black-dial-landing-desktop.jpg",
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": {
+        "file": "screens/the-black-dial-landing-mobile.jpg",
+        "width": 390,
+        "height": 844
+      }
+    },
+    "tokens": {
+      "title": "The Black Dial · Product photography by Max Marele",
+      "fonts": [
+        "DIN"
+      ],
+      "type": {
+        "h1": null,
+        "h2": null,
+        "h3": null,
+        "body": null
+      },
+      "colors": {
+        "background": "#0a0a0a",
+        "surfaces": [
+          "#0a0a0a",
+          "#141414",
+          "#ece8e1"
+        ],
+        "text": [
+          "#ece8e1",
+          "#7d7a74"
         ]
       },
       "buttons": [],
