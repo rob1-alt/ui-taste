@@ -38,3 +38,11 @@ src/components/library/   LibraryApp (filters, grid, dialog), DetailView, Detail
 src/lib/                  library.ts (index → items), format.ts (labels, helpers), fonts.ts, meta.ts
 src/styles/               landing.css, library.css (from site/, fonts via CSS variables)
 ```
+
+## Stargazers in the footer
+
+The footer lists everyone who starred the repo. GitHub lists stargazers only to signed-in callers, so the site reads them live when `GITHUB_TOKEN` is set (a fine-grained token with public read access is enough) and otherwise uses `src/lib/stargazers.json`. Refresh that snapshot with:
+
+```
+gh api --paginate "repos/rob1-alt/ui-taste/stargazers?per_page=100" --jq '.[] | {login, avatar: .avatar_url, url: .html_url}' | python3 -c "import sys,json; json.dump([json.loads(l) for l in sys.stdin if l.strip()], open('src/lib/stargazers.json','w'), indent=0)"
+```

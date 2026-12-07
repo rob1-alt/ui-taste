@@ -22,13 +22,16 @@ import { Compare } from "@/components/landing/Compare";
 import type { Tile } from "@/lib/types";
 import { Head } from "@/components/landing/Head";
 import { GitHubStars } from "@/components/GitHubStars";
-import { getStars } from "@/lib/github";
+import { getStars, getStargazers } from "@/lib/github";
 
 // a first row of strong, varied pages in the index; the rest follows alphabetically
 const FIRST = ["stripe-press-landing", "linear-pricing", "playdate-landing", "anthropic-landing", "teenage-engineering-landing", "obsidian-landing", "kagi-pricing", "pentagram-landing", "vercel-geist-overview", "lindy-landing", "hey-landing", "cognition-landing"];
 
+// stars and stargazers come from GitHub: refresh them hourly without a redeploy
+export const revalidate = 3600;
+
 export default async function Landing() {
-  const stars = await getStars();
+  const [stars, stargazers] = await Promise.all([getStars(), getStargazers()]);
   const LIB = getLibrary();
   const counts = libraryCounts(LIB);
   const tiles: Tile[] = LIB.map((it) => ({
@@ -134,6 +137,21 @@ export default async function Landing() {
           <div><dt>Library</dt><dd><span id="c-pages">{counts.pages}</span> pages · <span id="c-shots">{counts.shots}</span> screenshots · last capture <span id="c-date">{counts.lastCapture}</span></dd></div>
           <div><dt>Rights</dt><dd>Screenshots belong to the companies that made them. Private study references, not to be republished.</dd></div>
         </dl>
+        {stargazers.length > 0 && (
+          <div className="starred">
+            <p className="starred-label">Starred on GitHub by {stargazers.length} people. Thank you.</p>
+            <ul className="starred-list">
+              {stargazers.map((s) => (
+                <li key={s.login}>
+                  <a href={s.url} target="_blank" rel="noopener" title={s.login} aria-label={s.login}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={`${s.avatar}${s.avatar.includes("?") ? "&" : "?"}s=80`} alt="" width={40} height={40} loading="lazy" decoding="async" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </footer>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
