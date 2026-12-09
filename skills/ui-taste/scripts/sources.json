@@ -16826,5 +16826,77 @@
    "teal"
   ],
   "note": "An annual survey report opens like a document: a monospace table of contents in the left rail, a crest-like 3D badge for the year, a drop cap intro signed by the author, then 'Start'. Data reports can open as reading, not as a dashboard."
+ },
+ {
+  "site": "Cabin",
+  "type": "landing",
+  "url": "https://withcabin.com",
+  "tags": [
+   "analytics",
+   "privacy",
+   "serif",
+   "light",
+   "real-dashboard",
+   "teal",
+   "calm"
+  ],
+  "note": "Privacy analytics with a serif headline and italic subline ('without cookies or consent banners'), then the real dashboard of a real site (plugins.audio) instead of an illustration. Calm serif type sets it apart from the usual analytics SaaS."
+ },
+ {
+  "site": "The Component Gallery",
+  "type": "landing",
+  "url": "https://component.gallery",
+  "tags": [
+   "catalogue",
+   "count-headline",
+   "serif",
+   "line-illustrations",
+   "reference",
+   "beige"
+  ],
+  "note": "The Component Gallery's headline is its inventory: '60 components, 95 design systems, 2,671 examples.' in a large serif, with each component drawn as a small line illustration on the cards below. The count is the pitch."
+ },
+ {
+  "site": "Histoire",
+  "type": "landing",
+  "url": "https://histoire.dev",
+  "tags": [
+   "dev-tool",
+   "light",
+   "floating-controls",
+   "real-interface",
+   "green",
+   "workbench"
+  ],
+  "note": "A component workbench whose headline is ringed by its own controls (size slider, weight and font selects, toggles, a 'Save changes' button), then the real app. The product's parts decorate the hero."
+ },
+ {
+  "site": "Mechanic",
+  "type": "landing",
+  "url": "https://mechanic.design/?ref=refind",
+  "tags": [
+   "poster",
+   "blue",
+   "red",
+   "two-colour",
+   "mirrored-wordmark",
+   "open-source",
+   "design-tool"
+  ],
+  "note": "A framework for design tools set as a poster in royal blue and red: shouted caps headline, a wordmark split and mirrored, then thin diagonal rules linking each explanation to an example. The tool's own generative look is the brand."
+ },
+ {
+  "site": "Programming Fonts",
+  "type": "landing",
+  "url": "https://www.programmingfonts.org",
+  "tags": [
+   "tool",
+   "app-as-homepage",
+   "monospace",
+   "code-preview",
+   "list",
+   "dark"
+  ],
+  "note": "The homepage is the tool: a list of 197 coding fonts on the left and a full code sample set in the selected font on the right, ready to compare. No pitch, no hero."
  }
 ]

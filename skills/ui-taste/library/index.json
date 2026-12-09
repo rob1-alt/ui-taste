@@ -24820,6 +24820,157 @@
     }
   },
   {
+    "id": "cabin-landing",
+    "site": "Cabin",
+    "url": "https://withcabin.com",
+    "type": "landing",
+    "tags": [
+      "analytics",
+      "privacy",
+      "serif",
+      "light",
+      "real-dashboard",
+      "teal",
+      "calm"
+    ],
+    "note": "Privacy analytics with a serif headline and italic subline ('without cookies or consent banners'), then the real dashboard of a real site (plugins.audio) instead of an illustration. Calm serif type sets it apart from the usual analytics SaaS.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/cabin-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/cabin-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Cabin - Privacy-first Google Analytics alternative",
+      "fonts": [
+        "Public Sans",
+        "P22 Mackinac Pro",
+        "ui-monospace"
+      ],
+      "type": {
+        "h1": {
+          "font": "P22 Mackinac Pro",
+          "size": 72,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "-1.8px",
+          "color": "oklch(0.205 0 0)"
+        },
+        "h2": {
+          "font": "P22 Mackinac Pro",
+          "size": 30,
+          "weight": "700",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "oklch(0.371 0 0)"
+        },
+        "h3": {
+          "font": "P22 Mackinac Pro",
+          "size": 18,
+          "weight": "700",
+          "lineHeight": 1.56,
+          "letterSpacing": "normal",
+          "color": "oklch(0.371 0 0)"
+        },
+        "body": {
+          "font": "Public Sans",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.63,
+          "letterSpacing": "normal",
+          "color": "oklch(0.371 0 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#4a8090"
+        ],
+        "text": [
+          "#4a8090",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Sign in",
+          "bg": "#ffffff",
+          "color": null,
+          "radius": "28px",
+          "height": 40,
+          "paddingX": 20,
+          "font": "Public Sans",
+          "size": 16,
+          "weight": "500"
+        },
+        {
+          "label": "Sign up",
+          "bg": "#4a8090",
+          "color": "#ffffff",
+          "radius": "28px",
+          "height": 40,
+          "paddingX": 20,
+          "font": "Public Sans",
+          "size": 16,
+          "weight": "500"
+        },
+        {
+          "label": "Live demo",
+          "bg": "#ffffff",
+          "color": null,
+          "radius": "28px",
+          "height": 48,
+          "paddingX": 24,
+          "font": "Public Sans",
+          "size": 16,
+          "weight": "500"
+        },
+        {
+          "label": "Sign up for free",
+          "bg": "#4a8090",
+          "color": "#ffffff",
+          "radius": "28px",
+          "height": 48,
+          "paddingX": 24,
+          "font": "Public Sans",
+          "size": 16,
+          "weight": "500"
+        },
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": null,
+          "radius": "28px 0px 0px 28px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "Public Sans",
+          "size": 14,
+          "weight": "500"
+        },
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": null,
+          "radius": "0px 28px 28px 0px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "ui-monospace",
+          "size": 12,
+          "weight": "500"
+        }
+      ],
+      "contentWidth": 1280
+    }
+  },
+  {
     "id": "cal-com-landing",
     "site": "Cal.com",
     "url": "https://cal.com",
@@ -51212,6 +51363,150 @@
     }
   },
   {
+    "id": "home-histoire-landing",
+    "site": "Histoire",
+    "url": "https://histoire.dev",
+    "type": "landing",
+    "tags": [
+      "dev-tool",
+      "light",
+      "floating-controls",
+      "real-interface",
+      "green",
+      "workbench"
+    ],
+    "note": "A component workbench whose headline is ringed by its own controls (size slider, weight and font selects, toggles, a 'Save changes' button), then the real app. The product's parts decorate the hero.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/home-histoire-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/home-histoire-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Histoire | A new way to write stories",
+      "fonts": [
+        "Manrope",
+        "JetBrains Mono",
+        "Space Grotesk"
+      ],
+      "type": {
+        "h1": {
+          "font": "Space Grotesk",
+          "size": 64,
+          "weight": "700",
+          "lineHeight": 1.06,
+          "letterSpacing": "-2.24px",
+          "color": "rgb(24, 24, 27)"
+        },
+        "h2": {
+          "font": "Space Grotesk",
+          "size": 40,
+          "weight": "800",
+          "lineHeight": 1.12,
+          "letterSpacing": "-1px",
+          "color": "rgb(24, 24, 27)"
+        },
+        "h3": {
+          "font": "Manrope",
+          "size": 20,
+          "weight": "400",
+          "lineHeight": 1.25,
+          "letterSpacing": "-0.2px",
+          "color": "rgb(24, 24, 27)"
+        },
+        "body": {
+          "font": "Manrope",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.6,
+          "letterSpacing": "normal",
+          "color": "rgb(95, 99, 112)"
+        }
+      },
+      "colors": {
+        "background": "#f7f7f8",
+        "surfaces": [
+          "#f7f7f8",
+          "#ffffff",
+          "#f1f1f3",
+          "#f4f4f5",
+          "#047857"
+        ],
+        "text": [
+          "#5f6370",
+          "#18181b",
+          "#065f46",
+          "#3f3f46"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "",
+          "bg": "#f4f4f5",
+          "color": "#3f3f46",
+          "radius": "9px 0px 0px 9px",
+          "height": 42,
+          "paddingX": 0,
+          "font": "Manrope",
+          "size": 16,
+          "weight": "500"
+        },
+        {
+          "label": "Save changes",
+          "bg": "#047857",
+          "color": "#ffffff",
+          "radius": "7px",
+          "height": 34,
+          "paddingX": 14,
+          "font": "Manrope",
+          "size": 13,
+          "weight": "600"
+        },
+        {
+          "label": "Delete",
+          "bg": "#dc2626",
+          "color": "#ffffff",
+          "radius": "7px",
+          "height": 34,
+          "paddingX": 14,
+          "font": "Manrope",
+          "size": 13,
+          "weight": "600"
+        },
+        {
+          "label": "Get started\n↵",
+          "bg": "#047857",
+          "color": "#ffffff",
+          "radius": "9px",
+          "height": 40,
+          "paddingX": 18,
+          "font": "Manrope",
+          "size": 14,
+          "weight": "600"
+        },
+        {
+          "label": "Open the demo\nD",
+          "bg": "#ffffff",
+          "color": "#18181b",
+          "radius": "9px",
+          "height": 40,
+          "paddingX": 18,
+          "font": "Manrope",
+          "size": 14,
+          "weight": "600"
+        }
+      ],
+      "contentWidth": 1416
+    }
+  },
+  {
     "id": "holographik-space-landing",
     "site": "Holographik Space",
     "url": "https://holographik.space",
@@ -66266,6 +66561,85 @@
       },
       "buttons": [],
       "contentWidth": 1600
+    }
+  },
+  {
+    "id": "mechanic-landing",
+    "site": "Mechanic",
+    "url": "https://mechanic.design/?ref=refind",
+    "type": "landing",
+    "tags": [
+      "poster",
+      "blue",
+      "red",
+      "two-colour",
+      "mirrored-wordmark",
+      "open-source",
+      "design-tool"
+    ],
+    "note": "A framework for design tools set as a poster in royal blue and red: shouted caps headline, a wordmark split and mirrored, then thin diagonal rules linking each explanation to an example. The tool's own generative look is the brand.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/mechanic-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/mechanic-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Mechanic",
+      "fonts": [
+        "ObjectSans",
+        "IBMPlexMono"
+      ],
+      "type": {
+        "h1": {
+          "font": "ObjectSans",
+          "size": 100,
+          "weight": "600",
+          "lineHeight": 2.3,
+          "letterSpacing": "normal",
+          "color": "rgb(233, 66, 37)"
+        },
+        "h2": {
+          "font": "ObjectSans",
+          "size": 72,
+          "weight": "600",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 46, 187)"
+        },
+        "h3": null,
+        "body": {
+          "font": "ObjectSans",
+          "size": 72,
+          "weight": "600",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#e94225",
+          "#002ebb",
+          "#ffffff",
+          "#fdd7d1"
+        ],
+        "text": [
+          "#e94225",
+          "#ffffff",
+          "#002ebb"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1500
     }
   },
   {
@@ -83275,6 +83649,87 @@
           "weight": "400"
         }
       ],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "programming-fonts-landing",
+    "site": "Programming Fonts",
+    "url": "https://www.programmingfonts.org",
+    "type": "landing",
+    "tags": [
+      "tool",
+      "app-as-homepage",
+      "monospace",
+      "code-preview",
+      "list",
+      "dark"
+    ],
+    "note": "The homepage is the tool: a list of 197 coding fonts on the left and a full code sample set in the selected font on the right, ready to compare. No pitch, no hero.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/programming-fonts-landing-desktop.jpg",
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": {
+        "file": "screens/programming-fonts-landing-mobile.jpg",
+        "width": 390,
+        "height": 1860
+      }
+    },
+    "tokens": {
+      "title": "Programming Fonts - Test Drive",
+      "fonts": [
+        "ui-font",
+        "kibernetyk",
+        "ui-font-serif"
+      ],
+      "type": {
+        "h1": {
+          "font": "ui-font",
+          "size": 14,
+          "weight": "700",
+          "lineHeight": 1.43,
+          "letterSpacing": "normal",
+          "color": "rgb(119, 119, 119)"
+        },
+        "h2": {
+          "font": "ui-font",
+          "size": 16,
+          "weight": "700",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(42, 42, 42)"
+        },
+        "h3": null,
+        "body": {
+          "font": "ui-font",
+          "size": 14,
+          "weight": "400",
+          "lineHeight": 1.43,
+          "letterSpacing": "normal",
+          "color": "rgb(42, 42, 42)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#24273a",
+          "#ffffff",
+          "#ececec",
+          "#1e2030",
+          "#f5f5f5"
+        ],
+        "text": [
+          "#4a4a4a",
+          "#cad3f5",
+          "#2a2a2a",
+          "#777777"
+        ]
+      },
+      "buttons": [],
       "contentWidth": null
     }
   },
@@ -103180,6 +103635,113 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "home-landing",
+    "site": "The Component Gallery",
+    "url": "https://component.gallery",
+    "type": "landing",
+    "tags": [
+      "catalogue",
+      "count-headline",
+      "serif",
+      "line-illustrations",
+      "reference",
+      "beige"
+    ],
+    "note": "The Component Gallery's headline is its inventory: '60 components, 95 design systems, 2,671 examples.' in a large serif, with each component drawn as a small line illustration on the cards below. The count is the pitch.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/home-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2976
+      },
+      "mobile": {
+        "file": "screens/home-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "The Component Gallery",
+      "fonts": [
+        "Instrument Sans",
+        "Instrument Serif"
+      ],
+      "type": {
+        "h1": {
+          "font": "Instrument Sans",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(74, 72, 70)"
+        },
+        "h2": {
+          "font": "Instrument Sans",
+          "size": 25,
+          "weight": "400",
+          "lineHeight": 1.33,
+          "letterSpacing": "0.61252px",
+          "color": "rgb(74, 72, 70)"
+        },
+        "h3": {
+          "font": "Instrument Sans",
+          "size": 13,
+          "weight": "500",
+          "lineHeight": 1.5,
+          "letterSpacing": "0.6664px",
+          "color": "rgb(74, 72, 70)"
+        },
+        "body": {
+          "font": "Instrument Sans",
+          "size": 30,
+          "weight": "400",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(74, 72, 70)"
+        }
+      },
+      "colors": {
+        "background": "#f7f5f2",
+        "surfaces": [
+          "#f7f5f2",
+          "#ccc9c5",
+          "#ffffff"
+        ],
+        "text": [
+          "#4a4846",
+          "#1f1d1d",
+          "#726f6d"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "View all",
+          "bg": "#ffffff",
+          "color": "#1f1d1d",
+          "radius": "8px",
+          "height": 33,
+          "paddingX": 10,
+          "font": "Instrument Sans",
+          "size": 20,
+          "weight": "400"
+        },
+        {
+          "label": "View all",
+          "bg": "#ffffff",
+          "color": "#1f1d1d",
+          "radius": "8px",
+          "height": 33,
+          "paddingX": 10,
+          "font": "Instrument Sans",
+          "size": 20,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1536
     }
   },
   {

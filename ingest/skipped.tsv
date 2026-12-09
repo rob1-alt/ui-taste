@@ -2591,3 +2591,33 @@ https://blog.fortrabbit.com/craft-cms-user-account-management	blog article, not 
 https://laravel-news.com/valet-v4-is-released	blog article, not a homepage
 https://ux.symfony.com/vue	generic package page
 https://windstatic.com	broken styles, spam
+https://lyrajs.io	broken (URLError) (prefilter)
+https://markdoc.io	redirects off-site (markdoc.dev) (prefilter)
+https://fig.io	broken (URLError) (prefilter)
+https://code.pieces.app	broken (URLError) (prefilter)
+https://noscriptfingerprint.com	broken (http 503) (prefilter)
+https://www.nocodb.com	redirects off-site (nocodb.com:443) (prefilter)
+https://colord.omgovich.ru	redirects off-site (colord.dev) (prefilter)
+https://techtalks.at	redirects off-site (techtalkdays.com) (prefilter)
+https://lokalise.com	generic SaaS (Lokalise
+https://a11ymyths.com	parked domain
+https://atroposjs.com	generic product or library page
+https://auto-animate.formkit.com	generic product or library page
+https://patterns.helloyes.dev	hero only on desktop
+https://component-party.dev	generic product or library page
+https://cssgrid-generator.netlify.app	one screen of tool
+https://devtoys.app	generic product or library page
+https://www.figr.app	generic product or library page
+https://formkit.com	generic product or library page
+https://sli.dev	generic product or library page
+https://hydrogen.shopify.dev	generic product or library page
+https://kodemo.com	generic product or library page
+https://monorepo.tools	generic product or library page
+https://numbr.dev	one screen, almost empty
+https://www.rsyncinator.app	generic SaaS
+https://shuffle.dev	generic product or library page
+https://squoosh.app	hero only
+https://www.theatrejs.com	generic product or library page
+https://unlighthouse.dev	generic product or library page
+https://threlte.xyz	hero only
+https://wordmark.it	hero only
