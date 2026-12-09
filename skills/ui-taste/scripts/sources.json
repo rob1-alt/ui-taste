@@ -16751,5 +16751,80 @@
    "behaviors"
   ],
   "note": "A huge plain headline, then a '/wait-what' box that explains the idea in a few short paragraphs beside an annotated diagram of a Select broken into behaviours (createPopup, createSelection, createTypeahead). The concept is taught before the docs."
+ },
+ {
+  "site": "CSS Shadow Palette Generator",
+  "type": "landing",
+  "url": "https://www.joshwcomeau.com/shadow-palette",
+  "tags": [
+   "tool",
+   "dark",
+   "controls",
+   "live-preview",
+   "tokens",
+   "code-output",
+   "developer"
+  ],
+  "note": "The tool is the page: a lilac preview of three elevations on the left, sliders and a light-position pad on the right, and the generated tokens printed below as code to copy. Nothing explains the tool before you have used it."
+ },
+ {
+  "site": "Lightning CSS",
+  "type": "landing",
+  "url": "https://lightningcss.dev",
+  "tags": [
+   "dark",
+   "neon",
+   "maximal",
+   "dev-tool",
+   "benchmark",
+   "glow",
+   "playful"
+  ],
+  "note": "A CSS minifier dressed as a neon sign: glowing yellow logo, each feature card a lit sign in its own colour (warp-speed stars for speed, a cyan 'LIVE IN THE FUTURE' box with input and output code), a bar chart benchmark, and a crushed can for minification. Dev tools can be loud."
+ },
+ {
+  "site": "Protomaps",
+  "type": "landing",
+  "url": "https://protomaps.com",
+  "tags": [
+   "open-source",
+   "maps",
+   "light",
+   "map-tiles",
+   "examples",
+   "one-file",
+   "product-demo"
+  ],
+  "note": "An open-source map in one file: the hero is surrounded by scattered tilted map tiles, then a full black-and-white world map you can browse, then example maps. The product is the imagery."
+ },
+ {
+  "site": "Randoma11y - Accessible color combinations",
+  "type": "landing",
+  "url": "https://randoma11y.com",
+  "tags": [
+   "tool",
+   "colour",
+   "accessibility",
+   "generator",
+   "swatch-grid",
+   "specimen",
+   "brown"
+  ],
+  "note": "A colour-pair generator shows each random pair applied to a whole specimen sheet at once: APCA and WCAG cards, charts, QR code, icons, patterns, form controls, all in the two colours. You judge the pair in use, not as two swatches."
+ },
+ {
+  "site": "The State of CSS 2022",
+  "type": "landing",
+  "url": "https://2022.stateofcss.com/en-US?ref=refind",
+  "tags": [
+   "survey",
+   "dark",
+   "monospace",
+   "editorial",
+   "crest",
+   "report",
+   "teal"
+  ],
+  "note": "An annual survey report opens like a document: a monospace table of contents in the left rail, a crest-like 3D badge for the year, a drop cap intro signed by the author, then 'Start'. Data reports can open as reading, not as a dashboard."
  }
 ]

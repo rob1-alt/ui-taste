@@ -64,7 +64,8 @@ def outbound(page: str) -> dict | None:
     if not m or re.search(SKIP_HOSTS, m.group(1)):
         return None
     path = re.sub(r"^https?://[^/]+", "", m.group(1)).split("?")[0].rstrip("/")
-    if DEEP.search(path + "/") or path.count("/") > 1 or re.search(r"github\.com|youtube|twitter|x\.com/", m.group(1)):
+    # batch 74: a "links" pick with any path was an article 27 times out of 32; homepages only
+    if ("/links/" in page and path) or DEEP.search(path + "/") or path.count("/") > 1 or re.search(r"github\.com|youtube|twitter|x\.com/", m.group(1)):
         return None
     t = re.search(r"<title>([^<|]+)", doc)
     name = re.split(r" [|–—·•-] |: |\. ", html.unescape(t.group(1)).strip())[0][:40] if t else page.rstrip("/").rsplit("/", 1)[-1]

@@ -30294,6 +30294,99 @@
     }
   },
   {
+    "id": "css-shadow-palette-generator-landing",
+    "site": "CSS Shadow Palette Generator",
+    "url": "https://www.joshwcomeau.com/shadow-palette",
+    "type": "landing",
+    "tags": [
+      "tool",
+      "dark",
+      "controls",
+      "live-preview",
+      "tokens",
+      "code-output",
+      "developer"
+    ],
+    "note": "The tool is the page: a lilac preview of three elevations on the left, sliders and a light-position pad on the right, and the generated tokens printed below as code to copy. Nothing explains the tool before you have used it.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/css-shadow-palette-generator-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2546
+      },
+      "mobile": {
+        "file": "screens/css-shadow-palette-generator-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "CSS Shadow Palette Generator",
+      "fonts": [
+        "Cartograph CF",
+        "Wotfard"
+      ],
+      "type": {
+        "h1": {
+          "font": "Wotfard",
+          "size": 32,
+          "weight": "600",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Wotfard",
+          "size": 28,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(227, 230, 232)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Wotfard",
+          "size": 20,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(156, 168, 180)"
+        }
+      },
+      "colors": {
+        "background": "#0d0f12",
+        "surfaces": [
+          "#0e141b",
+          "#f2cffc",
+          "#ffffff",
+          "#6b6b6b",
+          "#f1cffc"
+        ],
+        "text": [
+          "#b88cf2",
+          "#ffffff",
+          "#e3e6e8",
+          "#b9c4d0"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Copy to clipboard",
+          "bg": "#0e141b",
+          "color": "#b9c4d0",
+          "radius": "5px",
+          "height": 44,
+          "paddingX": 0,
+          "font": "Wotfard",
+          "size": 16,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1500
+    }
+  },
+  {
     "id": "css-tricks-landing",
     "site": "CSS Tricks",
     "url": "https://css-tricks.com",
@@ -61078,6 +61171,91 @@
     }
   },
   {
+    "id": "lightning-css-landing",
+    "site": "Lightning CSS",
+    "url": "https://lightningcss.dev",
+    "type": "landing",
+    "tags": [
+      "dark",
+      "neon",
+      "maximal",
+      "dev-tool",
+      "benchmark",
+      "glow",
+      "playful"
+    ],
+    "note": "A CSS minifier dressed as a neon sign: glowing yellow logo, each feature card a lit sign in its own colour (warp-speed stars for speed, a cyan 'LIVE IN THE FUTURE' box with input and output code), a bar chart benchmark, and a crushed can for minification. Dev tools can be loud.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/lightning-css-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/lightning-css-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Lightning CSS",
+      "fonts": [
+        "monospace",
+        "system-ui",
+        "urbane-rounded"
+      ],
+      "type": {
+        "h1": {
+          "font": "urbane-rounded",
+          "size": 100,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "-2px",
+          "color": "rgba(0, 0, 0, 0)"
+        },
+        "h2": {
+          "font": "urbane-rounded",
+          "size": 24,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "-0.48px",
+          "color": "lch(65 85 35)"
+        },
+        "h3": {
+          "font": "system-ui",
+          "size": 40,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "lch(85 82.34 80.104)"
+        },
+        "body": {
+          "font": "system-ui",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#111111",
+        "surfaces": [
+          "#000000",
+          "#215178"
+        ],
+        "text": [
+          "#ffffff",
+          "#aaaaaa",
+          "#030b16"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 900
+    }
+  },
+  {
     "id": "linda-huang-landing",
     "site": "Linda Huang",
     "url": "http://www.linda-huang.com",
@@ -83180,6 +83358,125 @@
     }
   },
   {
+    "id": "protomaps-landing",
+    "site": "Protomaps",
+    "url": "https://protomaps.com",
+    "type": "landing",
+    "tags": [
+      "open-source",
+      "maps",
+      "light",
+      "map-tiles",
+      "examples",
+      "one-file",
+      "product-demo"
+    ],
+    "note": "An open-source map in one file: the hero is surrounded by scattered tilted map tiles, then a full black-and-white world map you can browse, then example maps. The product is the imagery.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/protomaps-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/protomaps-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Protomaps - The open source map in a file",
+      "fonts": [
+        "Figtree",
+        "Helvetica Neue"
+      ],
+      "type": {
+        "h1": {
+          "font": "Figtree",
+          "size": 48,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Figtree",
+          "size": 30,
+          "weight": "700",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Figtree",
+          "size": 14,
+          "weight": "600",
+          "lineHeight": 1.71,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Figtree",
+          "size": 30,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#f9f7ff",
+        "surfaces": [
+          "#ffffff",
+          "#f9f7ff",
+          "#3131dc"
+        ],
+        "text": [
+          "#000000",
+          "#ffffff",
+          "#3131dc"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Sign In",
+          "bg": "#f9f7ff",
+          "color": "#000000",
+          "radius": "6px",
+          "height": 40,
+          "paddingX": 12,
+          "font": "Figtree",
+          "size": 16,
+          "weight": "700"
+        },
+        {
+          "label": "Get Started",
+          "bg": "#3131dc",
+          "color": "#ffffff",
+          "radius": "0px",
+          "height": 40,
+          "paddingX": 32,
+          "font": "Figtree",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Browse the map",
+          "bg": "#f9f7ff",
+          "color": "#3131dc",
+          "radius": "0px",
+          "height": 40,
+          "paddingX": 8,
+          "font": "Figtree",
+          "size": 16,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1280
+    }
+  },
+  {
     "id": "proton-landing",
     "site": "Proton",
     "url": "https://proton.me",
@@ -84682,6 +84979,149 @@
       },
       "buttons": [],
       "contentWidth": 1440
+    }
+  },
+  {
+    "id": "randoma11y-accessible-color-combinations-landing",
+    "site": "Randoma11y - Accessible color combinations",
+    "url": "https://randoma11y.com",
+    "type": "landing",
+    "tags": [
+      "tool",
+      "colour",
+      "accessibility",
+      "generator",
+      "swatch-grid",
+      "specimen",
+      "brown"
+    ],
+    "note": "A colour-pair generator shows each random pair applied to a whole specimen sheet at once: APCA and WCAG cards, charts, QR code, icons, patterns, form controls, all in the two colours. You judge the pair in use, not as two swatches.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/randoma11y-accessible-color-combinations-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/randoma11y-accessible-color-combinations-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "RandomA11y - Endless collection of accessible color combos",
+      "fonts": [
+        "-apple-system"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "-apple-system",
+          "size": 32,
+          "weight": "800",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 247, 237)"
+        },
+        "h3": {
+          "font": "-apple-system",
+          "size": 16,
+          "weight": "600",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 247, 237)"
+        },
+        "body": {
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 247, 237)"
+        }
+      },
+      "colors": {
+        "background": "#fff7ed",
+        "surfaces": [
+          "#fff7ed",
+          "#7c2d12",
+          "#ffffff"
+        ],
+        "text": [
+          "#fff7ed",
+          "#7c2d12"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Share",
+          "bg": "#fff7ed",
+          "color": "#7c2d12",
+          "radius": "0px",
+          "height": 48,
+          "paddingX": 12,
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "Generate",
+          "bg": "#7c2d12",
+          "color": "#fff7ed",
+          "radius": "0px",
+          "height": 32,
+          "paddingX": 12,
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "400"
+        },
+        {
+          "label": "Click Here",
+          "bg": "#7c2d12",
+          "color": "#fff7ed",
+          "radius": "0px",
+          "height": 30,
+          "paddingX": 16,
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "700"
+        },
+        {
+          "label": "Button",
+          "bg": "#fff7ed",
+          "color": "#7c2d12",
+          "radius": "0px",
+          "height": 30,
+          "paddingX": 16,
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "700"
+        },
+        {
+          "label": "Dialog",
+          "bg": "#7c2d12",
+          "color": "#fff7ed",
+          "radius": "0px",
+          "height": 30,
+          "paddingX": 16,
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "700"
+        },
+        {
+          "label": "Toast",
+          "bg": "#7c2d12",
+          "color": "#fff7ed",
+          "radius": "0px",
+          "height": 30,
+          "paddingX": 16,
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "700"
+        }
+      ],
+      "contentWidth": null
     }
   },
   {
@@ -103310,6 +103750,80 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "the-state-of-css-2022-landing",
+    "site": "The State of CSS 2022",
+    "url": "https://2022.stateofcss.com/en-US?ref=refind",
+    "type": "landing",
+    "tags": [
+      "survey",
+      "dark",
+      "monospace",
+      "editorial",
+      "crest",
+      "report",
+      "teal"
+    ],
+    "note": "An annual survey report opens like a document: a monospace table of contents in the left rail, a crest-like 3D badge for the year, a drop cap intro signed by the author, then 'Start'. Data reports can open as reading, not as a dashboard.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/the-state-of-css-2022-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/the-state-of-css-2022-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "State of CSS 2022",
+      "fonts": [
+        "IBM Plex Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "IBM Plex Mono",
+          "size": 30,
+          "weight": "700",
+          "lineHeight": 1.7,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 246, 230)"
+        },
+        "h2": null,
+        "h3": {
+          "font": "IBM Plex Mono",
+          "size": 18,
+          "weight": "700",
+          "lineHeight": 1.7,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 246, 230)"
+        },
+        "body": {
+          "font": "IBM Plex Mono",
+          "size": 18,
+          "weight": "300",
+          "lineHeight": 1.8,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 246, 230)"
+        }
+      },
+      "colors": {
+        "background": "#272325",
+        "surfaces": [
+          "#314448"
+        ],
+        "text": [
+          "#fff6e6",
+          "#38d6fe"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 700
     }
   },
   {
