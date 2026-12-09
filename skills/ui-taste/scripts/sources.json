@@ -16533,5 +16533,223 @@
    "logos"
   ],
   "note": "The JavaScript tooling company opens light and quiet: a 'prod server / running' chip above the headline and one isometric line drawing with labelled parts. It then turns dark for the open-source products (Vite, Vitest, Rolldown), each with a terminal."
+ },
+ {
+  "site": "98.css",
+  "type": "landing",
+  "url": "https://jdan.github.io/98.css",
+  "tags": [
+   "design-system",
+   "docs-as-homepage",
+   "retro",
+   "windows-98",
+   "grey",
+   "components",
+   "self-demonstrating"
+  ],
+  "note": "A CSS library for Windows 98 interfaces documents itself in its own look: the whole homepage is grey 98 chrome with each component live next to its explanation and code. The docs are the demo."
+ },
+ {
+  "site": "Button Sounds",
+  "type": "landing",
+  "url": "https://buttons.joshwcomeau.com",
+  "tags": [
+   "dark",
+   "playful",
+   "device-ui",
+   "sound",
+   "monospace",
+   "3d-objects",
+   "playground"
+  ],
+  "note": "A sound library sold as a device: a skeuomorphic sampler with a big red 'Press me' button, a sound list and keypads, floating 3D buttons around it, then a long monospace explainer. You test the product before you read a word."
+ },
+ {
+  "site": "Cloudroom",
+  "type": "landing",
+  "url": "https://www.cloudroom.dev",
+  "tags": [
+   "dark",
+   "lime",
+   "dev-tool",
+   "open-source",
+   "counter",
+   "chart",
+   "numbers"
+  ],
+  "note": "An open-source agents product makes its numbers the hero of the second screen: a flip-counter of agents started (467,419, marked live) and a GitHub contribution chart showing +84% after install. 'Open source. Open numbers.' turns metrics into the argument."
+ },
+ {
+  "site": "Code.Movie",
+  "type": "landing",
+  "url": "https://code.movie",
+  "tags": [
+   "dev-tool",
+   "grey",
+   "retro",
+   "humour",
+   "labels",
+   "language-logos",
+   "tutorial"
+  ],
+  "note": "A syntax-animation library on flat grey bands with deadpan labels: 'BACKED BY NOBODY', 'EXTREMELY easy', 'LUDICROUSLY fast' as black stamps. A tutorial with Previous/Next steps sits on the homepage."
+ },
+ {
+  "site": "Cuelume",
+  "type": "landing",
+  "url": "https://cuelume-site.pages.dev",
+  "tags": [
+   "quiet",
+   "light",
+   "sound",
+   "card-grid",
+   "product",
+   "chat-testimonials"
+  ],
+  "note": "Fourteen interface sounds shown as fourteen small cards, each drawing its own envelope; press one to hear it. Testimonials are chat bubbles. A small product kept quiet and exact."
+ },
+ {
+  "site": "Designjoy",
+  "type": "landing",
+  "url": "https://www.designjoy.co/#plans",
+  "tags": [
+   "service",
+   "pricing-first",
+   "serif-italic",
+   "gradient-cards",
+   "subscription",
+   "one-person"
+  ],
+  "note": "A one-person design subscription puts the pricing card in the hero next to the headline, then three gradient cards (Subscribe, Request, Receive) explain the model. The offer and its price are the first thing you see."
+ },
+ {
+  "site": "EarlyDog",
+  "type": "landing",
+  "url": "https://www.earlydog.com",
+  "tags": [
+   "b2b",
+   "cloud",
+   "geometric-illustration",
+   "bauhaus",
+   "cream",
+   "primary-colours"
+  ],
+  "note": "A cloud operations service illustrated entirely with Bauhaus-like shapes in red, yellow, blue and black on cream: one composition per section, no server photos or dashboards. A dry service gets a visual identity from shapes."
+ },
+ {
+  "site": "Anime.js Editor",
+  "type": "landing",
+  "url": "https://animejs.com/editor",
+  "tags": [
+   "dark",
+   "dev-tool",
+   "real-interface",
+   "animation",
+   "code",
+   "editor"
+  ],
+  "note": "Anime.js's editor page puts the real editor, running, in the hero, then shows the code it writes next to the timeline. 'Edit visually, straight from your browser' is proven by the screenshot, not claimed."
+ },
+ {
+  "site": "GSS",
+  "type": "landing",
+  "url": "https://www.gss-lang.dev",
+  "tags": [
+   "dark",
+   "monospace",
+   "orange",
+   "dev-tool",
+   "live-editor",
+   "stats",
+   "code"
+  ],
+  "note": "A language for 3D scenes as stylesheets: bold mono headline, an orange planet held in curly braces as the logo-hero, three code samples (selectors, animations, variables), a live editor and a row of four big numbers."
+ },
+ {
+  "site": "leaf",
+  "type": "landing",
+  "url": "https://leaf.dipxsy.app",
+  "tags": [
+   "light",
+   "product",
+   "inline-chips",
+   "terminal",
+   "avatars",
+   "figure",
+   "open-source"
+  ],
+  "note": "The headline is built from coloured chips: 'Read [papers] [books] and [docs], review [diffs] and [pull requests]', each chip a file type. Below, a real figure from 'Attention is all you need' rendered in the terminal proves it."
+ },
+ {
+  "site": "March Mad CSS",
+  "type": "landing",
+  "url": "https://madcss.com",
+  "tags": [
+   "event",
+   "sports-poster",
+   "tickets",
+   "trading-cards",
+   "bracket",
+   "maximal",
+   "red"
+  ],
+  "note": "A CSS tournament dressed as March Madness: ticket stubs as the navigation, a championship crest over a crowd photo, the sixteen players as trading cards and a real bracket below. The theme is carried all the way, not just in the hero."
+ },
+ {
+  "site": "Microinteractions",
+  "type": "landing",
+  "url": "https://microinteractions.dev",
+  "tags": [
+   "catalogue",
+   "light",
+   "live-demos",
+   "specs",
+   "sidebar",
+   "developer"
+  ],
+  "note": "A catalogue of micro-interactions where each entry is a live demo beside its spec: trigger, duration, easing curve drawn as a small graph. The spec sheet makes it a reference, not a gallery."
+ },
+ {
+  "site": "Staune Haus",
+  "type": "landing",
+  "url": "https://www.staune.haus",
+  "tags": [
+   "construction",
+   "blunt-copy",
+   "speech-bubble",
+   "framed-headline",
+   "blue",
+   "german"
+  ],
+  "note": "A prefab-house builder's headline 'BLÖD, WER SELBER BAUT.' (only a fool builds it himself) sits in a framed box with a speech-bubble tail over the house photo. Blunt copy and one graphic device make a modest trade site memorable."
+ },
+ {
+  "site": "TalkTo",
+  "type": "landing",
+  "url": "http://talkto.sh",
+  "tags": [
+   "light",
+   "product",
+   "agents",
+   "chat-log",
+   "ascii-packets",
+   "monospace",
+   "logos-grid"
+  ],
+  "note": "Messaging for coding agents shown as a channel log (agents posting 'build passed', 'preview is up') with ASCII packet lines ('ACK PROJECT.ZIP') flowing between them. The protocol is drawn, not described."
+ },
+ {
+  "site": "UI SDK",
+  "type": "landing",
+  "url": "https://ui-sdk.dev",
+  "tags": [
+   "light",
+   "dev-tool",
+   "huge-headline",
+   "explainer-box",
+   "diagram",
+   "behaviors"
+  ],
+  "note": "A huge plain headline, then a '/wait-what' box that explains the idea in a few short paragraphs beside an annotated diagram of a Select broken into behaviours (createPopup, createSelection, createTypeahead). The concept is taught before the docs."
  }
 ]

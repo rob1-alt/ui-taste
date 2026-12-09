@@ -11480,6 +11480,93 @@
     }
   },
   {
+    "id": "98-css-a-design-system-for-building-faithful-recreations-o-landing",
+    "site": "98.css",
+    "url": "https://jdan.github.io/98.css",
+    "type": "landing",
+    "tags": [
+      "design-system",
+      "docs-as-homepage",
+      "retro",
+      "windows-98",
+      "grey",
+      "components",
+      "self-demonstrating"
+    ],
+    "note": "A CSS library for Windows 98 interfaces documents itself in its own look: the whole homepage is grey 98 chrome with each component live next to its explanation and code. The docs are the demo.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/98-css-a-design-system-for-building-faithful-recreations-o-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/98-css-a-design-system-for-building-faithful-recreations-o-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "98.css - A design system for building faithful recreations of old UIs",
+      "fonts": [
+        "monospace",
+        "Pixelated MS Sans Serif",
+        "Arial"
+      ],
+      "type": {
+        "h1": {
+          "font": "Arial",
+          "size": 80,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(34, 34, 34)"
+        },
+        "h2": {
+          "font": "Arial",
+          "size": 40,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(34, 34, 34)"
+        },
+        "h3": {
+          "font": "Arial",
+          "size": 26,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(34, 34, 34)"
+        },
+        "body": {
+          "font": "Arial",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(34, 34, 34)"
+        }
+      },
+      "colors": {
+        "background": "#c0c0c0",
+        "surfaces": [
+          "#ffffff",
+          "#dfdfdf",
+          "#c0c0c0"
+        ],
+        "text": [
+          "#222222",
+          "#0000ff",
+          "#000000",
+          "#a31515"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 800
+    }
+  },
+  {
     "id": "a-journal-on-how-to-wow-people-landing",
     "site": "A Journal on How to Wow People",
     "url": "https://www.ajournalon.co",
@@ -15271,6 +15358,85 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "editor-landing",
+    "site": "Anime.js Editor",
+    "url": "https://animejs.com/editor",
+    "type": "landing",
+    "tags": [
+      "dark",
+      "dev-tool",
+      "real-interface",
+      "animation",
+      "code",
+      "editor"
+    ],
+    "note": "Anime.js's editor page puts the real editor, running, in the hero, then shows the code it writes next to the timeline. 'Edit visually, straight from your browser' is proven by the screenshot, not claimed.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/editor-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/editor-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Editor | Anime.js | JavaScript Animation Engine",
+      "fonts": [
+        "Mono",
+        "DIN",
+        "system-ui"
+      ],
+      "type": {
+        "h1": {
+          "font": "DIN",
+          "size": 12,
+          "weight": "600",
+          "lineHeight": "normal",
+          "letterSpacing": "0.12px",
+          "color": "oklab(0.968124 0.00133958 0.00319093)"
+        },
+        "h2": {
+          "font": "DIN",
+          "size": 16,
+          "weight": "500",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "oklab(0.688041 0.00119 0.00284692)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Mono",
+          "size": 12,
+          "weight": "600",
+          "lineHeight": 1.5,
+          "letterSpacing": "0.12px",
+          "color": "oklab(0.648029 0.00116863 0.00279777)"
+        }
+      },
+      "colors": {
+        "background": "#1d1c1b",
+        "surfaces": [
+          "#1d1c1b",
+          "#151514",
+          "#ff4b4b"
+        ],
+        "text": [
+          "#abb2bf",
+          "#ffe22a",
+          "#d19a66",
+          "#98c379"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1552
     }
   },
   {
@@ -24256,6 +24422,162 @@
     }
   },
   {
+    "id": "button-sounds-landing",
+    "site": "Button Sounds",
+    "url": "https://buttons.joshwcomeau.com",
+    "type": "landing",
+    "tags": [
+      "dark",
+      "playful",
+      "device-ui",
+      "sound",
+      "monospace",
+      "3d-objects",
+      "playground"
+    ],
+    "note": "A sound library sold as a device: a skeuomorphic sampler with a big red 'Press me' button, a sound list and keypads, floating 3D buttons around it, then a long monospace explainer. You test the product before you read a word.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/button-sounds-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/button-sounds-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Button Sounds — tactile SFX for your UI",
+      "fonts": [
+        "Space Mono",
+        "seven-segment",
+        "wotfard"
+      ],
+      "type": {
+        "h1": {
+          "font": "Space Mono",
+          "size": 64,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "-1px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Space Mono",
+          "size": 20,
+          "weight": "600",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "600",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(242, 245, 247)"
+        },
+        "body": {
+          "font": "Space Mono",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#0d0f12",
+        "surfaces": [
+          "#20262d",
+          "#0d0f12",
+          "#b9c4d0",
+          "#000000",
+          "#364049"
+        ],
+        "text": [
+          "#ffffff",
+          "#d9e0e8",
+          "#000000",
+          "#f2f5f7"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "",
+          "bg": "#151a1e",
+          "color": "#ffffff",
+          "radius": "10px 4px 4px",
+          "height": 28,
+          "paddingX": 0,
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "",
+          "bg": "#151a1e",
+          "color": "#ffffff",
+          "radius": "4px 10px 4px 4px",
+          "height": 28,
+          "paddingX": 0,
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "hi75-soft",
+          "bg": "#0d0f12",
+          "color": "#ffffff",
+          "radius": "4px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "600"
+        },
+        {
+          "label": "hi75-space",
+          "bg": "#0d0f12",
+          "color": "#ffffff",
+          "radius": "4px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "hi75-knob",
+          "bg": "#0d0f12",
+          "color": "#ffffff",
+          "radius": "4px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "heated-blanket",
+          "bg": "#0d0f12",
+          "color": "#ffffff",
+          "radius": "4px",
+          "height": 32,
+          "paddingX": 6,
+          "font": "Space Mono",
+          "size": 16,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 881
+    }
+  },
+  {
     "id": "buttondown-landing",
     "site": "Buttondown",
     "url": "https://buttondown.com",
@@ -27268,6 +27590,129 @@
     }
   },
   {
+    "id": "cloudroom-landing",
+    "site": "Cloudroom",
+    "url": "https://www.cloudroom.dev",
+    "type": "landing",
+    "tags": [
+      "dark",
+      "lime",
+      "dev-tool",
+      "open-source",
+      "counter",
+      "chart",
+      "numbers"
+    ],
+    "note": "An open-source agents product makes its numbers the hero of the second screen: a flip-counter of agents started (467,419, marked live) and a GitHub contribution chart showing +84% after install. 'Open source. Open numbers.' turns metrics into the argument.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/cloudroom-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/cloudroom-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Cloudroom | open-source cloud agents",
+      "fonts": [
+        "Inter",
+        "ui-monospace",
+        "Georgia"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter",
+          "size": 80,
+          "weight": "550",
+          "lineHeight": 1.04,
+          "letterSpacing": "-4px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Inter",
+          "size": 64,
+          "weight": "550",
+          "lineHeight": 1.04,
+          "letterSpacing": "-2.88px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": {
+          "font": "Inter",
+          "size": 20,
+          "weight": "600",
+          "lineHeight": 1.5,
+          "letterSpacing": "-0.4px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Inter",
+          "size": 15,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(163, 163, 163)"
+        }
+      },
+      "colors": {
+        "background": "#0a0a0a",
+        "surfaces": [
+          "#bfff00",
+          "#ffffff",
+          "#262626",
+          "#d97757",
+          "#8b9cff"
+        ],
+        "text": [
+          "#ffffff",
+          "#a3a3a3",
+          "#a8a8a8",
+          "#000000"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Sign in",
+          "bg": "#262626",
+          "color": "#ffffff",
+          "radius": "0px",
+          "height": 45,
+          "paddingX": 20,
+          "font": "Inter",
+          "size": 15,
+          "weight": "650"
+        },
+        {
+          "label": "Get started\n↗",
+          "bg": "#bfff00",
+          "color": "#000000",
+          "radius": "0px",
+          "height": 45,
+          "paddingX": 20,
+          "font": "Inter",
+          "size": 15,
+          "weight": "650"
+        },
+        {
+          "label": "Download for Linux",
+          "bg": "#bfff00",
+          "color": "#000000",
+          "radius": "0px",
+          "height": 64,
+          "paddingX": 32,
+          "font": "Inter",
+          "size": 18,
+          "weight": "650"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "clue-perfumery-landing",
     "site": "Clue Perfumery",
     "url": "https://www.clueperfumery.com",
@@ -27493,6 +27938,78 @@
         }
       ],
       "contentWidth": 1200
+    }
+  },
+  {
+    "id": "code-movie-landing",
+    "site": "Code.Movie",
+    "url": "https://code.movie",
+    "type": "landing",
+    "tags": [
+      "dev-tool",
+      "grey",
+      "retro",
+      "humour",
+      "labels",
+      "language-logos",
+      "tutorial"
+    ],
+    "note": "A syntax-animation library on flat grey bands with deadpan labels: 'BACKED BY NOBODY', 'EXTREMELY easy', 'LUDICROUSLY fast' as black stamps. A tutorial with Previous/Next steps sits on the homepage.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/code-movie-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2751
+      },
+      "mobile": {
+        "file": "screens/code-movie-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Code.Movie | Animated Syntax highlighter",
+      "fonts": [
+        "Lato",
+        "Rambla"
+      ],
+      "type": {
+        "h1": {
+          "font": "Lato",
+          "size": 15,
+          "weight": "400",
+          "lineHeight": 1.9,
+          "letterSpacing": "normal",
+          "color": "oklch(0.01 0.0005 272)"
+        },
+        "h2": {
+          "font": "Rambla",
+          "size": 41,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "oklch(0.01 0.0005 272)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Lato",
+          "size": 15,
+          "weight": "400",
+          "lineHeight": 1.9,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [],
+        "text": [
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1020
     }
   },
   {
@@ -29896,6 +30413,87 @@
         }
       ],
       "contentWidth": 1600
+    }
+  },
+  {
+    "id": "cuelume-interaction-sounds-for-the-web-landing",
+    "site": "Cuelume",
+    "url": "https://cuelume-site.pages.dev",
+    "type": "landing",
+    "tags": [
+      "quiet",
+      "light",
+      "sound",
+      "card-grid",
+      "product",
+      "chat-testimonials"
+    ],
+    "note": "Fourteen interface sounds shown as fourteen small cards, each drawing its own envelope; press one to hear it. Testimonials are chat bubbles. A small product kept quiet and exact.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/cuelume-interaction-sounds-for-the-web-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/cuelume-interaction-sounds-for-the-web-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Cuelume. Interaction sounds for the web",
+      "fonts": [
+        "Inter-3b369a318bc9c36a",
+        "ui-monospace",
+        "Arial"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter-3b369a318bc9c36a",
+          "size": 54,
+          "weight": "500",
+          "lineHeight": 1.05,
+          "letterSpacing": "-1.89px",
+          "color": "rgb(18, 18, 18)"
+        },
+        "h2": {
+          "font": "Inter-3b369a318bc9c36a",
+          "size": 30,
+          "weight": "500",
+          "lineHeight": 1.15,
+          "letterSpacing": "-0.84px",
+          "color": "rgb(18, 18, 18)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Inter-3b369a318bc9c36a",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.6,
+          "letterSpacing": "-0.195px",
+          "color": "rgb(107, 106, 104)"
+        }
+      },
+      "colors": {
+        "background": "#faf9f6",
+        "surfaces": [
+          "#ffffff",
+          "#121212",
+          "#4f8cff",
+          "#d48f00",
+          "#36a3a8"
+        ],
+        "text": [
+          "#6b6a68",
+          "#121212",
+          "#343433",
+          "#faf9f6"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1080
     }
   },
   {
@@ -32692,6 +33290,95 @@
         }
       ],
       "contentWidth": 1020
+    }
+  },
+  {
+    "id": "designjoy-design-as-a-subscription-landing",
+    "site": "Designjoy",
+    "url": "https://www.designjoy.co/#plans",
+    "type": "landing",
+    "tags": [
+      "service",
+      "pricing-first",
+      "serif-italic",
+      "gradient-cards",
+      "subscription",
+      "one-person"
+    ],
+    "note": "A one-person design subscription puts the pricing card in the hero next to the headline, then three gradient cards (Subscribe, Request, Receive) explain the model. The offer and its price are the first thing you see.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/designjoy-design-as-a-subscription-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/designjoy-design-as-a-subscription-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Designjoy - Design as a Subscription",
+      "fonts": [
+        "Figtree",
+        "Seriouslynostalgicfnit Reg"
+      ],
+      "type": {
+        "h1": {
+          "font": "Figtree",
+          "size": 82,
+          "weight": "500",
+          "lineHeight": 0.95,
+          "letterSpacing": "-3px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Figtree",
+          "size": 56,
+          "weight": "500",
+          "lineHeight": 1,
+          "letterSpacing": "-2px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Figtree",
+          "size": 20,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(153, 148, 143)"
+        }
+      },
+      "colors": {
+        "background": "#ece6e8",
+        "surfaces": [
+          "#ffffff",
+          "#000000",
+          "#ece6e8"
+        ],
+        "text": [
+          "#000000",
+          "#99948f",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "See pricing",
+          "bg": "#ffffff",
+          "color": "#000000",
+          "radius": "8px",
+          "height": 60,
+          "paddingX": 15,
+          "font": "Figtree",
+          "size": 20,
+          "weight": "500"
+        }
+      ],
+      "contentWidth": 1200
     }
   },
   {
@@ -36239,6 +36926,103 @@
       },
       "buttons": [],
       "contentWidth": 1280
+    }
+  },
+  {
+    "id": "earlydog-landing",
+    "site": "EarlyDog",
+    "url": "https://www.earlydog.com",
+    "type": "landing",
+    "tags": [
+      "b2b",
+      "cloud",
+      "geometric-illustration",
+      "bauhaus",
+      "cream",
+      "primary-colours"
+    ],
+    "note": "A cloud operations service illustrated entirely with Bauhaus-like shapes in red, yellow, blue and black on cream: one composition per section, no server photos or dashboards. A dry service gets a visual identity from shapes.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/earlydog-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3188
+      },
+      "mobile": {
+        "file": "screens/earlydog-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "We’re Your Cloud Ops Team - EarlyDog",
+      "fonts": [
+        "usual",
+        "degular-display"
+      ],
+      "type": {
+        "h1": {
+          "font": "degular-display",
+          "size": 116,
+          "weight": "700",
+          "lineHeight": 1.03,
+          "letterSpacing": "1px",
+          "color": "rgb(0, 6, 9)"
+        },
+        "h2": {
+          "font": "degular-display",
+          "size": 80,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "1px",
+          "color": "rgb(0, 6, 9)"
+        },
+        "h3": {
+          "font": "degular-display",
+          "size": 52,
+          "weight": "700",
+          "lineHeight": 1.23,
+          "letterSpacing": "1px",
+          "color": "rgb(0, 6, 9)"
+        },
+        "body": null
+      },
+      "colors": {
+        "background": "#fff9f0",
+        "surfaces": [
+          "#fff9f0"
+        ],
+        "text": [
+          "#000609",
+          "#0a65db"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Why you need us",
+          "bg": "#fff9f0",
+          "color": "#000609",
+          "radius": "9999px",
+          "height": 64,
+          "paddingX": 30,
+          "font": "usual",
+          "size": 18,
+          "weight": "700"
+        },
+        {
+          "label": "What we do",
+          "bg": "#fff9f0",
+          "color": "#000609",
+          "radius": "9999px",
+          "height": 64,
+          "paddingX": 30,
+          "font": "usual",
+          "size": 18,
+          "weight": "700"
+        }
+      ],
+      "contentWidth": null
     }
   },
   {
@@ -47050,6 +47834,99 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "gss-gpu-style-sheets-landing",
+    "site": "GSS",
+    "url": "https://www.gss-lang.dev",
+    "type": "landing",
+    "tags": [
+      "dark",
+      "monospace",
+      "orange",
+      "dev-tool",
+      "live-editor",
+      "stats",
+      "code"
+    ],
+    "note": "A language for 3D scenes as stylesheets: bold mono headline, an orange planet held in curly braces as the logo-hero, three code samples (selectors, animations, variables), a live editor and a row of four big numbers.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/gss-gpu-style-sheets-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2784
+      },
+      "mobile": {
+        "file": "screens/gss-gpu-style-sheets-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "GSS — GPU Style Sheets: CSS for 3D, compiled to a shader",
+      "fonts": [
+        "JetBrains Mono",
+        "Geist",
+        "Martian Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Martian Mono",
+          "size": 68,
+          "weight": "800",
+          "lineHeight": 1.02,
+          "letterSpacing": "-3.4px",
+          "color": "rgb(232, 230, 225)"
+        },
+        "h2": {
+          "font": "Martian Mono",
+          "size": 20,
+          "weight": "600",
+          "lineHeight": "normal",
+          "letterSpacing": "-0.6px",
+          "color": "rgb(232, 230, 225)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Geist",
+          "size": 19,
+          "weight": "400",
+          "lineHeight": 1.55,
+          "letterSpacing": "normal",
+          "color": "rgb(160, 158, 153)"
+        }
+      },
+      "colors": {
+        "background": "#0a0a0c",
+        "surfaces": [
+          "#111114",
+          "#0a0a0c",
+          "#ff5a36",
+          "#16161b"
+        ],
+        "text": [
+          "#a09e99",
+          "#e8e6e1",
+          "#807f88",
+          "#6fe0cf"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "open the playground →",
+          "bg": "#ff5a36",
+          "color": "#0a0a0c",
+          "radius": "2px",
+          "height": 50,
+          "paddingX": 22,
+          "font": "JetBrains Mono",
+          "size": 14,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1280
     }
   },
   {
@@ -59200,6 +60077,159 @@
     }
   },
   {
+    "id": "leaf-landing",
+    "site": "leaf",
+    "url": "https://leaf.dipxsy.app",
+    "type": "landing",
+    "tags": [
+      "light",
+      "product",
+      "inline-chips",
+      "terminal",
+      "avatars",
+      "figure",
+      "open-source"
+    ],
+    "note": "The headline is built from coloured chips: 'Read [papers] [books] and [docs], review [diffs] and [pull requests]', each chip a file type. Below, a real figure from 'Attention is all you need' rendered in the terminal proves it.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/leaf-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/leaf-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "leaf | Terminal PDF and Markdown Reader & Git Review",
+      "fonts": [
+        "Geist",
+        "Geist Mono",
+        "Caveat"
+      ],
+      "type": {
+        "h1": {
+          "font": "Geist",
+          "size": 54,
+          "weight": "600",
+          "lineHeight": 1.2,
+          "letterSpacing": "-2.16px",
+          "color": "rgb(23, 23, 26)"
+        },
+        "h2": {
+          "font": "Geist",
+          "size": 46,
+          "weight": "600",
+          "lineHeight": 1.1,
+          "letterSpacing": "-1.61px",
+          "color": "rgb(23, 23, 26)"
+        },
+        "h3": {
+          "font": "Geist",
+          "size": 17,
+          "weight": "600",
+          "lineHeight": 1.55,
+          "letterSpacing": "-0.34px",
+          "color": "rgb(23, 23, 26)"
+        },
+        "body": {
+          "font": "Geist",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "-0.204px",
+          "color": "rgb(107, 107, 114)"
+        }
+      },
+      "colors": {
+        "background": "#f7f7f5",
+        "surfaces": [
+          "#ffffff",
+          "#f3f3f1"
+        ],
+        "text": [
+          "#6b6b72",
+          "#a3a3a9",
+          "#17171a",
+          "#4a4a52"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": "#17171a",
+          "radius": "50%",
+          "height": 69,
+          "paddingX": 0,
+          "font": "Geist",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": "#17171a",
+          "radius": "50%",
+          "height": 66,
+          "paddingX": 0,
+          "font": "Geist",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": "#17171a",
+          "radius": "50%",
+          "height": 63,
+          "paddingX": 0,
+          "font": "Geist",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": "#17171a",
+          "radius": "50%",
+          "height": 56,
+          "paddingX": 0,
+          "font": "Geist",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "v0.21.1\nLeaf runs on Windows",
+          "bg": "#ffffff",
+          "color": "#6b6b72",
+          "radius": "8px",
+          "height": 33,
+          "paddingX": 4,
+          "font": "Geist",
+          "size": 14,
+          "weight": "500"
+        },
+        {
+          "label": "curl",
+          "bg": "#ffffff",
+          "color": "#17171a",
+          "radius": "8px",
+          "height": 31,
+          "paddingX": 12,
+          "font": "Geist",
+          "size": 13,
+          "weight": "500"
+        }
+      ],
+      "contentWidth": 1120
+    }
+  },
+  {
     "id": "ledger-landing",
     "site": "Ledger",
     "url": "https://www.ledger.com",
@@ -63369,6 +64399,153 @@
     }
   },
   {
+    "id": "march-mad-css-landing",
+    "site": "March Mad CSS",
+    "url": "https://madcss.com",
+    "type": "landing",
+    "tags": [
+      "event",
+      "sports-poster",
+      "tickets",
+      "trading-cards",
+      "bracket",
+      "maximal",
+      "red"
+    ],
+    "note": "A CSS tournament dressed as March Madness: ticket stubs as the navigation, a championship crest over a crowd photo, the sixteen players as trading cards and a real bracket below. The theme is carried all the way, not just in the hero.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/march-mad-css-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/march-mad-css-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "March Mad CSS",
+      "fonts": [
+        "Inter",
+        "Alfa Slab One",
+        "DSEG7Classic"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "serif",
+          "size": 45,
+          "weight": "100",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(243, 55, 14)"
+        },
+        "h3": {
+          "font": "Inter",
+          "size": 18,
+          "weight": "800",
+          "lineHeight": 1.5,
+          "letterSpacing": "0.352px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Alfa Slab One",
+          "size": 36,
+          "weight": "500",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#f3370e",
+        "surfaces": [
+          "#000000",
+          "#f5eeda",
+          "#ffffff",
+          "#ffae00"
+        ],
+        "text": [
+          "#000000",
+          "#f3370e",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "MAD CSS\nHOME\nMAD CSS",
+          "bg": "#ffae00",
+          "color": "#000000",
+          "radius": "15px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Inter",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "THE PLAYERS\nROSTER\nTHE PLAYERS",
+          "bg": "#f5eeda",
+          "color": "#000000",
+          "radius": "15px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Inter",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "TOURNAMENT\nBRACKET\nTOURNAMENT",
+          "bg": "#f5eeda",
+          "color": "#000000",
+          "radius": "15px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Inter",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "TOP PICKS\nLEADERS\nTOP PICKS",
+          "bg": "#f5eeda",
+          "color": "#000000",
+          "radius": "15px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Inter",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "LOOT\nPRIZES\nLOOT",
+          "bg": "#f5eeda",
+          "color": "#000000",
+          "radius": "15px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Inter",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "GEAR\nMERCH\nGEAR",
+          "bg": "#f5eeda",
+          "color": "#000000",
+          "radius": "15px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Inter",
+          "size": 16,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1200
+    }
+  },
+  {
     "id": "marco-cornacchia-landing",
     "site": "Marco Cornacchia",
     "url": "https://www.marco.fyi",
@@ -65567,6 +66744,82 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "microinteraction-examples-in-css-javascript-landing",
+    "site": "Microinteractions",
+    "url": "https://microinteractions.dev",
+    "type": "landing",
+    "tags": [
+      "catalogue",
+      "light",
+      "live-demos",
+      "specs",
+      "sidebar",
+      "developer"
+    ],
+    "note": "A catalogue of micro-interactions where each entry is a live demo beside its spec: trigger, duration, easing curve drawn as a small graph. The spec sheet makes it a reference, not a gallery.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/microinteraction-examples-in-css-javascript-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/microinteraction-examples-in-css-javascript-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Microinteraction Examples in CSS & JavaScript",
+      "fonts": [
+        "Martian Grotesk",
+        "Martian Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Martian Grotesk",
+          "size": 32,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "-1.28px",
+          "color": "oklch(0.23 0.012 258.74)"
+        },
+        "h2": {
+          "font": "Martian Mono",
+          "size": 11,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "oklch(0.39 0.014 258.74)"
+        },
+        "h3": {
+          "font": "Martian Grotesk",
+          "size": 16,
+          "weight": "500",
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.32px",
+          "color": "oklch(0.23 0.012 258.74)"
+        },
+        "body": {
+          "font": "Martian Mono",
+          "size": 10,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "oklch(0.55 0.012 258.74)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [],
+        "text": []
+      },
+      "buttons": [],
+      "contentWidth": 1424
     }
   },
   {
@@ -93972,6 +95225,83 @@
     }
   },
   {
+    "id": "staune-haus-landing",
+    "site": "Staune Haus",
+    "url": "https://www.staune.haus",
+    "type": "landing",
+    "tags": [
+      "construction",
+      "blunt-copy",
+      "speech-bubble",
+      "framed-headline",
+      "blue",
+      "german"
+    ],
+    "note": "A prefab-house builder's headline 'BLÖD, WER SELBER BAUT.' (only a fool builds it himself) sits in a framed box with a speech-bubble tail over the house photo. Blunt copy and one graphic device make a modest trade site memorable.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/staune-haus-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/staune-haus-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Staune Haus – Blöd wer selber baut.",
+      "fonts": [
+        "Cannon-Regular",
+        "Cannon-Bold",
+        "Cannon-Black"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "Cannon-Black",
+          "size": 38,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 21, 77)"
+        },
+        "h3": {
+          "font": "Cannon-Bold",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Cannon-Regular",
+          "size": 28,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 21, 77)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#00154d",
+          "#dfefff",
+          "#ffffff"
+        ],
+        "text": [
+          "#ffffff",
+          "#00154d"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1080
+    }
+  },
+  {
     "id": "stedelijk-landing",
     "site": "Stedelijk",
     "url": "https://www.stedelijk.nl",
@@ -98945,6 +100275,110 @@
         }
       ],
       "contentWidth": 1440
+    }
+  },
+  {
+    "id": "talkto-landing",
+    "site": "TalkTo",
+    "url": "http://talkto.sh",
+    "type": "landing",
+    "tags": [
+      "light",
+      "product",
+      "agents",
+      "chat-log",
+      "ascii-packets",
+      "monospace",
+      "logos-grid"
+    ],
+    "note": "Messaging for coding agents shown as a channel log (agents posting 'build passed', 'preview is up') with ASCII packet lines ('ACK PROJECT.ZIP') flowing between them. The protocol is drawn, not described.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/talkto-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/talkto-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "TalkTo",
+      "fonts": [
+        "Geist",
+        "Paper Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Geist",
+          "size": 99,
+          "weight": "900",
+          "lineHeight": 0.9,
+          "letterSpacing": "-5.4648px",
+          "color": "rgb(21, 21, 21)"
+        },
+        "h2": {
+          "font": "Geist",
+          "size": 43,
+          "weight": "800",
+          "lineHeight": 1.02,
+          "letterSpacing": "-1.512px",
+          "color": "rgb(21, 21, 21)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Geist",
+          "size": 22,
+          "weight": "400",
+          "lineHeight": 1.35,
+          "letterSpacing": "normal",
+          "color": "rgb(88, 88, 83)"
+        }
+      },
+      "colors": {
+        "background": "#f4f4f1",
+        "surfaces": [
+          "#f4f4f1",
+          "#ffffff",
+          "#ecece7",
+          "#151515",
+          "#000000"
+        ],
+        "text": [
+          "#151515",
+          "#585853",
+          "#a300a3",
+          "#f4f4f1"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Sign in\n→",
+          "bg": "#151515",
+          "color": "#f4f4f1",
+          "radius": "0px",
+          "height": 36,
+          "paddingX": 16,
+          "font": "Geist",
+          "size": 14,
+          "weight": "500"
+        },
+        {
+          "label": "Sign in\n→",
+          "bg": "#151515",
+          "color": "#f4f4f1",
+          "radius": "0px",
+          "height": 48,
+          "paddingX": 22,
+          "font": "Geist",
+          "size": 16,
+          "weight": "500"
+        }
+      ],
+      "contentWidth": 1008
     }
   },
   {
@@ -105397,6 +106831,84 @@
         }
       ],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "ui-sdk-landing",
+    "site": "UI SDK",
+    "url": "https://ui-sdk.dev",
+    "type": "landing",
+    "tags": [
+      "light",
+      "dev-tool",
+      "huge-headline",
+      "explainer-box",
+      "diagram",
+      "behaviors"
+    ],
+    "note": "A huge plain headline, then a '/wait-what' box that explains the idea in a few short paragraphs beside an annotated diagram of a Select broken into behaviours (createPopup, createSelection, createTypeahead). The concept is taught before the docs.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/ui-sdk-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/ui-sdk-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "UI SDK",
+      "fonts": [
+        "Geist",
+        "Geist Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Geist",
+          "size": 96,
+          "weight": "450",
+          "lineHeight": 1.02,
+          "letterSpacing": "-4.32px",
+          "color": "lab(2.75381 0 0)"
+        },
+        "h2": {
+          "font": "Geist",
+          "size": 72,
+          "weight": "450",
+          "lineHeight": 1.08,
+          "letterSpacing": "-3.24px",
+          "color": "lab(2.75381 0 0)"
+        },
+        "h3": {
+          "font": "Geist",
+          "size": 36,
+          "weight": "450",
+          "lineHeight": 1.25,
+          "letterSpacing": "-1.26px",
+          "color": "lab(2.75381 0 0)"
+        },
+        "body": {
+          "font": "Geist",
+          "size": 86,
+          "weight": "450",
+          "lineHeight": 0.82,
+          "letterSpacing": "-5.18829px",
+          "color": "lab(2.75381 0 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [],
+        "text": [
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1248
     }
   },
   {

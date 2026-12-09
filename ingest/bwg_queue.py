@@ -67,7 +67,7 @@ def outbound(page: str) -> dict | None:
     if DEEP.search(path + "/") or path.count("/") > 1 or re.search(r"github\.com|youtube|twitter|x\.com/", m.group(1)):
         return None
     t = re.search(r"<title>([^<|]+)", doc)
-    name = html.unescape(t.group(1)).strip().split(" | ")[0].split(" – ")[0][:60] if t else page.rstrip("/").rsplit("/", 1)[-1]
+    name = re.split(r" [|–—·•-] |: |\. ", html.unescape(t.group(1)).strip())[0][:40] if t else page.rstrip("/").rsplit("/", 1)[-1]
     return {"site": name, "url": m.group(1).rstrip("/"), "type": "landing", "tags": [],
             "note": "", "via": "bestwebsite.gallery"}
 
