@@ -16416,5 +16416,122 @@
    "categories"
   ],
   "note": "A product photographer's whole archive as one dense grid of 112 small thumbnails on black, with three category words and the image count at the bottom. No hero, no featured project: volume is the argument."
+ },
+ {
+  "site": "Ben Holmes",
+  "type": "landing",
+  "url": "https://bholmes.dev",
+  "tags": [
+   "personal",
+   "dark",
+   "developer",
+   "video",
+   "retro-device",
+   "illustration",
+   "playful"
+  ],
+  "note": "A developer who makes videos shows them inside a drawn retro TV with Play and Random buttons, and opens on a cartoon tablet face with Watch and Draw buttons. The channel is presented as a device you operate, not as a grid of thumbnails."
+ },
+ {
+  "site": "Departure Mono",
+  "type": "landing",
+  "url": "https://departuremono.com",
+  "tags": [
+   "type-foundry",
+   "monospace",
+   "specimen",
+   "in-use",
+   "fiction",
+   "table",
+   "grey"
+  ],
+  "note": "A free pixel monospace sold through a fiction: a research-lab letter, an access badge and a spaceport departures board, all set in the font. The specimen is the font in use on the documents it was drawn for."
+ },
+ {
+  "site": "Elyx Design",
+  "type": "landing",
+  "url": "https://elyx.design",
+  "tags": [
+   "manifesto",
+   "product",
+   "serif",
+   "question-headline",
+   "scribble",
+   "highlighter",
+   "beige"
+  ],
+  "note": "A design tool's homepage is an argument: a question as the headline (\"Are design tools still relevant in the age of AI?\"), one tangled scribble, then short paragraphs with highlighter marks on the key phrases. No product shot, no feature list: it recruits beta users by taking a position."
+ },
+ {
+  "site": "Fossheim",
+  "type": "landing",
+  "url": "https://fossheim.io",
+  "tags": [
+   "personal",
+   "accessibility",
+   "plain",
+   "availability",
+   "serif",
+   "yellow-box",
+   "text-first"
+  ],
+  "note": "An accessibility consultant's page is plain readable text with one yellow box: what she does, how to reach her and when she is next available (March 2026). Availability up front saves the visitor a message."
+ },
+ {
+  "site": "KIKK Festival 2022",
+  "type": "landing",
+  "url": "https://www.kikk.be",
+  "tags": [
+   "festival",
+   "editorial",
+   "grayscale",
+   "huge-type",
+   "stats",
+   "vertical-labels",
+   "grid"
+  ],
+  "note": "A festival that calls itself an ecosystem: huge black 'ART SCIENCE & TECH', a black stat block (8 active projects, 15 years), then each part (festival, pavilion, lab) as a grayscale photo tile with its name. Vertical labels in the left gutter name each section."
+ },
+ {
+  "site": "Money in check",
+  "type": "landing",
+  "url": "https://moneyincheck.org",
+  "tags": [
+   "book",
+   "editorial",
+   "serif",
+   "green",
+   "huge-title",
+   "cutout",
+   "inline-illustrations"
+  ],
+  "note": "A novel's site set as a book cover: giant green serif title with a chess knight cut out over it, then the blurb in large light serif with small line drawings set inside the sentences. Typography and one object carry it."
+ },
+ {
+  "site": "Spring/Summer",
+  "type": "landing",
+  "url": "https://springsummer.dk",
+  "tags": [
+   "studio",
+   "one-colour",
+   "coral",
+   "huge-type",
+   "client-grid"
+  ],
+  "note": "A Copenhagen studio paints the whole page one coral red: intro paragraph, a giant 'HEY YOU!', case images, and a client list in the same red. One flat colour from top to bottom is the identity."
+ },
+ {
+  "site": "VoidZero",
+  "type": "landing",
+  "url": "https://voidzero.dev",
+  "tags": [
+   "dev-tool",
+   "open-source",
+   "light-to-dark",
+   "isometric",
+   "status-chip",
+   "logos"
+  ],
+  "note": "The JavaScript tooling company opens light and quiet: a 'prod server / running' chip above the headline and one isometric line drawing with labelled parts. It then turns dark for the open-source products (Vite, Vitest, Rolldown), each with a terminal."
  }
 ]

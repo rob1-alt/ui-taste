@@ -20681,6 +20681,81 @@
     }
   },
   {
+    "id": "ben-holmes-landing",
+    "site": "Ben Holmes",
+    "url": "https://bholmes.dev",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "dark",
+      "developer",
+      "video",
+      "retro-device",
+      "illustration",
+      "playful"
+    ],
+    "note": "A developer who makes videos shows them inside a drawn retro TV with Play and Random buttons, and opens on a cartoon tablet face with Watch and Draw buttons. The channel is presented as a device you operate, not as a grid of thumbnails.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/ben-holmes-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1852
+      },
+      "mobile": {
+        "file": "screens/ben-holmes-landing-mobile.jpg",
+        "width": 390,
+        "height": 1391
+      }
+    },
+    "tokens": {
+      "title": "Ben Holmes",
+      "fonts": [
+        "Atkinson",
+        "Ranga"
+      ],
+      "type": {
+        "h1": {
+          "font": "Ranga",
+          "size": 115,
+          "weight": "400",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Atkinson",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": 1.35,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Atkinson",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": 1.35,
+          "letterSpacing": "normal",
+          "color": "oklch(0.704 0.04 256.788)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#0034ff",
+          "#ffffff"
+        ],
+        "text": [
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 960
+    }
+  },
+  {
     "id": "ben-mingo-landing",
     "site": "Ben Mingo",
     "url": "http://www.benmingo.com",
@@ -32336,6 +32411,83 @@
     }
   },
   {
+    "id": "departure-mono-landing",
+    "site": "Departure Mono",
+    "url": "https://departuremono.com",
+    "type": "landing",
+    "tags": [
+      "type-foundry",
+      "monospace",
+      "specimen",
+      "in-use",
+      "fiction",
+      "table",
+      "grey"
+    ],
+    "note": "A free pixel monospace sold through a fiction: a research-lab letter, an access badge and a spaceport departures board, all set in the font. The specimen is the font in use on the documents it was drawn for.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/departure-mono-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/departure-mono-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Departure Mono",
+      "fonts": [
+        "Departure Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Departure Mono",
+          "size": 88,
+          "weight": "400",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h2": {
+          "font": "Departure Mono",
+          "size": 44,
+          "weight": "400",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Departure Mono",
+          "size": 11,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(108, 108, 88)"
+        }
+      },
+      "colors": {
+        "background": "#222222",
+        "surfaces": [
+          "#eeeeee",
+          "#bccabb",
+          "#cccccc"
+        ],
+        "text": [
+          "#444444",
+          "#6c6c58",
+          "#333333"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1440
+    }
+  },
+  {
     "id": "descript-landing",
     "site": "Descript",
     "url": "https://www.descript.com",
@@ -36890,6 +37042,96 @@
       },
       "buttons": [],
       "contentWidth": 1152
+    }
+  },
+  {
+    "id": "elyx-design-landing",
+    "site": "Elyx Design",
+    "url": "https://elyx.design",
+    "type": "landing",
+    "tags": [
+      "manifesto",
+      "product",
+      "serif",
+      "question-headline",
+      "scribble",
+      "highlighter",
+      "beige"
+    ],
+    "note": "A design tool's homepage is an argument: a question as the headline (\"Are design tools still relevant in the age of AI?\"), one tangled scribble, then short paragraphs with highlighter marks on the key phrases. No product shot, no feature list: it recruits beta users by taking a position.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/elyx-design-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/elyx-design-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Elyx · Where design means more",
+      "fonts": [
+        "Söhne",
+        "Tiempos Headline"
+      ],
+      "type": {
+        "h1": {
+          "font": "Tiempos Headline",
+          "size": 92,
+          "weight": "700",
+          "lineHeight": 1.07,
+          "letterSpacing": "normal",
+          "color": "rgb(69, 69, 69)"
+        },
+        "h2": {
+          "font": "Tiempos Headline",
+          "size": 80,
+          "weight": "400",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(238, 238, 238)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Söhne",
+          "size": 32,
+          "weight": "400",
+          "lineHeight": 1.44,
+          "letterSpacing": "normal",
+          "color": "rgb(74, 74, 71)"
+        }
+      },
+      "colors": {
+        "background": "#131313",
+        "surfaces": [
+          "#131313",
+          "#ecebe6",
+          "#ffffff"
+        ],
+        "text": [
+          "#4a4a47",
+          "#454545",
+          "#151515"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Join the private beta",
+          "bg": "#ffffff",
+          "color": "#151515",
+          "radius": "999px",
+          "height": 56,
+          "paddingX": 24,
+          "font": "Söhne",
+          "size": 18,
+          "weight": "600"
+        }
+      ],
+      "contentWidth": 1286
     }
   },
   {
@@ -42427,6 +42669,103 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "fossheim-landing",
+    "site": "Fossheim",
+    "url": "https://fossheim.io",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "accessibility",
+      "plain",
+      "availability",
+      "serif",
+      "yellow-box",
+      "text-first"
+    ],
+    "note": "An accessibility consultant's page is plain readable text with one yellow box: what she does, how to reach her and when she is next available (March 2026). Availability up front saves the visitor a message.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/fossheim-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/fossheim-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Sarah L. Fossheim",
+      "fonts": [
+        "Roboto",
+        "Arial",
+        "RecoletaMedium"
+      ],
+      "type": {
+        "h1": {
+          "font": "RecoletaBlack",
+          "size": 96,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(20, 37, 46)"
+        },
+        "h2": {
+          "font": "RecoletaSemiBold",
+          "size": 28,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(5, 17, 12)"
+        },
+        "h3": {
+          "font": "RecoletaMedium",
+          "size": 40,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(20, 37, 46)"
+        },
+        "body": {
+          "font": "Roboto",
+          "size": 28,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "rgb(20, 37, 46)"
+        }
+      },
+      "colors": {
+        "background": "#fbf4e9",
+        "surfaces": [
+          "#ffffff",
+          "#efdd6c",
+          "#ebdcf8"
+        ],
+        "text": [
+          "#14252e",
+          "#05110c"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Hire me",
+          "bg": "#ebdcf8",
+          "color": "#05110c",
+          "radius": "3px",
+          "height": 44,
+          "paddingX": 16,
+          "font": "Roboto",
+          "size": 21,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 900
     }
   },
   {
@@ -56763,6 +57102,102 @@
     }
   },
   {
+    "id": "kikk-festival-2022-landing",
+    "site": "KIKK Festival 2022",
+    "url": "https://www.kikk.be",
+    "type": "landing",
+    "tags": [
+      "festival",
+      "editorial",
+      "grayscale",
+      "huge-type",
+      "stats",
+      "vertical-labels",
+      "grid"
+    ],
+    "note": "A festival that calls itself an ecosystem: huge black 'ART SCIENCE & TECH', a black stat block (8 active projects, 15 years), then each part (festival, pavilion, lab) as a grayscale photo tile with its name. Vertical labels in the left gutter name each section.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/kikk-festival-2022-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/kikk-festival-2022-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "KIKK ASBL — Art × Tech × Community",
+      "fonts": [
+        "Inter Tight",
+        "Poppins"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter Tight",
+          "size": 173,
+          "weight": "900",
+          "lineHeight": 0.8,
+          "letterSpacing": "normal",
+          "color": "rgb(17, 17, 17)"
+        },
+        "h2": {
+          "font": "Inter Tight",
+          "size": 112,
+          "weight": "700",
+          "lineHeight": 0.85,
+          "letterSpacing": "normal",
+          "color": "rgb(17, 17, 17)"
+        },
+        "h3": {
+          "font": "Inter Tight",
+          "size": 30,
+          "weight": "700",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(17, 17, 17)"
+        },
+        "body": {
+          "font": "Poppins",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": 1.63,
+          "letterSpacing": "normal",
+          "color": "rgb(102, 102, 102)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#111111"
+        ],
+        "text": [
+          "#666666",
+          "#111111",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "FR",
+          "bg": "#ffffff",
+          "color": "#111111",
+          "radius": "0px",
+          "height": 38,
+          "paddingX": 16,
+          "font": "Inter Tight",
+          "size": 12,
+          "weight": "600"
+        }
+      ],
+      "contentWidth": 1440
+    }
+  },
+  {
     "id": "kilo-landing",
     "site": "Kilo",
     "url": "http://kilodesign.dk",
@@ -66783,6 +67218,90 @@
           "weight": "500"
         }
       ],
+      "contentWidth": 1440
+    }
+  },
+  {
+    "id": "money-in-check-landing",
+    "site": "Money in check",
+    "url": "https://moneyincheck.org",
+    "type": "landing",
+    "tags": [
+      "book",
+      "editorial",
+      "serif",
+      "green",
+      "huge-title",
+      "cutout",
+      "inline-illustrations"
+    ],
+    "note": "A novel's site set as a book cover: giant green serif title with a chess knight cut out over it, then the blurb in large light serif with small line drawings set inside the sentences. Typography and one object carry it.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/money-in-check-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/money-in-check-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Money in Check — A novel by Óscar Pérez",
+      "fonts": [
+        "PP Editorial Old",
+        "Liu Jian Mao Cao",
+        "Helvetica Neue"
+      ],
+      "type": {
+        "h1": {
+          "font": "PP Editorial Old",
+          "size": 283,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(0, 132, 106)"
+        },
+        "h2": {
+          "font": "PP Editorial Old",
+          "size": 40,
+          "weight": "200",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "PP Editorial Old",
+          "size": 19,
+          "weight": "400",
+          "lineHeight": 1.52,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "PP Editorial Old",
+          "size": 27,
+          "weight": "200",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#e9e9e9",
+        "surfaces": [
+          "#d1d2d2"
+        ],
+        "text": [
+          "#acacac",
+          "#000000",
+          "#00846a"
+        ]
+      },
+      "buttons": [],
       "contentWidth": 1440
     }
   },
@@ -93059,6 +93578,78 @@
     }
   },
   {
+    "id": "spring-summer-landing",
+    "site": "Spring/Summer",
+    "url": "https://springsummer.dk",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "one-colour",
+      "coral",
+      "huge-type",
+      "client-grid"
+    ],
+    "note": "A Copenhagen studio paints the whole page one coral red: intro paragraph, a giant 'HEY YOU!', case images, and a client list in the same red. One flat colour from top to bottom is the identity.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/spring-summer-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/spring-summer-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Spring/Summer | Award-Winning Shopify, Sanity & Brand Agency",
+      "fonts": [
+        "Supply",
+        "Montreal",
+        "Grotesk"
+      ],
+      "type": {
+        "h1": {
+          "font": "Montreal",
+          "size": 43,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "0.864px",
+          "color": "rgb(222, 220, 211)"
+        },
+        "h2": {
+          "font": "Supply",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "0.12px",
+          "color": "rgb(222, 220, 211)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Montreal",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "0.36px",
+          "color": "rgb(222, 220, 211)"
+        }
+      },
+      "colors": {
+        "background": "#f74b4b",
+        "surfaces": [],
+        "text": [
+          "#ffffff",
+          "#dedcd3"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1440
+    }
+  },
+  {
     "id": "squarespace-landing",
     "site": "Squarespace",
     "url": "https://www.squarespace.com",
@@ -107468,6 +108059,92 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "voidzero-landing",
+    "site": "VoidZero",
+    "url": "https://voidzero.dev",
+    "type": "landing",
+    "tags": [
+      "dev-tool",
+      "open-source",
+      "light-to-dark",
+      "isometric",
+      "status-chip",
+      "logos"
+    ],
+    "note": "The JavaScript tooling company opens light and quiet: a 'prod server / running' chip above the headline and one isometric line drawing with labelled parts. It then turns dark for the open-source products (Vite, Vitest, Rolldown), each with a terminal.",
+    "captured": "2026-12-09",
+    "screens": {
+      "desktop": {
+        "file": "screens/voidzero-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/voidzero-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "VoidZero | The JavaScript Tooling company",
+      "fonts": [
+        "APK Protocol",
+        "KH Teka Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "APK Protocol",
+          "size": 60,
+          "weight": "500",
+          "lineHeight": 1.12,
+          "letterSpacing": "-3px",
+          "color": "rgb(22, 23, 29)"
+        },
+        "h2": {
+          "font": "APK Protocol",
+          "size": 48,
+          "weight": "500",
+          "lineHeight": 1,
+          "letterSpacing": "-1.2px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": {
+          "font": "APK Protocol",
+          "size": 40,
+          "weight": "500",
+          "lineHeight": 1.33,
+          "letterSpacing": "-1px",
+          "color": "rgb(22, 23, 29)"
+        },
+        "body": {
+          "font": "APK Protocol",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.56,
+          "letterSpacing": "normal",
+          "color": "rgb(59, 52, 64)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#16171d",
+          "#14121a",
+          "#00b442"
+        ],
+        "text": [
+          "#3b3440",
+          "#ffffff",
+          "#16171d",
+          "#867e8e"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1440
     }
   },
   {
