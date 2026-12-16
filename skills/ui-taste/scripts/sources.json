@@ -16898,5 +16898,173 @@
    "dark"
   ],
   "note": "The homepage is the tool: a list of 197 coding fonts on the left and a full code sample set in the selected font on the right, ready to compare. No pitch, no hero."
+ },
+ {
+  "site": "Alpine Day 2021",
+  "type": "landing",
+  "url": "https://alpineday.com",
+  "tags": [
+   "event",
+   "playful",
+   "illustration-brand",
+   "3d-scene",
+   "handwritten",
+   "light"
+  ],
+  "note": "A framework conference page told as a snow globe: clay trees, reindeer and a wooden sign carrying the date, then hand-drawn dashed paths and a brush-script headline. The event's mood is the page, not a speaker grid."
+ },
+ {
+  "site": "Archives Design",
+  "type": "landing",
+  "url": "https://archives.design",
+  "tags": [
+   "catalogue",
+   "collection",
+   "search-first",
+   "cover-grid",
+   "dark-tiles",
+   "light"
+  ],
+  "note": "The homepage is the collection: a search bar and five filters (classification, colours, year, language, availability), then a grid of scanned covers on dark tiles. No pitch, the archive is the argument."
+ },
+ {
+  "site": "Candela Office",
+  "type": "landing",
+  "url": "https://candelaoffice.com",
+  "tags": [
+   "studio",
+   "photo-column",
+   "product-photography",
+   "minimal",
+   "white",
+   "objects"
+  ],
+  "note": "An office shown as a single column of still-life photos of its objects (a desk, a coffee, a paper roll, cardboard boxes, a sign), no headline. Objects set the tone a sentence would only describe."
+ },
+ {
+  "site": "DOM Events",
+  "type": "landing",
+  "url": "https://domevents.dev",
+  "tags": [
+   "tool-as-homepage",
+   "interactive",
+   "yellow",
+   "bold-color",
+   "dev-tool",
+   "education"
+  ],
+  "note": "An explainer that is a playground: nested parent/child/grandchild boxes you dispatch events through, with a legend panel of phases and options. Yellow full-bleed background, chunky bordered panels, no marketing copy at all."
+ },
+ {
+  "site": "Fontsource",
+  "type": "landing",
+  "url": "https://fontsource.org",
+  "tags": [
+   "tool-as-homepage",
+   "catalogue",
+   "type-specimen",
+   "search-first",
+   "card-grid",
+   "light"
+  ],
+  "note": "The font catalogue is the homepage: search, filters, a size slider, then 2,381 families each set in the same pangram. Comparing the product is the first thing you do."
+ },
+ {
+  "site": "Gaspard Courrier",
+  "type": "landing",
+  "url": "https://gaspardcourrier.com",
+  "tags": [
+   "personal",
+   "colour-blocks",
+   "numbered-sections",
+   "menu-as-homepage",
+   "giant-numerals",
+   "bold-color"
+  ],
+  "note": "A portfolio whose homepage is six loud tiles (who I am, my work, what I do, my journey, what's next, contact) with giant numerals cut by the tile edges. The menu is the whole design."
+ },
+ {
+  "site": "GRID",
+  "type": "landing",
+  "url": "https://grid.malven.co",
+  "tags": [
+   "reference",
+   "cheatsheet",
+   "dark",
+   "monospace",
+   "diagrams",
+   "dev-tool"
+  ],
+  "note": "A CSS grid cheat sheet: every property listed with a tiny diagram beside its value on a dark page set in mono. One reference screen, no hero, dense and scannable."
+ },
+ {
+  "site": "Knights of the Flexbox Table",
+  "type": "landing",
+  "url": "https://knightsoftheflexboxtable.com",
+  "tags": [
+   "game",
+   "education",
+   "dark",
+   "pixel-art",
+   "interactive",
+   "dev-tool"
+  ],
+  "note": "Tailwind flexbox taught as a dungeon game: a pixel-art map, a code box to type classes into and a 'next dungeon' button. The lesson is played, banners and torches frame it."
+ },
+ {
+  "site": "Mambo Mambo",
+  "type": "landing",
+  "url": "http://mambomambo.ca",
+  "tags": [
+   "studio",
+   "3d-objects",
+   "script-accent",
+   "circle-crops",
+   "light",
+   "french"
+  ],
+  "note": "A Quebec studio: the headline mixes a sans with one handwritten word ('façonner'), and each project is a soft 3D object in a circle on a white card. One script word gives the warmth, the rest stays quiet."
+ },
+ {
+  "site": "Ryodgie",
+  "type": "landing",
+  "url": "https://ryodgie.com",
+  "tags": [
+   "personal",
+   "dark",
+   "editorial",
+   "fashion",
+   "blackletter",
+   "work-grid"
+  ],
+  "note": "A designer's portfolio as fashion spreads on black: a blackletter 'NYC' over portrait photos, a cream PRADA layout, small mono captions. Work shown as magazine pages, not thumbnails."
+ },
+ {
+  "site": "Peter Kröner",
+  "type": "landing",
+  "url": "https://www.peterkroener.de",
+  "tags": [
+   "personal",
+   "serif",
+   "letter",
+   "paper-card",
+   "old-web",
+   "red-accent"
+  ],
+  "note": "A German developer's homepage is one long letter on a paper card: serif headline listing his expertise, bold first paragraph, 'Mieten Sie mich!' and a list of links in red. Reads as a person writing, not a template."
+ },
+ {
+  "site": "Unicode Arrows",
+  "type": "landing",
+  "url": "https://unicodearrows.com",
+  "tags": [
+   "reference",
+   "catalogue",
+   "dark",
+   "cards",
+   "merch",
+   "monospace"
+  ],
+  "note": "The unicode arrows block as a table of glyphs with code points, framed by a wall of arrows behind a stencil wordmark, then a shop of arrow merch. A spec table made into a brand."
  }
 ]

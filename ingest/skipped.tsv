@@ -2621,3 +2621,44 @@ https://www.theatrejs.com	generic product or library page
 https://unlighthouse.dev	generic product or library page
 https://threlte.xyz	hero only
 https://wordmark.it	hero only
+https://vite-rollup-plugins.patak.dev	broken (URLError) (prefilter)
+https://accessibility.digital.gov	broken (URLError) (prefilter)
+https://csshell.dev/?ref=refind	blocked (http 429) (prefilter)
+https://graphcdn.io	redirects off-site (stellate.co) (prefilter)
+https://pinia.esm.dev	redirects off-site (pinia.vuejs.org) (prefilter)
+https://www.fetoolkit.io	broken (http 503) (prefilter)
+https://sonarcloud.io	redirects off-site (sonarsource.com) (prefilter)
+https://jamstack.wtf	broken (http 410) (prefilter)
+https://windicss.netlify.app	redirects off-site (windicss.org) (prefilter)
+https://blocks.wickedtemplates.com	blocked (http 429) (prefilter)
+https://vue-notion.now.sh	redirects off-site (vue-notion.vercel.app) (prefilter)
+https://www.viget.com	blocked (http 429) (prefilter)
+https://hotwire.dev	redirects off-site (hotwired.dev) (prefilter)
+https://stories.lol	broken (URLError) (prefilter)
+https://www.typogrep.de	broken (URLError) (prefilter)
+https://figmamanager.com	broken (URLError) (prefilter)
+https://ui-devtools.com	blocked (http 403) (prefilter)
+https://squircley.app	broken (URLError) (prefilter)
+https://headlessui.dev	redirects off-site (headlessui.com) (prefilter)
+https://www.dropbase.io/?ref=producthunt	broken (URLError) (prefilter)
+https://designsystemsforfigma.com	broken (URLError) (prefilter)
+https://beamroom.com	newsletter modal, commerce
+https://bedrock.mxstbr.com	generic SaaS boilerplate
+https://chartscss.org	generic library page
+https://chrishalaska.com	generic personal page
+https://colorslurp.com	generic app page
+https://enroute.cc	bot wall
+https://fieldunit.co	hero only on desktop
+https://www.flagpack.xyz	bot wall
+https://francoisbach.com	generic portfolio
+https://vueuse.org	sale banner, generic cards
+https://hypercolor.dev	bot wall
+https://www.lightgalleryjs.com	generic library page
+https://niallhodsonphotography.com	nearly empty
+https://omglord.com	newsletter modal
+https://peeky.netlify.app	generic library page
+https://yesviz.com	consent modal and ads
+https://splidejs.com	generic library page
+https://splitbee.io	shutdown notice
+https://www.unfiltrdstudio.com	hero only
+https://www.uxtoast.com	generic course site

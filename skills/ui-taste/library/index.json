@@ -14154,6 +14154,80 @@
     }
   },
   {
+    "id": "alpine-day-2021-landing",
+    "site": "Alpine Day 2021",
+    "url": "https://alpineday.com",
+    "type": "landing",
+    "tags": [
+      "event",
+      "playful",
+      "illustration-brand",
+      "3d-scene",
+      "handwritten",
+      "light"
+    ],
+    "note": "A framework conference page told as a snow globe: clay trees, reindeer and a wooden sign carrying the date, then hand-drawn dashed paths and a brush-script headline. The event's mood is the page, not a speaker grid.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/alpine-day-2021-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/alpine-day-2021-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Alpine Day 2021",
+      "fonts": [
+        "ui-sans-serif",
+        "NationalForestRegular"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "NationalForestRegular",
+          "size": 72,
+          "weight": "400",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(94, 72, 67)"
+        },
+        "h3": {
+          "font": "ui-sans-serif",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.33,
+          "letterSpacing": "normal",
+          "color": "rgb(234, 227, 183)"
+        },
+        "body": {
+          "font": "ui-sans-serif",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#3dd1e7"
+        ],
+        "text": [
+          "#5e4843",
+          "#000000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "alt-border-landing",
     "site": "Alt-Border",
     "url": "https://www.alt-border.com",
@@ -25210,6 +25284,76 @@
     }
   },
   {
+    "id": "candela-office-landing",
+    "site": "Candela Office",
+    "url": "https://candelaoffice.com",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "photo-column",
+      "product-photography",
+      "minimal",
+      "white",
+      "objects"
+    ],
+    "note": "An office shown as a single column of still-life photos of its objects (a desk, a coffee, a paper roll, cardboard boxes, a sign), no headline. Objects set the tone a sentence would only describe.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/candela-office-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/candela-office-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Candela Office — Digital & Creative Agency, Barcelona",
+      "fonts": [
+        "Clarendon"
+      ],
+      "type": {
+        "h1": {
+          "font": "Clarendon",
+          "size": 43,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(18, 16, 14)"
+        },
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "Clarendon",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": 1.35,
+          "letterSpacing": "normal",
+          "color": "rgb(18, 16, 14)"
+        }
+      },
+      "colors": {
+        "background": "#fbfaf8",
+        "surfaces": [
+          "#c9cbc9",
+          "#c9cac3",
+          "#c1bdb3",
+          "#dadfdd",
+          "#c9c7c0"
+        ],
+        "text": [
+          "#12100e",
+          "#8a847a"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "capacities-landing",
     "site": "Capacities",
     "url": "https://capacities.io",
@@ -35273,6 +35417,152 @@
     }
   },
   {
+    "id": "dom-events-landing",
+    "site": "DOM Events",
+    "url": "https://domevents.dev",
+    "type": "landing",
+    "tags": [
+      "tool-as-homepage",
+      "interactive",
+      "yellow",
+      "bold-color",
+      "dev-tool",
+      "education"
+    ],
+    "note": "An explainer that is a playground: nested parent/child/grandchild boxes you dispatch events through, with a legend panel of phases and options. Yellow full-bleed background, chunky bordered panels, no marketing copy at all.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/dom-events-landing-desktop.jpg",
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": {
+        "file": "screens/dom-events-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Explore DOM Events 👩‍🔬",
+      "fonts": [
+        "Nunito"
+      ],
+      "type": {
+        "h1": {
+          "font": "Nunito",
+          "size": 18,
+          "weight": "800",
+          "lineHeight": 1,
+          "letterSpacing": "0.9px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Nunito",
+          "size": 18,
+          "weight": "800",
+          "lineHeight": 1,
+          "letterSpacing": "0.9px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": {
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "0.32px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": null
+      },
+      "colors": {
+        "background": "#ffdc42",
+        "surfaces": [
+          "#ffffff",
+          "#eeeef2",
+          "#8f909e",
+          "#292a3d",
+          "#ffdc42"
+        ],
+        "text": [
+          "#000000",
+          "#0a0a0f",
+          "#ffffff",
+          "#292a3d"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Event\n👋",
+          "bg": "#eeeef2",
+          "color": "#0a0a0f",
+          "radius": "2px",
+          "height": 48,
+          "paddingX": 8,
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Event target\nNODE",
+          "bg": "#eeeef2",
+          "color": "#0a0a0f",
+          "radius": "2px",
+          "height": 48,
+          "paddingX": 8,
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Phases",
+          "bg": "#eeeef2",
+          "color": "#0a0a0f",
+          "radius": "2px",
+          "height": 48,
+          "paddingX": 8,
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Event options",
+          "bg": "#eeeef2",
+          "color": "#0a0a0f",
+          "radius": "2px",
+          "height": 48,
+          "paddingX": 8,
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Event listener",
+          "bg": "#eeeef2",
+          "color": "#0a0a0f",
+          "radius": "2px",
+          "height": 48,
+          "paddingX": 8,
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400"
+        },
+        {
+          "label": "Listener options\n1",
+          "bg": "#eeeef2",
+          "color": "#0a0a0f",
+          "radius": "2px",
+          "height": 48,
+          "paddingX": 8,
+          "font": "Nunito",
+          "size": 16,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "dore-partnership-landing",
     "site": "Dore Partnership",
     "url": "https://dorepartnership.com",
@@ -43221,6 +43511,95 @@
     }
   },
   {
+    "id": "fontsource-landing",
+    "site": "Fontsource",
+    "url": "https://fontsource.org",
+    "type": "landing",
+    "tags": [
+      "tool-as-homepage",
+      "catalogue",
+      "type-specimen",
+      "search-first",
+      "card-grid",
+      "light"
+    ],
+    "note": "The font catalogue is the homepage: search, filters, a size slider, then 2,381 families each set in the same pangram. Comparing the product is the first thing you do.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/fontsource-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/fontsource-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Fontsource — Download & Self-Host Open-Source Fonts",
+      "fonts": [
+        "IBM Plex Sans Variable",
+        "Inter Variable",
+        "JetBrains Mono Variable"
+      ],
+      "type": {
+        "h1": null,
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "IBM Plex Sans Variable",
+          "size": 15,
+          "weight": "400",
+          "lineHeight": 1.55,
+          "letterSpacing": "normal",
+          "color": "rgb(1, 17, 44)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#f5f7f9",
+          "#e1e3ec",
+          "#625bf8"
+        ],
+        "text": [
+          "#01112c",
+          "#52617a",
+          "#868e96",
+          "#625bf8"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Sentence",
+          "bg": "#ffffff",
+          "color": "#01112c",
+          "radius": "4px",
+          "height": 40,
+          "paddingX": 16,
+          "font": "IBM Plex Sans Variable",
+          "size": 14,
+          "weight": "400"
+        },
+        {
+          "label": "Clear filters",
+          "bg": "#ffffff",
+          "color": "#01112c",
+          "radius": "4px",
+          "height": 40,
+          "paddingX": 16,
+          "font": "IBM Plex Sans Variable",
+          "size": 14,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1440
+    }
+  },
+  {
     "id": "for-good-design-lab-landing",
     "site": "For Good Design Lab",
     "url": "https://www.forgooddesignlab.com",
@@ -45310,6 +45689,69 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "gaspard-courrier-landing",
+    "site": "Gaspard Courrier",
+    "url": "https://gaspardcourrier.com",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "colour-blocks",
+      "numbered-sections",
+      "menu-as-homepage",
+      "giant-numerals",
+      "bold-color"
+    ],
+    "note": "A portfolio whose homepage is six loud tiles (who I am, my work, what I do, my journey, what's next, contact) with giant numerals cut by the tile edges. The menu is the whole design.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/gaspard-courrier-landing-desktop.jpg",
+        "width": 1440,
+        "height": 900
+      },
+      "mobile": {
+        "file": "screens/gaspard-courrier-landing-mobile.jpg",
+        "width": 390,
+        "height": 844
+      }
+    },
+    "tokens": {
+      "title": "Gaspard Courrier - Motion Designer",
+      "fonts": [
+        "Archivo"
+      ],
+      "type": {
+        "h1": {
+          "font": "Archivo",
+          "size": 32,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(10, 10, 10)"
+        },
+        "h2": null,
+        "h3": null,
+        "body": null
+      },
+      "colors": {
+        "background": "#0a0a0a",
+        "surfaces": [
+          "#0a0a0a",
+          "#a9acb4",
+          "#ff1fcb",
+          "#1592ff",
+          "#ff4b12"
+        ],
+        "text": [
+          "#0a0a0a",
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 749
     }
   },
   {
@@ -47780,6 +48222,81 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "grid-landing",
+    "site": "GRID",
+    "url": "https://grid.malven.co",
+    "type": "landing",
+    "tags": [
+      "reference",
+      "cheatsheet",
+      "dark",
+      "monospace",
+      "diagrams",
+      "dev-tool"
+    ],
+    "note": "A CSS grid cheat sheet: every property listed with a tiny diagram beside its value on a dark page set in mono. One reference screen, no hero, dense and scannable.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/grid-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2418
+      },
+      "mobile": {
+        "file": "screens/grid-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "GRID: A simple visual cheatsheet for CSS Grid Layout",
+      "fonts": [
+        "Times New Roman",
+        "Inconsolata"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "Inconsolata",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": {
+          "font": "Inconsolata",
+          "size": 13,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Inconsolata",
+          "size": 13,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#111111",
+        "surfaces": [
+          "#fff16c",
+          "#f32d5b",
+          "#ffffff"
+        ],
+        "text": [
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 900
     }
   },
   {
@@ -64662,6 +65179,87 @@
         }
       ],
       "contentWidth": 1600
+    }
+  },
+  {
+    "id": "mambo-mambo-landing",
+    "site": "Mambo Mambo",
+    "url": "http://mambomambo.ca",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "3d-objects",
+      "script-accent",
+      "circle-crops",
+      "light",
+      "french"
+    ],
+    "note": "A Quebec studio: the headline mixes a sans with one handwritten word ('façonner'), and each project is a soft 3D object in a circle on a white card. One script word gives the warmth, the rest stays quiet.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/mambo-mambo-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/mambo-mambo-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Collaborer pour façonner des marques remarquables – MamboMambo",
+      "fonts": [
+        "Graphik",
+        "Agrandir"
+      ],
+      "type": {
+        "h1": {
+          "font": "Graphik",
+          "size": 60,
+          "weight": "400",
+          "lineHeight": 1.15,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Agrandir",
+          "size": 12,
+          "weight": "700",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Graphik",
+          "size": 33,
+          "weight": "400",
+          "lineHeight": 1.15,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Graphik",
+          "size": 60,
+          "weight": "400",
+          "lineHeight": 1.15,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#000000"
+        ],
+        "text": [
+          "#000000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1440
     }
   },
   {
@@ -89351,6 +89949,93 @@
     }
   },
   {
+    "id": "ryodgie-landing",
+    "site": "Ryodgie",
+    "url": "https://ryodgie.com",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "dark",
+      "editorial",
+      "fashion",
+      "blackletter",
+      "work-grid"
+    ],
+    "note": "A designer's portfolio as fashion spreads on black: a blackletter 'NYC' over portrait photos, a cream PRADA layout, small mono captions. Work shown as magazine pages, not thumbnails.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/ryodgie-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/ryodgie-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Ryodgie Barnatia — Designer & Developer, Brand Identity, Websites & E-commerce",
+      "fonts": [
+        "DM Sans-65707bfde663d7f3"
+      ],
+      "type": {
+        "h1": {
+          "font": "DM Sans-65707bfde663d7f3",
+          "size": 13,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(237, 237, 237)"
+        },
+        "h2": {
+          "font": "DM Sans-65707bfde663d7f3",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(162, 162, 162)"
+        },
+        "h3": null,
+        "body": {
+          "font": "DM Sans-65707bfde663d7f3",
+          "size": 13,
+          "weight": "400",
+          "lineHeight": 1.55,
+          "letterSpacing": "normal",
+          "color": "rgb(237, 237, 237)"
+        }
+      },
+      "colors": {
+        "background": "#0b0b0b",
+        "surfaces": [
+          "#ededed"
+        ],
+        "text": [
+          "#ededed",
+          "#a2a2a2",
+          "#d4ff00",
+          "#0b0b0b"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "All",
+          "bg": "#ededed",
+          "color": "#0b0b0b",
+          "radius": "999px",
+          "height": 28,
+          "paddingX": 14,
+          "font": "DM Sans-65707bfde663d7f3",
+          "size": 12,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "r-plica-landing",
     "site": "Réplica",
     "url": "https://replica.studio",
@@ -108272,6 +108957,80 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "unicode-arrows-landing",
+    "site": "Unicode Arrows",
+    "url": "https://unicodearrows.com",
+    "type": "landing",
+    "tags": [
+      "reference",
+      "catalogue",
+      "dark",
+      "cards",
+      "merch",
+      "monospace"
+    ],
+    "note": "The unicode arrows block as a table of glyphs with code points, framed by a wall of arrows behind a stencil wordmark, then a shop of arrow merch. A spec table made into a brand.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/unicode-arrows-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/unicode-arrows-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Unicode Arrows",
+      "fonts": [
+        "Courier Prime",
+        "Poppins",
+        "Raleway"
+      ],
+      "type": {
+        "h1": null,
+        "h2": null,
+        "h3": {
+          "font": "Poppins",
+          "size": 21,
+          "weight": "700",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Raleway",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgba(0, 0, 0, 0.87)"
+        }
+      },
+      "colors": {
+        "background": "#222222",
+        "surfaces": [
+          "#ffffff",
+          "#222222",
+          "#dddddd",
+          "#ffff00",
+          "#000000"
+        ],
+        "text": [
+          "#888888",
+          "#444444",
+          "#000000",
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1100
     }
   },
   {
