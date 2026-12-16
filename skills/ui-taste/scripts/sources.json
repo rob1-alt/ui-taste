@@ -17251,5 +17251,131 @@
    "volume"
   ],
   "note": "A directory of /uses pages that opens on a wall of hundreds of pink tag chips with counts, then cards per developer. The tag wall shows the size of the list before any entry."
+ },
+ {
+  "site": "Design Systems (Figma)",
+  "type": "landing",
+  "url": "https://www.designsystems.com",
+  "tags": [
+   "editorial",
+   "publication",
+   "gradient-circles",
+   "big-type",
+   "grid-lines",
+   "yellow-accent"
+  ],
+  "note": "Figma's design systems publication: a giant headline beside blurred yellow-green circles, then articles in a ruled grid with numbered cells. Colour fields and rules do the work illustrations usually do."
+ },
+ {
+  "site": "Inclusive Components",
+  "type": "landing",
+  "url": "https://inclusive-components.design",
+  "tags": [
+   "publication",
+   "dark",
+   "monospace",
+   "illustration",
+   "timeline-list",
+   "book"
+  ],
+  "note": "A pattern-library blog under a black hero of white cable connectors, then the components as a dotted timeline list with dates and the book in a box. Mono type and one drawing set the voice."
+ },
+ {
+  "site": "Textblock",
+  "type": "landing",
+  "url": "https://textblock.io",
+  "tags": [
+   "tool",
+   "serif-italic",
+   "self-demonstrating",
+   "docs",
+   "light",
+   "code-sample"
+  ],
+  "note": "A fluid-type script whose page is set in its own output: italic serif title, three numbered steps, then the docs in a serif that resizes with the viewport ('This page was set using Textblock')."
+ },
+ {
+  "site": "The Guardian Digital Design",
+  "type": "landing",
+  "url": "https://design.theguardian.com",
+  "tags": [
+   "style-guide",
+   "yellow",
+   "giant-serif",
+   "sticker",
+   "editorial",
+   "brand"
+  ],
+  "note": "The Guardian's design guide opens on full-bleed yellow with 'Thinking outside the news in boxes' in its own heavy serif, a blue circle sticker 'Jump to the colour palette'. The brand typeface is the hero."
+ },
+ {
+  "site": "Visions",
+  "type": "landing",
+  "url": "https://www.readvisions.com",
+  "tags": [
+   "magazine",
+   "dark",
+   "giant-wordmark",
+   "stamps",
+   "illustration",
+   "editorial"
+  ],
+  "note": "A science-fiction magazine: a screen-wide condensed VISIONS wordmark on black, then postage stamps and line maps as the only images, with short serif blurbs. The wordmark carries the issue."
+ },
+ {
+  "site": "24 ways",
+  "type": "landing",
+  "url": "https://24ways.org",
+  "tags": [
+   "publication",
+   "calendar-grid",
+   "numbered",
+   "purple",
+   "serif",
+   "archive"
+  ],
+  "note": "24 ways shows its advent calendar as a grid of 24 days counting down, each cell an article with title and blurb, under a purple year header. The format is the layout."
+ },
+ {
+  "site": "Who Can Use",
+  "type": "landing",
+  "url": "https://whocanuse.com",
+  "tags": [
+   "tool-as-homepage",
+   "accessibility",
+   "purple",
+   "contrast",
+   "list",
+   "light"
+  ],
+  "note": "A contrast checker that answers with people: for each kind of vision, a 'What I see' button and the share of people affected. The tool is the first screen, the explanation comes below."
+ },
+ {
+  "site": "Wired Elements",
+  "type": "landing",
+  "url": "https://wiredjs.com",
+  "tags": [
+   "hand-drawn",
+   "ui-kit",
+   "sketch",
+   "self-demonstrating",
+   "handwritten-font",
+   "light"
+  ],
+  "note": "A hand-drawn UI kit whose whole page is drawn in its own style: handwritten type, sketchy buttons and a demo panel with a hatched circle. The product's look is the page's look."
+ },
+ {
+  "site": "Work Responsibly",
+  "type": "landing",
+  "url": "https://www.workresponsibly.org",
+  "tags": [
+   "resource-directory",
+   "green",
+   "large-headline",
+   "face-icons",
+   "light",
+   "calm"
+  ],
+  "note": "A wellbeing resource list with a large green-and-black headline, then struggles (stress, sleep, focus, anxiety) as small drawn faces with resource counts. Feelings as the navigation."
  }
 ]

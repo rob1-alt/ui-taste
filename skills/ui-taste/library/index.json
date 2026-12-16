@@ -11360,6 +11360,85 @@
     }
   },
   {
+    "id": "web-design-and-development-articles-and-landing",
+    "site": "24 ways",
+    "url": "https://24ways.org",
+    "type": "landing",
+    "tags": [
+      "publication",
+      "calendar-grid",
+      "numbered",
+      "purple",
+      "serif",
+      "archive"
+    ],
+    "note": "24 ways shows its advent calendar as a grid of 24 days counting down, each cell an article with title and blurb, under a purple year header. The format is the layout.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/web-design-and-development-articles-and-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1886
+      },
+      "mobile": {
+        "file": "screens/web-design-and-development-articles-and-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Web design and development articles and tutorials for advent ◆ 24 ways",
+      "fonts": [
+        "Source Sans Pro",
+        "Source Serif Pro"
+      ],
+      "type": {
+        "h1": {
+          "font": "Source Sans Pro",
+          "size": 64,
+          "weight": "700",
+          "lineHeight": 0.95,
+          "letterSpacing": "-2px",
+          "color": "rgb(255, 0, 68)"
+        },
+        "h2": null,
+        "h3": {
+          "font": "Source Sans Pro",
+          "size": 20,
+          "weight": "700",
+          "lineHeight": 0.95,
+          "letterSpacing": "-0.625px",
+          "color": "rgb(63, 63, 70)"
+        },
+        "body": {
+          "font": "Source Sans Pro",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(63, 63, 70)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#efeff0",
+          "#ffffff",
+          "#470052",
+          "#230029"
+        ],
+        "text": [
+          "#3f3f46",
+          "#226699",
+          "#636373",
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "27b-landing",
     "site": "27b",
     "url": "https://27-b.com",
@@ -34224,6 +34303,89 @@
     }
   },
   {
+    "id": "design-systems-articles-on-building-and-landing",
+    "site": "Design Systems (Figma)",
+    "url": "https://www.designsystems.com",
+    "type": "landing",
+    "tags": [
+      "editorial",
+      "publication",
+      "gradient-circles",
+      "big-type",
+      "grid-lines",
+      "yellow-accent"
+    ],
+    "note": "Figma's design systems publication: a giant headline beside blurred yellow-green circles, then articles in a ruled grid with numbered cells. Colour fields and rules do the work illustrations usually do.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/design-systems-articles-on-building-and-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/design-systems-articles-on-building-and-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "DesignSystems.com",
+      "fonts": [
+        "Inter var",
+        "Inter"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter",
+          "size": 72,
+          "weight": "500",
+          "lineHeight": 1.2,
+          "letterSpacing": "-2.88px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Inter",
+          "size": 32,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Inter",
+          "size": 32,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Inter var",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#f2f2f2"
+        ],
+        "text": [
+          "#000000",
+          "#3366e9",
+          "#fccf00",
+          "#ff6a6a"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 860
+    }
+  },
+  {
     "id": "designboom-landing",
     "site": "Designboom",
     "url": "https://www.designboom.com",
@@ -55230,6 +55392,87 @@
       },
       "buttons": [],
       "contentWidth": 1392
+    }
+  },
+  {
+    "id": "inclusive-components-landing",
+    "site": "Inclusive Components",
+    "url": "https://inclusive-components.design",
+    "type": "landing",
+    "tags": [
+      "publication",
+      "dark",
+      "monospace",
+      "illustration",
+      "timeline-list",
+      "book"
+    ],
+    "note": "A pattern-library blog under a black hero of white cable connectors, then the components as a dotted timeline list with dates and the book in a box. Mono type and one drawing set the voice.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/inclusive-components-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3587
+      },
+      "mobile": {
+        "file": "screens/inclusive-components-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Inclusive Components",
+      "fonts": [
+        "Asap",
+        "Miriam Libre"
+      ],
+      "type": {
+        "h1": {
+          "font": "Miriam Libre",
+          "size": 93,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(254, 254, 254)"
+        },
+        "h2": {
+          "font": "Miriam Libre",
+          "size": 29,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(34, 34, 34)"
+        },
+        "h3": {
+          "font": "Miriam Libre",
+          "size": 41,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(34, 34, 34)"
+        },
+        "body": {
+          "font": "Asap",
+          "size": 23,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(254, 254, 254)"
+        }
+      },
+      "colors": {
+        "background": "#fefefe",
+        "surfaces": [
+          "#222222"
+        ],
+        "text": [
+          "#222222",
+          "#fefefe"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 742
     }
   },
   {
@@ -105249,6 +105492,92 @@
     }
   },
   {
+    "id": "textblock-landing",
+    "site": "Textblock",
+    "url": "https://textblock.io",
+    "type": "landing",
+    "tags": [
+      "tool",
+      "serif-italic",
+      "self-demonstrating",
+      "docs",
+      "light",
+      "code-sample"
+    ],
+    "note": "A fluid-type script whose page is set in its own output: italic serif title, three numbered steps, then the docs in a serif that resizes with the viewport ('This page was set using Textblock').",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/textblock-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/textblock-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Textblock",
+      "fonts": [
+        "adobe-caslon-pro",
+        "Operator Mono A",
+        "Ringside Narrow A"
+      ],
+      "type": {
+        "h1": {
+          "font": "adobe-caslon-pro",
+          "size": 68,
+          "weight": "700",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Ringside Narrow A",
+          "size": 26,
+          "weight": "700",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Ringside Narrow A",
+          "size": 23,
+          "weight": "700",
+          "lineHeight": 1.11,
+          "letterSpacing": "normal",
+          "color": "rgb(50, 50, 50)"
+        },
+        "body": {
+          "font": "adobe-caslon-pro",
+          "size": 23,
+          "weight": "400",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(50, 50, 50)"
+        }
+      },
+      "colors": {
+        "background": "#f5f4f2",
+        "surfaces": [
+          "#e8e4e4",
+          "#ff3b00",
+          "#323232"
+        ],
+        "text": [
+          "#323232",
+          "#000000",
+          "#999893",
+          "#232323"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1024
+    }
+  },
+  {
     "id": "the-avery-review-landing",
     "site": "The Avery Review",
     "url": "http://averyreview.com",
@@ -105819,6 +106148,78 @@
       },
       "buttons": [],
       "contentWidth": 1440
+    }
+  },
+  {
+    "id": "the-guardian-digital-design-style-guide-landing",
+    "site": "The Guardian Digital Design",
+    "url": "https://design.theguardian.com",
+    "type": "landing",
+    "tags": [
+      "style-guide",
+      "yellow",
+      "giant-serif",
+      "sticker",
+      "editorial",
+      "brand"
+    ],
+    "note": "The Guardian's design guide opens on full-bleed yellow with 'Thinking outside the news in boxes' in its own heavy serif, a blue circle sticker 'Jump to the colour palette'. The brand typeface is the hero.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/the-guardian-digital-design-style-guide-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/the-guardian-digital-design-style-guide-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "",
+      "fonts": [
+        "GH Guardian Headline",
+        "Guardian Text Sans Web"
+      ],
+      "type": {
+        "h1": {
+          "font": "GH Guardian Headline",
+          "size": 20,
+          "weight": "900",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "GH Guardian Headline",
+          "size": 72,
+          "weight": "100",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 238)"
+        },
+        "h3": null,
+        "body": null
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#e7e7e7",
+          "#ffffff",
+          "#ffe500",
+          "#121212",
+          "#052962"
+        ],
+        "text": [
+          "#000000",
+          "#121212",
+          "#c70000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
     }
   },
   {
@@ -112845,6 +113246,102 @@
     }
   },
   {
+    "id": "visions-landing",
+    "site": "Visions",
+    "url": "https://www.readvisions.com",
+    "type": "landing",
+    "tags": [
+      "magazine",
+      "dark",
+      "giant-wordmark",
+      "stamps",
+      "illustration",
+      "editorial"
+    ],
+    "note": "A science-fiction magazine: a screen-wide condensed VISIONS wordmark on black, then postage stamps and line maps as the only images, with short serif blurbs. The wordmark carries the issue.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/visions-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/visions-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Visions — A Literary Science Fiction Magazine",
+      "fonts": [
+        "Infini",
+        "IBM Plex Mono",
+        "Marvin Visions Variable"
+      ],
+      "type": {
+        "h1": {
+          "font": "Marvin Visions Variable",
+          "size": 418,
+          "weight": "170",
+          "lineHeight": 0.74,
+          "letterSpacing": "normal",
+          "color": "rgb(248, 248, 248)"
+        },
+        "h2": {
+          "font": "Infini",
+          "size": 20,
+          "weight": "400",
+          "lineHeight": 1.6,
+          "letterSpacing": "normal",
+          "color": "rgb(248, 248, 248)"
+        },
+        "h3": {
+          "font": "Infini",
+          "size": 23,
+          "weight": "400",
+          "lineHeight": 1.6,
+          "letterSpacing": "normal",
+          "color": "rgb(248, 248, 248)"
+        },
+        "body": {
+          "font": "Infini",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.6,
+          "letterSpacing": "normal",
+          "color": "rgb(248, 248, 248)"
+        }
+      },
+      "colors": {
+        "background": "#141414",
+        "surfaces": [
+          "#f8f8f8",
+          "#ff4c65"
+        ],
+        "text": [
+          "#f8f8f8",
+          "#ff4c65",
+          "#141414"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Sign up",
+          "bg": "#ff4c65",
+          "color": "#141414",
+          "radius": "0px 2px 2px 0px",
+          "height": 51,
+          "paddingX": 6,
+          "font": "Infini",
+          "size": 18,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 936
+    }
+  },
+  {
     "id": "vitsoe-landing",
     "site": "Vitsoe",
     "url": "https://www.vitsoe.com",
@@ -114295,6 +114792,86 @@
     }
   },
   {
+    "id": "who-can-use-landing",
+    "site": "Who Can Use",
+    "url": "https://whocanuse.com",
+    "type": "landing",
+    "tags": [
+      "tool-as-homepage",
+      "accessibility",
+      "purple",
+      "contrast",
+      "list",
+      "light"
+    ],
+    "note": "A contrast checker that answers with people: for each kind of vision, a 'What I see' button and the share of people affected. The tool is the first screen, the explanation comes below.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/who-can-use-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2933
+      },
+      "mobile": {
+        "file": "screens/who-can-use-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "WhoCanUse",
+      "fonts": [
+        "-apple-system",
+        "Inter UI"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter UI",
+          "size": 30,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h2": {
+          "font": "Inter UI",
+          "size": 18,
+          "weight": "600",
+          "lineHeight": 1.35,
+          "letterSpacing": "normal",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h3": null,
+        "body": {
+          "font": "-apple-system",
+          "size": 12,
+          "weight": "600",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(26, 32, 44)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#f6f8fa",
+          "#663399",
+          "#f2f2f2",
+          "#fcfcfc"
+        ],
+        "text": [
+          "#718096",
+          "#1a202c",
+          "#ffffff",
+          "#006644"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 728
+    }
+  },
+  {
     "id": "why-landing",
     "site": "Why",
     "url": "http://www.why.design",
@@ -114503,6 +115080,78 @@
         ],
         "text": [
           "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "wired-elements-landing",
+    "site": "Wired Elements",
+    "url": "https://wiredjs.com",
+    "type": "landing",
+    "tags": [
+      "hand-drawn",
+      "ui-kit",
+      "sketch",
+      "self-demonstrating",
+      "handwritten-font",
+      "light"
+    ],
+    "note": "A hand-drawn UI kit whose whole page is drawn in its own style: handwritten type, sketchy buttons and a demo panel with a hatched circle. The product's look is the page's look.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/wired-elements-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2580
+      },
+      "mobile": {
+        "file": "screens/wired-elements-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Wired Elements",
+      "fonts": [
+        "Gloria Hallelujah"
+      ],
+      "type": {
+        "h1": {
+          "font": "Gloria Hallelujah",
+          "size": 40,
+          "weight": "700",
+          "lineHeight": 2,
+          "letterSpacing": "1.1px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": null,
+        "h3": {
+          "font": "Gloria Hallelujah",
+          "size": 26,
+          "weight": "700",
+          "lineHeight": 2,
+          "letterSpacing": "1.1px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Gloria Hallelujah",
+          "size": 22,
+          "weight": "400",
+          "lineHeight": 2,
+          "letterSpacing": "1.1px",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#f0e6f4"
+        ],
+        "text": [
+          "#000000"
         ]
       },
       "buttons": [],
@@ -114995,6 +115644,76 @@
       },
       "buttons": [],
       "contentWidth": null
+    }
+  },
+  {
+    "id": "work-responsibly-landing",
+    "site": "Work Responsibly",
+    "url": "https://www.workresponsibly.org",
+    "type": "landing",
+    "tags": [
+      "resource-directory",
+      "green",
+      "large-headline",
+      "face-icons",
+      "light",
+      "calm"
+    ],
+    "note": "A wellbeing resource list with a large green-and-black headline, then struggles (stress, sleep, focus, anxiety) as small drawn faces with resource counts. Feelings as the navigation.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/work-responsibly-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/work-responsibly-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Work Responsibly",
+      "fonts": [
+        "neue-haas-unica",
+        "Arial",
+        "Roboto Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "neue-haas-unica",
+          "size": 81,
+          "weight": "400",
+          "lineHeight": 1.17,
+          "letterSpacing": "-4.86px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "neue-haas-unica",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.17,
+          "letterSpacing": "-0.5px",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h3": null,
+        "body": null
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff"
+        ],
+        "text": [
+          "#659d89",
+          "#000000",
+          "#999999",
+          "#333333"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1580
     }
   },
   {
