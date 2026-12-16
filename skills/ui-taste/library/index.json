@@ -10818,6 +10818,160 @@
     }
   },
   {
+    "id": "1loc-landing",
+    "site": "1loc",
+    "url": "https://1loc.dev",
+    "type": "landing",
+    "tags": [
+      "dev-tool",
+      "live-example",
+      "green-accent",
+      "light",
+      "snippet-library",
+      "product-ui-hero"
+    ],
+    "note": "A snippet library whose hero is one snippet running: input, code and expected output in a small 'lab' window with Run and 'try the edge case'. Then the library as a plain list with the one-line code beside each name.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/1loc-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/1loc-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "1loc.dev — Small code. Working integrations.",
+      "fonts": [
+        "IBM Plex Sans",
+        "IBM Plex Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "IBM Plex Sans",
+          "size": 68,
+          "weight": "600",
+          "lineHeight": 1,
+          "letterSpacing": "-3.4px",
+          "color": "rgb(21, 33, 27)"
+        },
+        "h2": {
+          "font": "IBM Plex Sans",
+          "size": 28,
+          "weight": "600",
+          "lineHeight": 1.12,
+          "letterSpacing": "-0.84px",
+          "color": "rgb(21, 33, 27)"
+        },
+        "h3": {
+          "font": "IBM Plex Sans",
+          "size": 18,
+          "weight": "500",
+          "lineHeight": 1.4,
+          "letterSpacing": "-0.18px",
+          "color": "rgb(21, 33, 27)"
+        },
+        "body": {
+          "font": "IBM Plex Mono",
+          "size": 12,
+          "weight": "500",
+          "lineHeight": 1.6,
+          "letterSpacing": "1.68px",
+          "color": "rgb(86, 98, 91)"
+        }
+      },
+      "colors": {
+        "background": "#f7f6f2",
+        "surfaces": [
+          "#ffffff",
+          "#f7f6f2",
+          "#eef6d8",
+          "#15211b",
+          "#eff2ed"
+        ],
+        "text": [
+          "#56625b",
+          "#15211b",
+          "#1c6141",
+          "#d4f28a"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Search\nCtrl K",
+          "bg": "#ffffff",
+          "color": "#56625b",
+          "radius": "8px",
+          "height": 44,
+          "paddingX": 12,
+          "font": "IBM Plex Sans",
+          "size": 15,
+          "weight": "400"
+        },
+        {
+          "label": "Explore the library\n→",
+          "bg": "#1c6141",
+          "color": "#ffffff",
+          "radius": "8px",
+          "height": 52,
+          "paddingX": 22,
+          "font": "IBM Plex Sans",
+          "size": 16,
+          "weight": "500"
+        },
+        {
+          "label": "Cancel",
+          "bg": "#ffffff",
+          "color": "#1c6141",
+          "radius": "8px",
+          "height": 45,
+          "paddingX": 18,
+          "font": "IBM Plex Sans",
+          "size": 15,
+          "weight": "500"
+        },
+        {
+          "label": "Run example",
+          "bg": "#1c6141",
+          "color": "#ffffff",
+          "radius": "8px",
+          "height": 46,
+          "paddingX": 18,
+          "font": "IBM Plex Sans",
+          "size": 15,
+          "weight": "500"
+        },
+        {
+          "label": "All snippets\n323",
+          "bg": "#15211b",
+          "color": "#f7f6f2",
+          "radius": "8px",
+          "height": 44,
+          "paddingX": 14,
+          "font": "IBM Plex Sans",
+          "size": 14,
+          "weight": "500"
+        },
+        {
+          "label": "Array\n50",
+          "bg": "#ffffff",
+          "color": "#15211b",
+          "radius": "8px",
+          "height": 44,
+          "paddingX": 14,
+          "font": "IBM Plex Sans",
+          "size": 14,
+          "weight": "500"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "1password-landing",
     "site": "1Password",
     "url": "https://1password.com",
@@ -11630,6 +11784,213 @@
     }
   },
   {
+    "id": "a-single-div-landing",
+    "site": "A Single Div",
+    "url": "https://a.singlediv.com",
+    "type": "landing",
+    "tags": [
+      "gallery",
+      "colour-blocks",
+      "illustration",
+      "playful",
+      "work-grid",
+      "full-bleed"
+    ],
+    "note": "Lynn Fisher's CSS drawings as a gallery of full-bleed colour blocks, each a single-div drawing on its own flat background, under a giant TEN. The work fills the page edge to edge, no cards or captions.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/a-single-div-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/a-single-div-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "A Single Div",
+      "fonts": [
+        "Courier New"
+      ],
+      "type": {
+        "h1": {
+          "font": "Courier New",
+          "size": 14,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": null,
+        "h3": null,
+        "body": null
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#111111",
+          "#483d8b",
+          "#f4a460",
+          "#222222",
+          "#f5f5dc"
+        ],
+        "text": [
+          "#ffffff",
+          "#bed4dc",
+          "#67b1cd"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "a-variable-fonts-primer-landing",
+    "site": "A Variable Fonts Primer",
+    "url": "https://variablefonts.io",
+    "type": "landing",
+    "tags": [
+      "education",
+      "type",
+      "retro-ui",
+      "monospace",
+      "illustration",
+      "light"
+    ],
+    "note": "A primer on variable fonts drawn as an old desktop: window frames, a folder, toggle buttons for weight, casual, mono and slant around 'Invariably Interesting' set in the font. The subject is shown, then explained.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/a-variable-fonts-primer-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1794
+      },
+      "mobile": {
+        "file": "screens/a-variable-fonts-primer-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "A Variable Fonts Primer",
+      "fonts": [
+        "Roboto Extremo",
+        "Recursive",
+        "Arial"
+      ],
+      "type": {
+        "h1": {
+          "font": "Roboto Extremo",
+          "size": 104,
+          "weight": "280",
+          "lineHeight": 1.05,
+          "letterSpacing": "normal",
+          "color": "rgb(66, 66, 66)"
+        },
+        "h2": {
+          "font": "Roboto Extremo",
+          "size": 60,
+          "weight": "280",
+          "lineHeight": 1.05,
+          "letterSpacing": "normal",
+          "color": "rgb(97, 97, 97)"
+        },
+        "h3": {
+          "font": "Roboto Extremo",
+          "size": 24,
+          "weight": "315",
+          "lineHeight": 1.35,
+          "letterSpacing": "normal",
+          "color": "rgb(33, 33, 33)"
+        },
+        "body": {
+          "font": "Roboto Extremo",
+          "size": 18,
+          "weight": "350",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(66, 66, 66)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#d8ecfe",
+          "#eeeeee",
+          "#efefef"
+        ],
+        "text": [
+          "#424242",
+          "#212121",
+          "#484848",
+          "#616161"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "WEIGHT",
+          "bg": "#efefef",
+          "color": "#000000",
+          "radius": "100px",
+          "height": 49,
+          "paddingX": 16,
+          "font": "Arial",
+          "size": 13,
+          "weight": "400"
+        },
+        {
+          "label": "CASUAL",
+          "bg": "#efefef",
+          "color": "#000000",
+          "radius": "100px",
+          "height": 49,
+          "paddingX": 16,
+          "font": "Arial",
+          "size": 13,
+          "weight": "400"
+        },
+        {
+          "label": "MONOSPACED",
+          "bg": "#efefef",
+          "color": "#000000",
+          "radius": "100px",
+          "height": 49,
+          "paddingX": 16,
+          "font": "Arial",
+          "size": 13,
+          "weight": "400"
+        },
+        {
+          "label": "SLANT",
+          "bg": "#efefef",
+          "color": "#000000",
+          "radius": "100px",
+          "height": 49,
+          "paddingX": 16,
+          "font": "Arial",
+          "size": 13,
+          "weight": "400"
+        },
+        {
+          "label": "",
+          "bg": "#ffffff",
+          "color": "#212121",
+          "radius": "0px",
+          "height": 38,
+          "paddingX": 0,
+          "font": "Roboto Extremo",
+          "size": 16,
+          "weight": "525"
+        }
+      ],
+      "contentWidth": 1296
+    }
+  },
+  {
     "id": "a-year-of-conscious-practice-landing",
     "site": "A Year of Conscious Practice",
     "url": "http://ayearofconsciouspractice.com",
@@ -12251,6 +12612,85 @@
         }
       ],
       "contentWidth": 1392
+    }
+  },
+  {
+    "id": "accessible-colors-landing",
+    "site": "Accessible Colors",
+    "url": "https://accessiblecolors.app",
+    "type": "landing",
+    "tags": [
+      "tool-as-homepage",
+      "colour",
+      "palette",
+      "contrast-table",
+      "light",
+      "design-system"
+    ],
+    "note": "The palette tool is the homepage: swatches to pick, then the grayscale and shading breakdowns as contrast tables with Pass marks. No headline, the first screen is the working tool.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/accessible-colors-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2410
+      },
+      "mobile": {
+        "file": "screens/accessible-colors-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Accessible Colors",
+      "fonts": [
+        "system-ui"
+      ],
+      "type": {
+        "h1": {
+          "font": "system-ui",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(74, 85, 104)"
+        },
+        "h2": {
+          "font": "system-ui",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(74, 85, 104)"
+        },
+        "h3": null,
+        "body": {
+          "font": "system-ui",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#f5f7f9",
+        "surfaces": [
+          "#ffffff",
+          "#f1f5f9",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#94a3b8"
+        ],
+        "text": [
+          "#000000",
+          "#ffffff",
+          "#4a5568",
+          "#2b6cb0"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1024
     }
   },
   {
@@ -52979,6 +53419,90 @@
     }
   },
   {
+    "id": "html5-accessibility-landing",
+    "site": "HTML5 Accessibility",
+    "url": "https://www.html5accessibility.com",
+    "type": "landing",
+    "tags": [
+      "data",
+      "report",
+      "browser-scores",
+      "table",
+      "orange-accent",
+      "light"
+    ],
+    "note": "An accessibility report whose hero is five browser scores (98.5%, 100%, 94%, 56%, 97%) on cards, then the support table by element with ticks and crosses. The numbers are the headline.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/html5-accessibility-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/html5-accessibility-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "HTML5 accessibility",
+      "fonts": [
+        "Work Sans",
+        "Arial",
+        "League Spartan"
+      ],
+      "type": {
+        "h1": {
+          "font": "League Spartan",
+          "size": 48,
+          "weight": "700",
+          "lineHeight": 1.25,
+          "letterSpacing": "1.431px",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h2": {
+          "font": "League Spartan",
+          "size": 20,
+          "weight": "700",
+          "lineHeight": 1.25,
+          "letterSpacing": "1.584px",
+          "color": "rgb(51, 51, 51)"
+        },
+        "h3": {
+          "font": "Work Sans",
+          "size": 14,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(85, 85, 85)"
+        },
+        "body": {
+          "font": "Work Sans",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "rgb(85, 85, 85)"
+        }
+      },
+      "colors": {
+        "background": "#f7f7f7",
+        "surfaces": [
+          "#fcfcfc"
+        ],
+        "text": [
+          "#555555",
+          "#333333",
+          "#2b7a82",
+          "#000000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "htmx-landing",
     "site": "Htmx",
     "url": "https://htmx.org",
@@ -65468,6 +65992,94 @@
     }
   },
   {
+    "id": "make-vs-code-awesome-landing",
+    "site": "Make VS Code Awesome",
+    "url": "https://makevscodeawesome.com",
+    "type": "landing",
+    "tags": [
+      "course",
+      "dark",
+      "strikethrough",
+      "brush-script",
+      "editor-motif",
+      "giant-headline"
+    ],
+    "note": "A course headline edited in place: 'Make VS Code Not Suck' with 'Not Suck' struck through and 'AWESOME' in a red brush script, over coloured lines that mimic code. One correction carries the voice.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/make-vs-code-awesome-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/make-vs-code-awesome-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Make VS Code Awesome",
+      "fonts": [
+        "system-ui",
+        "Menlo",
+        "Open Sans"
+      ],
+      "type": {
+        "h1": {
+          "font": "Open Sans",
+          "size": 96,
+          "weight": "800",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "system-ui",
+          "size": 36,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": {
+          "font": "system-ui",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(75, 85, 99)"
+        },
+        "body": {
+          "font": "system-ui",
+          "size": 20,
+          "weight": "300",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(229, 231, 235)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#1b2133",
+          "#20294f",
+          "#ffffff",
+          "#1f2b4d",
+          "#292d3e"
+        ],
+        "text": [
+          "#000000",
+          "#e5e7eb",
+          "#5850ec",
+          "#6b7280"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1360
+    }
+  },
+  {
     "id": "mambo-mambo-landing",
     "site": "Mambo Mambo",
     "url": "http://mambomambo.ca",
@@ -72754,6 +73366,160 @@
       },
       "buttons": [],
       "contentWidth": 900
+    }
+  },
+  {
+    "id": "neumorphism-soft-ui-css-shadow-generator-landing",
+    "site": "Neumorphism.io",
+    "url": "https://neumorphism.io",
+    "type": "landing",
+    "tags": [
+      "tool-as-homepage",
+      "style-demo",
+      "grey",
+      "soft-ui",
+      "generator",
+      "examples-grid"
+    ],
+    "note": "The generator is drawn in the style it generates: a soft extruded square, sliders and the CSS output, all neumorphic on the same grey. Then a grid of community examples.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/neumorphism-soft-ui-css-shadow-generator-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/neumorphism-soft-ui-css-shadow-generator-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Neumorphism CSS shadow generator",
+      "fonts": [
+        "Noto Sans JP",
+        "Inconsolata"
+      ],
+      "type": {
+        "h1": {
+          "font": "Noto Sans JP",
+          "size": 35,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 31, 63)"
+        },
+        "h2": {
+          "font": "Noto Sans JP",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 31, 63)"
+        },
+        "h3": {
+          "font": "Noto Sans JP",
+          "size": 14,
+          "weight": "600",
+          "lineHeight": 1.71,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 31, 63)"
+        },
+        "body": {
+          "font": "Noto Sans JP",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.63,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 31, 63)"
+        }
+      },
+      "colors": {
+        "background": "#e0e0e0",
+        "surfaces": [
+          "#e8e8e8",
+          "#001f3f",
+          "#e0e0e0",
+          "#ffffff",
+          "#111827"
+        ],
+        "text": [
+          "#001f3f",
+          "#c5c8c6",
+          "#96cbfe",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "6194",
+          "bg": "#111827",
+          "color": "#001f3f",
+          "radius": "6px",
+          "height": 40,
+          "paddingX": 16,
+          "font": "Noto Sans JP",
+          "size": 14,
+          "weight": "500"
+        },
+        {
+          "label": "",
+          "bg": "#001f3f",
+          "color": "#e0e0e0",
+          "radius": "0px",
+          "height": 41,
+          "paddingX": 10,
+          "font": "Noto Sans JP",
+          "size": 16,
+          "weight": "700"
+        },
+        {
+          "label": "",
+          "bg": "#001f3f",
+          "color": "#e0e0e0",
+          "radius": "0px",
+          "height": 41,
+          "paddingX": 10,
+          "font": "Noto Sans JP",
+          "size": 16,
+          "weight": "700"
+        },
+        {
+          "label": "",
+          "bg": "#001f3f",
+          "color": "#e0e0e0",
+          "radius": "0px",
+          "height": 41,
+          "paddingX": 10,
+          "font": "Noto Sans JP",
+          "size": 16,
+          "weight": "700"
+        },
+        {
+          "label": "",
+          "bg": "#001f3f",
+          "color": "#e0e0e0",
+          "radius": "0px",
+          "height": 41,
+          "paddingX": 10,
+          "font": "Noto Sans JP",
+          "size": 16,
+          "weight": "700"
+        },
+        {
+          "label": "Get code",
+          "bg": "#e0e0e0",
+          "color": "#001f3f",
+          "radius": "10px",
+          "height": 31,
+          "paddingX": 8,
+          "font": "Noto Sans JP",
+          "size": 15,
+          "weight": "700"
+        }
+      ],
+      "contentWidth": 1280
     }
   },
   {
@@ -105614,6 +106380,80 @@
     }
   },
   {
+    "id": "the-state-of-javascript-2019-landing",
+    "site": "The State of JavaScript 2019",
+    "url": "https://2019.stateofjs.com",
+    "type": "landing",
+    "tags": [
+      "survey",
+      "dark",
+      "monospace",
+      "drop-cap",
+      "periodic-table-logo",
+      "sidebar-nav"
+    ],
+    "note": "A survey report opened like a book: a periodic-table logo (St, At, Of, JS, 20, 19), a big drop cap and mono prose on dark, with the chapter list in a left sidebar. Results read as an essay, not a dashboard.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/the-state-of-javascript-2019-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3329
+      },
+      "mobile": {
+        "file": "screens/the-state-of-javascript-2019-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "The State of JavaScript 2019",
+      "fonts": [
+        "IBM Plex Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "IBM Plex Mono",
+          "size": 34,
+          "weight": "800",
+          "lineHeight": 1.7,
+          "letterSpacing": "normal",
+          "color": "rgb(224, 228, 228)"
+        },
+        "h2": null,
+        "h3": {
+          "font": "IBM Plex Mono",
+          "size": 20,
+          "weight": "800",
+          "lineHeight": 1.7,
+          "letterSpacing": "normal",
+          "color": "rgb(224, 228, 228)"
+        },
+        "body": {
+          "font": "IBM Plex Mono",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": 1.8,
+          "letterSpacing": "normal",
+          "color": "rgb(224, 228, 228)"
+        }
+      },
+      "colors": {
+        "background": "#222429",
+        "surfaces": [
+          "#222429"
+        ],
+        "text": [
+          "#e0e4e4",
+          "#41c7c7",
+          "#fe6a6a"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 700
+    }
+  },
+  {
     "id": "the-studio-landing",
     "site": "THE STUDIO",
     "url": "https://www.the-studio.se",
@@ -110021,6 +110861,233 @@
         }
       ],
       "contentWidth": 1536
+    }
+  },
+  {
+    "id": "uses-tech-landing",
+    "site": "Uses Tech",
+    "url": "https://uses.tech",
+    "type": "landing",
+    "tags": [
+      "directory",
+      "tag-wall",
+      "dark",
+      "pink",
+      "monospace",
+      "volume"
+    ],
+    "note": "A directory of /uses pages that opens on a wall of hundreds of pink tag chips with counts, then cards per developer. The tag wall shows the size of the list before any entry.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/uses-tech-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/uses-tech-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "/uses",
+      "fonts": [
+        "Fira Mono"
+      ],
+      "type": {
+        "h1": {
+          "font": "Fira Mono",
+          "size": 60,
+          "weight": "500",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(215, 215, 215)"
+        },
+        "h2": null,
+        "h3": {
+          "font": "Fira Mono",
+          "size": 23,
+          "weight": "500",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(215, 215, 215)"
+        },
+        "body": {
+          "font": "Fira Mono",
+          "size": 20,
+          "weight": "100",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(215, 215, 215)"
+        }
+      },
+      "colors": {
+        "background": "#203447",
+        "surfaces": [
+          "#eb4471",
+          "#203447",
+          "#ffc600",
+          "#000000",
+          "#1f4662"
+        ],
+        "text": [
+          "#ffffff",
+          "#d7d7d7",
+          "#ffc600",
+          "#000000"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "all\n889",
+          "bg": "#ffc600",
+          "color": "#000000",
+          "radius": "3px",
+          "height": 37,
+          "paddingX": 5,
+          "font": "Fira Mono",
+          "size": 17,
+          "weight": "100"
+        },
+        {
+          "label": "JavaScript\n544",
+          "bg": "#eb4471",
+          "color": "#ffffff",
+          "radius": "3px",
+          "height": 37,
+          "paddingX": 5,
+          "font": "Fira Mono",
+          "size": 17,
+          "weight": "100"
+        },
+        {
+          "label": "Developer\n462",
+          "bg": "#eb4471",
+          "color": "#ffffff",
+          "radius": "3px",
+          "height": 37,
+          "paddingX": 5,
+          "font": "Fira Mono",
+          "size": 17,
+          "weight": "100"
+        },
+        {
+          "label": "React\n394",
+          "bg": "#eb4471",
+          "color": "#ffffff",
+          "radius": "3px",
+          "height": 37,
+          "paddingX": 5,
+          "font": "Fira Mono",
+          "size": 17,
+          "weight": "100"
+        },
+        {
+          "label": "Full Stack\n333",
+          "bg": "#eb4471",
+          "color": "#ffffff",
+          "radius": "3px",
+          "height": 37,
+          "paddingX": 5,
+          "font": "Fira Mono",
+          "size": 17,
+          "weight": "100"
+        },
+        {
+          "label": "TypeScript\n316",
+          "bg": "#eb4471",
+          "color": "#ffffff",
+          "radius": "3px",
+          "height": 37,
+          "paddingX": 5,
+          "font": "Fira Mono",
+          "size": 17,
+          "weight": "100"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "home-utopia-landing",
+    "site": "Utopia",
+    "url": "https://utopia.fyi",
+    "type": "landing",
+    "tags": [
+      "education",
+      "serif",
+      "navy",
+      "gold-accent",
+      "calculator-links",
+      "fluid-type"
+    ],
+    "note": "Utopia explains fluid type and space with a navy card that resizes inside a min/max slider, then serif prose and three dark calculator buttons with arrows. A method sold as an idea, the tools come after.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/home-utopia-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2903
+      },
+      "mobile": {
+        "file": "screens/home-utopia-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Fluid Responsive Design | Utopia",
+      "fonts": [
+        "garamond-premier-pro-caption",
+        "source-sans-pro",
+        "Inter"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter",
+          "size": 48,
+          "weight": "800",
+          "lineHeight": 1.05,
+          "letterSpacing": "-0.96px",
+          "color": "rgb(157, 141, 108)"
+        },
+        "h2": {
+          "font": "source-sans-pro",
+          "size": 19,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Inter",
+          "size": 20,
+          "weight": "600",
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.3px",
+          "color": "rgb(118, 144, 164)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#001f35",
+          "#e5e9eb",
+          "#334c5d",
+          "#ffffff",
+          "#857047"
+        ],
+        "text": [
+          "#001f35",
+          "#ffffff",
+          "#7690a4",
+          "#9d8d6c"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1048
     }
   },
   {

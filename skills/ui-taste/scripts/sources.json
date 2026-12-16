@@ -17111,5 +17111,145 @@
    "image-cloud"
   ],
   "note": "A German agency opens with a cloud of project fragments (posters, photos, stickers) scattered on black around one sentence in a frosted box, then a plain two-column grid of projects with titles. The collage is the portfolio teaser."
+ },
+ {
+  "site": "1loc",
+  "type": "landing",
+  "url": "https://1loc.dev",
+  "tags": [
+   "dev-tool",
+   "live-example",
+   "green-accent",
+   "light",
+   "snippet-library",
+   "product-ui-hero"
+  ],
+  "note": "A snippet library whose hero is one snippet running: input, code and expected output in a small 'lab' window with Run and 'try the edge case'. Then the library as a plain list with the one-line code beside each name."
+ },
+ {
+  "site": "A Single Div",
+  "type": "landing",
+  "url": "https://a.singlediv.com",
+  "tags": [
+   "gallery",
+   "colour-blocks",
+   "illustration",
+   "playful",
+   "work-grid",
+   "full-bleed"
+  ],
+  "note": "Lynn Fisher's CSS drawings as a gallery of full-bleed colour blocks, each a single-div drawing on its own flat background, under a giant TEN. The work fills the page edge to edge, no cards or captions."
+ },
+ {
+  "site": "A Variable Fonts Primer",
+  "type": "landing",
+  "url": "https://variablefonts.io",
+  "tags": [
+   "education",
+   "type",
+   "retro-ui",
+   "monospace",
+   "illustration",
+   "light"
+  ],
+  "note": "A primer on variable fonts drawn as an old desktop: window frames, a folder, toggle buttons for weight, casual, mono and slant around 'Invariably Interesting' set in the font. The subject is shown, then explained."
+ },
+ {
+  "site": "Accessible Colors",
+  "type": "landing",
+  "url": "https://accessiblecolors.app",
+  "tags": [
+   "tool-as-homepage",
+   "colour",
+   "palette",
+   "contrast-table",
+   "light",
+   "design-system"
+  ],
+  "note": "The palette tool is the homepage: swatches to pick, then the grayscale and shading breakdowns as contrast tables with Pass marks. No headline, the first screen is the working tool."
+ },
+ {
+  "site": "Utopia",
+  "type": "landing",
+  "url": "https://utopia.fyi",
+  "tags": [
+   "education",
+   "serif",
+   "navy",
+   "gold-accent",
+   "calculator-links",
+   "fluid-type"
+  ],
+  "note": "Utopia explains fluid type and space with a navy card that resizes inside a min/max slider, then serif prose and three dark calculator buttons with arrows. A method sold as an idea, the tools come after."
+ },
+ {
+  "site": "HTML5 Accessibility",
+  "type": "landing",
+  "url": "https://www.html5accessibility.com",
+  "tags": [
+   "data",
+   "report",
+   "browser-scores",
+   "table",
+   "orange-accent",
+   "light"
+  ],
+  "note": "An accessibility report whose hero is five browser scores (98.5%, 100%, 94%, 56%, 97%) on cards, then the support table by element with ticks and crosses. The numbers are the headline."
+ },
+ {
+  "site": "Make VS Code Awesome",
+  "type": "landing",
+  "url": "https://makevscodeawesome.com",
+  "tags": [
+   "course",
+   "dark",
+   "strikethrough",
+   "brush-script",
+   "editor-motif",
+   "giant-headline"
+  ],
+  "note": "A course headline edited in place: 'Make VS Code Not Suck' with 'Not Suck' struck through and 'AWESOME' in a red brush script, over coloured lines that mimic code. One correction carries the voice."
+ },
+ {
+  "site": "Neumorphism.io",
+  "type": "landing",
+  "url": "https://neumorphism.io",
+  "tags": [
+   "tool-as-homepage",
+   "style-demo",
+   "grey",
+   "soft-ui",
+   "generator",
+   "examples-grid"
+  ],
+  "note": "The generator is drawn in the style it generates: a soft extruded square, sliders and the CSS output, all neumorphic on the same grey. Then a grid of community examples."
+ },
+ {
+  "site": "The State of JavaScript 2019",
+  "type": "landing",
+  "url": "https://2019.stateofjs.com",
+  "tags": [
+   "survey",
+   "dark",
+   "monospace",
+   "drop-cap",
+   "periodic-table-logo",
+   "sidebar-nav"
+  ],
+  "note": "A survey report opened like a book: a periodic-table logo (St, At, Of, JS, 20, 19), a big drop cap and mono prose on dark, with the chapter list in a left sidebar. Results read as an essay, not a dashboard."
+ },
+ {
+  "site": "Uses Tech",
+  "type": "landing",
+  "url": "https://uses.tech",
+  "tags": [
+   "directory",
+   "tag-wall",
+   "dark",
+   "pink",
+   "monospace",
+   "volume"
+  ],
+  "note": "A directory of /uses pages that opens on a wall of hundreds of pink tag chips with counts, then cards per developer. The tag wall shows the size of the list before any entry."
  }
 ]

@@ -2687,3 +2687,40 @@ https://3.screeenly.com	generic API SaaS
 https://usewindy.com	end-of-life banner, generic
 https://typescript-book.com	generic book page
 https://vuetelemetry.com	spam news layout
+https://klaro.kiprotect.com	redirects off-site (klaro.org) (prefilter)
+https://www.rappipay.mx	broken (URLError) (prefilter)
+https://www.staticgen.com	redirects off-site (jamstack.org) (prefilter)
+http://www.sketchconfetti.com	bot wall (cloudflare) (prefilter)
+https://adidas.github.io	broken (http 404) (prefilter)
+https://fastcharts.io	broken (URLError) (prefilter)
+https://github.dev	redirects off-site (vscode.dev) (prefilter)
+https://qlearly.com	redirects off-site (maha168pragmatic.com) (prefilter)
+https://stitches.hyperyolo.com	broken (URLError) (prefilter)
+https://tableplus.io	redirects off-site (tableplus.com) (prefilter)
+https://www.remove.bg	blocked (http 403) (prefilter)
+https://a11y-style-guide.com	broken (http 404) (prefilter)
+https://css.gg	generic icon library
+https://tiny-helpers.dev	generic tool directory
+https://benediktlehnert.github.io	plain text page, nothing to learn
+https://blobs.app	generic tool page
+https://readthistwice.com	cookie modal
+https://date-fns.org	hero only
+https://usehelo.com	generic SaaS
+https://endtest.io	generic SaaS
+https://forgerecipes.com	generic directory
+https://goofonts.com	access denied
+https://leonardocolor.io/?base=ffffff&amp;colorKeys=%236fa7ff&amp;mode=CAM02&amp;ratios=3,4.5	hero only
+https://mouseless.app	domain for sale
+https://native-elements.stackblitz.io	blank
+https://ploi.io	generic SaaS
+https://repman.io	hero only
+https://programmingdesignsystems.com	nearly empty
+https://responsively.app	generic SaaS
+https://retroly.io/?ref=producthunt	generic SaaS
+https://www.shapedivider.app	generic tool page
+https://tinkersynth.com	hero only
+https://www.snowpack.dev	deprecation notice, generic
+https://tablericons.com	bot wall
+https://tailwind.build	generic SaaS
+https://vueformulate.com	promo banner, generic
+https://www.motiontricks.com	generic blog
