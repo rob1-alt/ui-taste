@@ -16925,7 +16925,8 @@
    "dark-tiles",
    "light"
   ],
-  "note": "The homepage is the collection: a search bar and five filters (classification, colours, year, language, availability), then a grid of scanned covers on dark tiles. No pitch, the archive is the argument."
+  "note": "The homepage is the collection: a search bar and five filters (classification, colours, year, language, availability), then a grid of scanned covers on dark tiles. No pitch, the archive is the argument.",
+  "id": "archives-design-landing"
  },
  {
   "site": "Candela Office",
@@ -17009,7 +17010,8 @@
    "interactive",
    "dev-tool"
   ],
-  "note": "Tailwind flexbox taught as a dungeon game: a pixel-art map, a code box to type classes into and a 'next dungeon' button. The lesson is played, banners and torches frame it."
+  "note": "Tailwind flexbox taught as a dungeon game: a pixel-art map, a code box to type classes into and a 'next dungeon' button. The lesson is played, banners and torches frame it.",
+  "id": "knights-of-the-flexbox-table-landing"
  },
  {
   "site": "Mambo Mambo",
@@ -17051,7 +17053,8 @@
    "old-web",
    "red-accent"
   ],
-  "note": "A German developer's homepage is one long letter on a paper card: serif headline listing his expertise, bold first paragraph, 'Mieten Sie mich!' and a list of links in red. Reads as a person writing, not a template."
+  "note": "A German developer's homepage is one long letter on a paper card: serif headline listing his expertise, bold first paragraph, 'Mieten Sie mich!' and a list of links in red. Reads as a person writing, not a template.",
+  "id": "startseite-landing"
  },
  {
   "site": "Unicode Arrows",

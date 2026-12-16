@@ -2662,3 +2662,17 @@ https://splidejs.com	generic library page
 https://splitbee.io	shutdown notice
 https://www.unfiltrdstudio.com	hero only
 https://www.uxtoast.com	generic course site
+https://inertiajs.com	redirects off-site (laravel.com) (prefilter)
+https://thisthat.dev	blocked (http 429) (prefilter)
+https://ipadmenu.study	broken (URLError) (prefilter)
+https://www.glyphfinder.com	blocked (http 401) (prefilter)
+https://redwoodjs.com	broken (URLError) (prefilter)
+https://www.pika.dev	broken (http 402) (prefilter)
+https://firststeps.swipecircus.com	broken (URLError) (prefilter)
+https://userinterfacedesign.ch	broken (http 500) (prefilter)
+https://calcolor.co	bot wall (prefilter)
+https://ernestly.co	redirects off-site (m.webbyslot2.com) (prefilter)
+https://www.websitecarbon.com	bot wall (cloudflare) (prefilter)
+http://console.re	redirects off-site (talkbar.app) (prefilter)
+https://bundlephobia.com	bot wall (cloudflare) (prefilter)
+https://manropefont.com	broken (URLError) (prefilter)
