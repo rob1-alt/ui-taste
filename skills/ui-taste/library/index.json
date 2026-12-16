@@ -19728,6 +19728,74 @@
     }
   },
   {
+    "id": "awkward-landing",
+    "site": "Awkward",
+    "url": "https://www.awkward.co",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "roster-hero",
+      "giant-client-names",
+      "minimal",
+      "light",
+      "white"
+    ],
+    "note": "A product studio's homepage is one sentence and its clients as giant bold links (Sketch, WeTransfer, Coffee by Benjamin, Beam, More →). The roster is the whole pitch.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/awkward-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1863
+      },
+      "mobile": {
+        "file": "screens/awkward-landing-mobile.jpg",
+        "width": 390,
+        "height": 1266
+      }
+    },
+    "tokens": {
+      "title": "Awkward - A digital product agency",
+      "fonts": [
+        "Larsseit"
+      ],
+      "type": {
+        "h1": {
+          "font": "Larsseit",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(43, 46, 50)"
+        },
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "Larsseit",
+          "size": 12,
+          "weight": "400",
+          "lineHeight": "normal",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff",
+          "#000000"
+        ],
+        "text": [
+          "#191919",
+          "#ffffff",
+          "#2b2e32"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "awp-landing",
     "site": "AWP",
     "url": "https://awp.work/en",
@@ -49656,6 +49724,64 @@
     }
   },
   {
+    "id": "gt-zirkon-landing",
+    "site": "GT Zirkon",
+    "url": "http://www.gt-zirkon.com",
+    "type": "landing",
+    "tags": [
+      "type-foundry",
+      "specimen",
+      "line-drawing",
+      "thin-sans",
+      "editorial",
+      "light"
+    ],
+    "note": "A typeface microsite: the name set huge in thin sans under a tangle of hand-drawn lines, then the design process told with old Mac-window sketches beside the text. A drawing that fights the type makes it memorable.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/gt-zirkon-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/gt-zirkon-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "GT Zirkon — Download Free Trial Fonts",
+      "fonts": [
+        "GT-Zirkon"
+      ],
+      "type": {
+        "h1": null,
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "GT-Zirkon",
+          "size": 38,
+          "weight": "400",
+          "lineHeight": 1.25,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffff"
+        ],
+        "text": [
+          "#000000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1282
+    }
+  },
+  {
     "id": "guillermo-folio-landing",
     "site": "Guillermo Folio",
     "url": "https://www.guillermoseis.com",
@@ -53035,6 +53161,70 @@
         }
       ],
       "contentWidth": 1400
+    }
+  },
+  {
+    "id": "hourly-app-landing",
+    "site": "Hourly App",
+    "url": "http://hourly-app.com",
+    "type": "landing",
+    "tags": [
+      "app",
+      "swiss-poster",
+      "dark",
+      "red",
+      "giant-lowercase",
+      "phone-mockups"
+    ],
+    "note": "A time-tracking app sold as a Swiss poster: a screen-wide red lowercase 'hourly' on black, four columns of small copy, iPhones in cream frames, and a giant 'H'. One typeface, two colours, all scale.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/hourly-app-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/hourly-app-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "hourly — ios time tracker and task manager",
+      "fonts": [
+        "Neue Haas Grotesk Text Bd"
+      ],
+      "type": {
+        "h1": null,
+        "h2": {
+          "font": "Neue Haas Grotesk Text Bd",
+          "size": 44,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "-2px",
+          "color": "rgb(238, 227, 193)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Neue Haas Grotesk Text Bd",
+          "size": 22,
+          "weight": "700",
+          "lineHeight": 1,
+          "letterSpacing": "-1px",
+          "color": "rgb(238, 227, 193)"
+        }
+      },
+      "colors": {
+        "background": "#0a0a0a",
+        "surfaces": [],
+        "text": [
+          "#eee3c1",
+          "#d0021b"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
     }
   },
   {
@@ -70459,6 +70649,88 @@
     }
   },
   {
+    "id": "modalz-modalz-modalz-landing",
+    "site": "Modalz Modalz Modalz",
+    "url": "https://modalzmodalzmodalz.com",
+    "type": "landing",
+    "tags": [
+      "argument",
+      "pixel-font",
+      "black-white",
+      "dotted-grid",
+      "retro-ui",
+      "manifesto"
+    ],
+    "note": "A page against modals set in a pixel font, black on white on a dotted grid, opening with a fake modal ('We use too many damn modals'). The argument is acted out by the page's own UI.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/modalz-modalz-modalz-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/modalz-modalz-modalz-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "MODALZ MODALZ MODALZ",
+      "fonts": [
+        "Modalz Short",
+        "Modalz Tall"
+      ],
+      "type": {
+        "h1": {
+          "font": "Modalz Tall",
+          "size": 37,
+          "weight": "400",
+          "lineHeight": 1.29,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Modalz Tall",
+          "size": 26,
+          "weight": "400",
+          "lineHeight": 1.29,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Modalz Tall",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.29,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Modalz Short",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.14,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#000000",
+        "surfaces": [
+          "#ffffff",
+          "#000000"
+        ],
+        "text": [
+          "#ffffff",
+          "#000000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1098
+    }
+  },
+  {
     "id": "modern-treasury-landing",
     "site": "Modern Treasury",
     "url": "https://www.moderntreasury.com",
@@ -75817,6 +76089,83 @@
         }
       ],
       "contentWidth": 1000
+    }
+  },
+  {
+    "id": "nymark-landing",
+    "site": "Nymark",
+    "url": "https://www.nymark.co",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "giant-monogram",
+      "handwritten",
+      "teal",
+      "serif-italic",
+      "work-grid"
+    ],
+    "note": "A designer's portfolio opens on a giant teal handwritten monogram that runs off the edge, then 'Intro' in italic serif before a bold sans line. One gestural mark as the identity.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/nymark-landing-desktop.jpg",
+        "width": 1440,
+        "height": 2906
+      },
+      "mobile": {
+        "file": "screens/nymark-landing-mobile.jpg",
+        "width": 390,
+        "height": 2006
+      }
+    },
+    "tokens": {
+      "title": "Design engineer — Product design — Type design – Andreas Nymark",
+      "fonts": [
+        "Azo Sans",
+        "Domaine Text"
+      ],
+      "type": {
+        "h1": {
+          "font": "Azo Sans",
+          "size": 12,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "0.6px",
+          "color": "rgb(17, 17, 17)"
+        },
+        "h2": {
+          "font": "Domaine Text",
+          "size": 16,
+          "weight": "300",
+          "lineHeight": 1.5,
+          "letterSpacing": "-0.16px",
+          "color": "rgb(17, 17, 17)"
+        },
+        "h3": null,
+        "body": {
+          "font": "Domaine Text",
+          "size": 22,
+          "weight": "300",
+          "lineHeight": 1.6,
+          "letterSpacing": "normal",
+          "color": "rgb(68, 68, 68)"
+        }
+      },
+      "colors": {
+        "background": "#f7f7f7",
+        "surfaces": [
+          "#eeeeee",
+          "#111111"
+        ],
+        "text": [
+          "#444444",
+          "#111111",
+          "#222222",
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 736
     }
   },
   {
@@ -109269,6 +109618,108 @@
     }
   },
   {
+    "id": "trix-landing",
+    "site": "Trix",
+    "url": "https://trix-editor.org",
+    "type": "landing",
+    "tags": [
+      "tool-as-homepage",
+      "editor",
+      "illustration",
+      "cream",
+      "serif",
+      "self-demonstrating"
+    ],
+    "note": "Trix's homepage is the editor itself, with its toolbar, holding the project's own description and illustrations you can caption. You read the pitch inside the product.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/trix-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1514
+      },
+      "mobile": {
+        "file": "screens/trix-landing-mobile.jpg",
+        "width": 390,
+        "height": 1846
+      }
+    },
+    "tokens": {
+      "title": "Trix: A rich text editor for everyday writing",
+      "fonts": [
+        "-apple-system",
+        "Arial",
+        "Helvetica Neue"
+      ],
+      "type": {
+        "h1": {
+          "font": "-apple-system",
+          "size": 19,
+          "weight": "700",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "-apple-system",
+          "size": 26,
+          "weight": "700",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": null,
+        "body": {
+          "font": "-apple-system",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.4,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#fbf7f0",
+        "surfaces": [
+          "#ffffff",
+          "#3cb371",
+          "#000000",
+          "#cbeefa"
+        ],
+        "text": [
+          "#000000",
+          "#1e64e6",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "View on GitHub",
+          "bg": "#3cb371",
+          "color": "#ffffff",
+          "radius": "3px",
+          "height": 54,
+          "paddingX": 2,
+          "font": "-apple-system",
+          "size": 19,
+          "weight": "700"
+        },
+        {
+          "label": "Heading",
+          "bg": "#cbeefa",
+          "color": "#000000",
+          "radius": "0px",
+          "height": 31,
+          "paddingX": 10,
+          "font": "Arial",
+          "size": 19,
+          "weight": "600"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "tudor-prisacariu-landing",
     "site": "Tudor Prisacariu",
     "url": "http://bucharest.tudorprisacariu.com",
@@ -111154,6 +111605,91 @@
         }
       ],
       "contentWidth": 1440
+    }
+  },
+  {
+    "id": "unter-freiem-himmel-landing",
+    "site": "Unter freiem Himmel",
+    "url": "https://unterfreiemhimmel.net/en",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "orange",
+      "navy",
+      "playful",
+      "blobs",
+      "illustration"
+    ],
+    "note": "An animation studio in orange and navy with loose drawn loops and blobs, a 'Hello! We are' card, then projects as rounded illustrated tiles. Two flat colours and hand-drawn lines carry the motion idea in a still page.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/unter-freiem-himmel-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/unter-freiem-himmel-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Unter freiem Himmel",
+      "fonts": [
+        "sans-serif",
+        "Clash Grotesk",
+        "Clash Grotesk Variable"
+      ],
+      "type": {
+        "h1": {
+          "font": "Inter",
+          "size": 19,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "normal",
+          "color": "rgba(0, 0, 0, 0)"
+        },
+        "h2": {
+          "font": "Clash Grotesk",
+          "size": 76,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.75864px",
+          "color": "rgb(33, 42, 106)"
+        },
+        "h3": {
+          "font": "Clash Grotesk",
+          "size": 76,
+          "weight": "500",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.75864px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "body": {
+          "font": "Clash Grotesk Variable",
+          "size": 16,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "0.8px",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#e9640b",
+          "#212a6a",
+          "#ffffff",
+          "#ef8b48",
+          "#000000"
+        ],
+        "text": [
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 1400
     }
   },
   {

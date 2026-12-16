@@ -17377,5 +17377,103 @@
    "calm"
   ],
   "note": "A wellbeing resource list with a large green-and-black headline, then struggles (stress, sleep, focus, anxiety) as small drawn faces with resource counts. Feelings as the navigation."
+ },
+ {
+  "site": "Awkward",
+  "type": "landing",
+  "url": "https://www.awkward.co",
+  "tags": [
+   "studio",
+   "roster-hero",
+   "giant-client-names",
+   "minimal",
+   "light",
+   "white"
+  ],
+  "note": "A product studio's homepage is one sentence and its clients as giant bold links (Sketch, WeTransfer, Coffee by Benjamin, Beam, More →). The roster is the whole pitch."
+ },
+ {
+  "site": "GT Zirkon",
+  "type": "landing",
+  "url": "http://www.gt-zirkon.com",
+  "tags": [
+   "type-foundry",
+   "specimen",
+   "line-drawing",
+   "thin-sans",
+   "editorial",
+   "light"
+  ],
+  "note": "A typeface microsite: the name set huge in thin sans under a tangle of hand-drawn lines, then the design process told with old Mac-window sketches beside the text. A drawing that fights the type makes it memorable."
+ },
+ {
+  "site": "Hourly App",
+  "type": "landing",
+  "url": "http://hourly-app.com",
+  "tags": [
+   "app",
+   "swiss-poster",
+   "dark",
+   "red",
+   "giant-lowercase",
+   "phone-mockups"
+  ],
+  "note": "A time-tracking app sold as a Swiss poster: a screen-wide red lowercase 'hourly' on black, four columns of small copy, iPhones in cream frames, and a giant 'H'. One typeface, two colours, all scale."
+ },
+ {
+  "site": "Modalz Modalz Modalz",
+  "type": "landing",
+  "url": "https://modalzmodalzmodalz.com",
+  "tags": [
+   "argument",
+   "pixel-font",
+   "black-white",
+   "dotted-grid",
+   "retro-ui",
+   "manifesto"
+  ],
+  "note": "A page against modals set in a pixel font, black on white on a dotted grid, opening with a fake modal ('We use too many damn modals'). The argument is acted out by the page's own UI."
+ },
+ {
+  "site": "Nymark",
+  "type": "landing",
+  "url": "https://www.nymark.co",
+  "tags": [
+   "personal",
+   "giant-monogram",
+   "handwritten",
+   "teal",
+   "serif-italic",
+   "work-grid"
+  ],
+  "note": "A designer's portfolio opens on a giant teal handwritten monogram that runs off the edge, then 'Intro' in italic serif before a bold sans line. One gestural mark as the identity."
+ },
+ {
+  "site": "Trix",
+  "type": "landing",
+  "url": "https://trix-editor.org",
+  "tags": [
+   "tool-as-homepage",
+   "editor",
+   "illustration",
+   "cream",
+   "serif",
+   "self-demonstrating"
+  ],
+  "note": "Trix's homepage is the editor itself, with its toolbar, holding the project's own description and illustrations you can caption. You read the pitch inside the product."
+ },
+ {
+  "site": "Unter freiem Himmel",
+  "type": "landing",
+  "url": "https://unterfreiemhimmel.net/en",
+  "tags": [
+   "studio",
+   "orange",
+   "navy",
+   "playful",
+   "blobs",
+   "illustration"
+  ],
+  "note": "An animation studio in orange and navy with loose drawn loops and blobs, a 'Hello! We are' card, then projects as rounded illustrated tiles. Two flat colours and hand-drawn lines carry the motion idea in a still page."
  }
 ]
