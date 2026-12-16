@@ -17069,5 +17069,47 @@
    "monospace"
   ],
   "note": "The unicode arrows block as a table of glyphs with code points, framed by a wall of arrows behind a stencil wordmark, then a shop of arrow merch. A spec table made into a brand."
+ },
+ {
+  "site": "Chrome is Bad",
+  "type": "landing",
+  "url": "https://chromeisbad.com",
+  "tags": [
+   "essay",
+   "single-issue",
+   "plain-html",
+   "serif",
+   "yellow-highlight",
+   "minimal"
+  ],
+  "note": "A one-issue site that is just an essay in default-looking HTML: Times serif, blue links, the short story in a yellow highlight box, then numbered steps. The bare document is the credibility."
+ },
+ {
+  "site": "Portraits of Leadership",
+  "type": "landing",
+  "url": "https://portraitsofleadership.org",
+  "tags": [
+   "editorial",
+   "illustrated-portraits",
+   "serif-italic",
+   "sticky-intro",
+   "light",
+   "interview-series"
+  ],
+  "note": "An interview series whose homepage is the people: watercolour portraits staggered in two columns, each with name and role in small serif, beside a sticky italic serif title and intro. Click a face to read."
+ },
+ {
+  "site": "Stan Hema",
+  "type": "landing",
+  "url": "https://stanhema.com/de",
+  "tags": [
+   "studio",
+   "collage",
+   "dark-to-light",
+   "german",
+   "work-grid",
+   "image-cloud"
+  ],
+  "note": "A German agency opens with a cloud of project fragments (posters, photos, stickers) scattered on black around one sentence in a frosted box, then a plain two-column grid of projects with titles. The collage is the portfolio teaser."
  }
 ]

@@ -17462,6 +17462,125 @@
     }
   },
   {
+    "id": "archives-design-landing",
+    "site": "Archives Design",
+    "url": "https://archives.design",
+    "type": "landing",
+    "tags": [
+      "catalogue",
+      "collection",
+      "search-first",
+      "cover-grid",
+      "dark-tiles",
+      "light"
+    ],
+    "note": "The homepage is the collection: a search bar and five filters (classification, colours, year, language, availability), then a grid of scanned covers on dark tiles. No pitch, the archive is the argument.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/archives-design-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/archives-design-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Archives Design",
+      "fonts": [
+        "Work Sans"
+      ],
+      "type": {
+        "h1": null,
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "Work Sans",
+          "size": 17,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(26, 26, 26)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#282c3d",
+          "#f2f4f8",
+          "#eef2f8",
+          "#ffffff",
+          "#dfe4f0"
+        ],
+        "text": [
+          "#1a1a1a",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Classification",
+          "bg": "#dfe4f0",
+          "color": "#1a1a1a",
+          "radius": "4px 4px 0px 0px",
+          "height": 55,
+          "paddingX": 25,
+          "font": "Work Sans",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "Colours",
+          "bg": "#dfe4f0",
+          "color": "#1a1a1a",
+          "radius": "4px 4px 0px 0px",
+          "height": 55,
+          "paddingX": 25,
+          "font": "Work Sans",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "Year",
+          "bg": "#dfe4f0",
+          "color": "#1a1a1a",
+          "radius": "4px 4px 0px 0px",
+          "height": 55,
+          "paddingX": 25,
+          "font": "Work Sans",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "Language",
+          "bg": "#dfe4f0",
+          "color": "#1a1a1a",
+          "radius": "4px 4px 0px 0px",
+          "height": 55,
+          "paddingX": 25,
+          "font": "Work Sans",
+          "size": 17,
+          "weight": "400"
+        },
+        {
+          "label": "Availability",
+          "bg": "#dfe4f0",
+          "color": "#1a1a1a",
+          "radius": "4px 4px 0px 0px",
+          "height": 55,
+          "paddingX": 25,
+          "font": "Work Sans",
+          "size": 17,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1280
+    }
+  },
+  {
     "id": "are-na-landing",
     "site": "Are.na",
     "url": "https://www.are.na",
@@ -26887,6 +27006,87 @@
         ],
         "text": [
           "#131313"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
+    }
+  },
+  {
+    "id": "chrome-is-bad-landing",
+    "site": "Chrome is Bad",
+    "url": "https://chromeisbad.com",
+    "type": "landing",
+    "tags": [
+      "essay",
+      "single-issue",
+      "plain-html",
+      "serif",
+      "yellow-highlight",
+      "minimal"
+    ],
+    "note": "A one-issue site that is just an essay in default-looking HTML: Times serif, blue links, the short story in a yellow highlight box, then numbered steps. The bare document is the credibility.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/chrome-is-bad-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/chrome-is-bad-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Chrome is Bad",
+      "fonts": [
+        "Times New Roman"
+      ],
+      "type": {
+        "h1": {
+          "font": "Times New Roman",
+          "size": 43,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h2": {
+          "font": "Times New Roman",
+          "size": 32,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Times New Roman",
+          "size": 25,
+          "weight": "700",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Times New Roman",
+          "size": 21,
+          "weight": "400",
+          "lineHeight": 1.5,
+          "letterSpacing": "normal",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#ffffaa"
+        ],
+        "text": [
+          "#000000",
+          "#aaaaaa",
+          "#0000ee"
         ]
       },
       "buttons": [],
@@ -59438,6 +59638,92 @@
     }
   },
   {
+    "id": "knights-of-the-flexbox-table-landing",
+    "site": "Knights of the Flexbox Table",
+    "url": "https://knightsoftheflexboxtable.com",
+    "type": "landing",
+    "tags": [
+      "game",
+      "education",
+      "dark",
+      "pixel-art",
+      "interactive",
+      "dev-tool"
+    ],
+    "note": "Tailwind flexbox taught as a dungeon game: a pixel-art map, a code box to type classes into and a 'next dungeon' button. The lesson is played, banners and torches frame it.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/knights-of-the-flexbox-table-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1304
+      },
+      "mobile": {
+        "file": "screens/knights-of-the-flexbox-table-landing-mobile.jpg",
+        "width": 390,
+        "height": 2050
+      }
+    },
+    "tokens": {
+      "title": "Knights of the Flexbox table",
+      "fonts": [
+        "ui-sans-serif",
+        "MedievalSharp",
+        "ui-monospace"
+      ],
+      "type": {
+        "h1": {
+          "font": "MedievalSharp",
+          "size": 36,
+          "weight": "400",
+          "lineHeight": 1.11,
+          "letterSpacing": "normal",
+          "color": "rgb(245, 158, 11)"
+        },
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "MedievalSharp",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.33,
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)"
+        }
+      },
+      "colors": {
+        "background": "#111827",
+        "surfaces": [
+          "#111827",
+          "#e5e7eb",
+          "#ffffff",
+          "#6b7280",
+          "#efefef"
+        ],
+        "text": [
+          "#ffffff",
+          "#6b7280",
+          "#f59e0b",
+          "#3182ce"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Next Dungeon",
+          "bg": "#9ca3af",
+          "color": "#4b5563",
+          "radius": "8px",
+          "height": 40,
+          "paddingX": 8,
+          "font": "ui-sans-serif",
+          "size": 16,
+          "weight": "500"
+        }
+      ],
+      "contentWidth": null
+    }
+  },
+  {
     "id": "knock-landing",
     "site": "Knock",
     "url": "https://knock.app",
@@ -80042,6 +80328,114 @@
     }
   },
   {
+    "id": "startseite-landing",
+    "site": "Peter Kröner",
+    "url": "https://www.peterkroener.de",
+    "type": "landing",
+    "tags": [
+      "personal",
+      "serif",
+      "letter",
+      "paper-card",
+      "old-web",
+      "red-accent"
+    ],
+    "note": "A German developer's homepage is one long letter on a paper card: serif headline listing his expertise, bold first paragraph, 'Mieten Sie mich!' and a list of links in red. Reads as a person writing, not a template.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/startseite-landing-desktop.jpg",
+        "width": 1440,
+        "height": 1503
+      },
+      "mobile": {
+        "file": "screens/startseite-landing-mobile.jpg",
+        "width": 390,
+        "height": 1743
+      }
+    },
+    "tokens": {
+      "title": "Startseite • Peter Kröner • Webtechnologie",
+      "fonts": [
+        "Lato",
+        "Amiri"
+      ],
+      "type": {
+        "h1": {
+          "font": "Amiri",
+          "size": 20,
+          "weight": "400",
+          "lineHeight": 1.8,
+          "letterSpacing": "normal",
+          "color": "rgb(39, 37, 46)"
+        },
+        "h2": {
+          "font": "Amiri",
+          "size": 41,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(39, 37, 46)"
+        },
+        "h3": {
+          "font": "Amiri",
+          "size": 33,
+          "weight": "400",
+          "lineHeight": 1.3,
+          "letterSpacing": "normal",
+          "color": "rgb(39, 37, 46)"
+        },
+        "body": {
+          "font": "Lato",
+          "size": 23,
+          "weight": "700",
+          "lineHeight": 1.8,
+          "letterSpacing": "normal",
+          "color": "rgb(39, 37, 46)"
+        }
+      },
+      "colors": {
+        "background": "#f2f2f0",
+        "surfaces": [
+          "#ffffff",
+          "#27252e",
+          "#912121",
+          "#000000"
+        ],
+        "text": [
+          "#27252e",
+          "#8a1c1c",
+          "#ffffff"
+        ]
+      },
+      "buttons": [
+        {
+          "label": "Peter Kröner, Webtechnologie-Erklärbär",
+          "bg": "#912121",
+          "color": "#8a1c1c",
+          "radius": "0px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Amiri",
+          "size": 20,
+          "weight": "700"
+        },
+        {
+          "label": "Start",
+          "bg": "#000000",
+          "color": "#ffffff",
+          "radius": "0px",
+          "height": 68,
+          "paddingX": 0,
+          "font": "Amiri",
+          "size": 24,
+          "weight": "400"
+        }
+      ],
+      "contentWidth": 1000
+    }
+  },
+  {
     "id": "phantom-landing",
     "site": "Phantom",
     "url": "https://phantom.com",
@@ -83049,6 +83443,70 @@
       },
       "buttons": [],
       "contentWidth": 1536
+    }
+  },
+  {
+    "id": "portraits-of-leadership-landing",
+    "site": "Portraits of Leadership",
+    "url": "https://portraitsofleadership.org",
+    "type": "landing",
+    "tags": [
+      "editorial",
+      "illustrated-portraits",
+      "serif-italic",
+      "sticky-intro",
+      "light",
+      "interview-series"
+    ],
+    "note": "An interview series whose homepage is the people: watercolour portraits staggered in two columns, each with name and role in small serif, beside a sticky italic serif title and intro. Click a face to read.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/portraits-of-leadership-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/portraits-of-leadership-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Portraits of Leadership",
+      "fonts": [
+        "Copernicus",
+        "Maison"
+      ],
+      "type": {
+        "h1": {
+          "font": "Copernicus",
+          "size": 64,
+          "weight": "700",
+          "lineHeight": 1.1,
+          "letterSpacing": "normal",
+          "color": "rgba(0, 0, 0, 0.8)"
+        },
+        "h2": null,
+        "h3": null,
+        "body": {
+          "font": "Maison",
+          "size": 18,
+          "weight": "400",
+          "lineHeight": 1.66,
+          "letterSpacing": "normal",
+          "color": "rgba(0, 0, 0, 0.8)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [],
+        "text": [
+          "#000000"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": null
     }
   },
   {
@@ -96698,6 +97156,88 @@
         }
       ],
       "contentWidth": 1440
+    }
+  },
+  {
+    "id": "stan-hema-landing",
+    "site": "Stan Hema",
+    "url": "https://stanhema.com/de",
+    "type": "landing",
+    "tags": [
+      "studio",
+      "collage",
+      "dark-to-light",
+      "german",
+      "work-grid",
+      "image-cloud"
+    ],
+    "note": "A German agency opens with a cloud of project fragments (posters, photos, stickers) scattered on black around one sentence in a frosted box, then a plain two-column grid of projects with titles. The collage is the portfolio teaser.",
+    "captured": "2026-12-16",
+    "screens": {
+      "desktop": {
+        "file": "screens/stan-hema-landing-desktop.jpg",
+        "width": 1440,
+        "height": 3600
+      },
+      "mobile": {
+        "file": "screens/stan-hema-landing-mobile.jpg",
+        "width": 390,
+        "height": 2600
+      }
+    },
+    "tokens": {
+      "title": "Stan Hema — Markenagentur in Berlin für Strategie, Design, Transformation",
+      "fonts": [
+        "Unica77-Regular",
+        "Arial"
+      ],
+      "type": {
+        "h1": {
+          "font": "Unica77-Regular",
+          "size": 36,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.5652px",
+          "color": "rgb(255, 255, 255)"
+        },
+        "h2": {
+          "font": "Unica77-Regular",
+          "size": 28,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.4396px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "h3": {
+          "font": "Unica77-Regular",
+          "size": 48,
+          "weight": "400",
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.7536px",
+          "color": "rgb(0, 0, 0)"
+        },
+        "body": {
+          "font": "Unica77-Regular",
+          "size": 24,
+          "weight": "400",
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.3768px",
+          "color": "rgb(0, 0, 0)"
+        }
+      },
+      "colors": {
+        "background": "#ffffff",
+        "surfaces": [
+          "#000000",
+          "#ebebeb"
+        ],
+        "text": [
+          "#000000",
+          "#ffffff"
+        ]
+      },
+      "buttons": [],
+      "contentWidth": 936
     }
   },
   {
@@ -119944,319 +120484,6 @@
       },
       "buttons": [],
       "contentWidth": 850
-    }
-  },
-  {
-    "id": "archives-design-landing",
-    "site": "Archives Design",
-    "url": "https://archives.design",
-    "type": "landing",
-    "tags": [
-      "catalogue",
-      "collection",
-      "search-first",
-      "cover-grid",
-      "dark-tiles",
-      "light"
-    ],
-    "note": "The homepage is the collection: a search bar and five filters (classification, colours, year, language, availability), then a grid of scanned covers on dark tiles. No pitch, the archive is the argument.",
-    "captured": "2026-12-16",
-    "screens": {
-      "desktop": {
-        "file": "screens/archives-design-landing-desktop.jpg",
-        "width": 1440,
-        "height": 3600
-      },
-      "mobile": {
-        "file": "screens/archives-design-landing-mobile.jpg",
-        "width": 390,
-        "height": 2600
-      }
-    },
-    "tokens": {
-      "title": "Archives Design",
-      "fonts": [
-        "Work Sans"
-      ],
-      "type": {
-        "h1": null,
-        "h2": null,
-        "h3": null,
-        "body": {
-          "font": "Work Sans",
-          "size": 17,
-          "weight": "400",
-          "lineHeight": 1.5,
-          "letterSpacing": "normal",
-          "color": "rgb(26, 26, 26)"
-        }
-      },
-      "colors": {
-        "background": "#ffffff",
-        "surfaces": [
-          "#282c3d",
-          "#f2f4f8",
-          "#eef2f8",
-          "#ffffff",
-          "#dfe4f0"
-        ],
-        "text": [
-          "#1a1a1a",
-          "#ffffff"
-        ]
-      },
-      "buttons": [
-        {
-          "label": "Classification",
-          "bg": "#dfe4f0",
-          "color": "#1a1a1a",
-          "radius": "4px 4px 0px 0px",
-          "height": 55,
-          "paddingX": 25,
-          "font": "Work Sans",
-          "size": 17,
-          "weight": "400"
-        },
-        {
-          "label": "Colours",
-          "bg": "#dfe4f0",
-          "color": "#1a1a1a",
-          "radius": "4px 4px 0px 0px",
-          "height": 55,
-          "paddingX": 25,
-          "font": "Work Sans",
-          "size": 17,
-          "weight": "400"
-        },
-        {
-          "label": "Year",
-          "bg": "#dfe4f0",
-          "color": "#1a1a1a",
-          "radius": "4px 4px 0px 0px",
-          "height": 55,
-          "paddingX": 25,
-          "font": "Work Sans",
-          "size": 17,
-          "weight": "400"
-        },
-        {
-          "label": "Language",
-          "bg": "#dfe4f0",
-          "color": "#1a1a1a",
-          "radius": "4px 4px 0px 0px",
-          "height": 55,
-          "paddingX": 25,
-          "font": "Work Sans",
-          "size": 17,
-          "weight": "400"
-        },
-        {
-          "label": "Availability",
-          "bg": "#dfe4f0",
-          "color": "#1a1a1a",
-          "radius": "4px 4px 0px 0px",
-          "height": 55,
-          "paddingX": 25,
-          "font": "Work Sans",
-          "size": 17,
-          "weight": "400"
-        }
-      ],
-      "contentWidth": 1280
-    }
-  },
-  {
-    "id": "knights-of-the-flexbox-table-landing",
-    "site": "Knights of the Flexbox Table",
-    "url": "https://knightsoftheflexboxtable.com",
-    "type": "landing",
-    "tags": [
-      "game",
-      "education",
-      "dark",
-      "pixel-art",
-      "interactive",
-      "dev-tool"
-    ],
-    "note": "Tailwind flexbox taught as a dungeon game: a pixel-art map, a code box to type classes into and a 'next dungeon' button. The lesson is played, banners and torches frame it.",
-    "captured": "2026-12-16",
-    "screens": {
-      "desktop": {
-        "file": "screens/knights-of-the-flexbox-table-landing-desktop.jpg",
-        "width": 1440,
-        "height": 1304
-      },
-      "mobile": {
-        "file": "screens/knights-of-the-flexbox-table-landing-mobile.jpg",
-        "width": 390,
-        "height": 2050
-      }
-    },
-    "tokens": {
-      "title": "Knights of the Flexbox table",
-      "fonts": [
-        "ui-sans-serif",
-        "MedievalSharp",
-        "ui-monospace"
-      ],
-      "type": {
-        "h1": {
-          "font": "MedievalSharp",
-          "size": 36,
-          "weight": "400",
-          "lineHeight": 1.11,
-          "letterSpacing": "normal",
-          "color": "rgb(245, 158, 11)"
-        },
-        "h2": null,
-        "h3": null,
-        "body": {
-          "font": "MedievalSharp",
-          "size": 24,
-          "weight": "400",
-          "lineHeight": 1.33,
-          "letterSpacing": "normal",
-          "color": "rgb(255, 255, 255)"
-        }
-      },
-      "colors": {
-        "background": "#111827",
-        "surfaces": [
-          "#111827",
-          "#e5e7eb",
-          "#ffffff",
-          "#6b7280",
-          "#efefef"
-        ],
-        "text": [
-          "#ffffff",
-          "#6b7280",
-          "#f59e0b",
-          "#3182ce"
-        ]
-      },
-      "buttons": [
-        {
-          "label": "Next Dungeon",
-          "bg": "#9ca3af",
-          "color": "#4b5563",
-          "radius": "8px",
-          "height": 40,
-          "paddingX": 8,
-          "font": "ui-sans-serif",
-          "size": 16,
-          "weight": "500"
-        }
-      ],
-      "contentWidth": null
-    }
-  },
-  {
-    "id": "startseite-landing",
-    "site": "Peter Kröner",
-    "url": "https://www.peterkroener.de",
-    "type": "landing",
-    "tags": [
-      "personal",
-      "serif",
-      "letter",
-      "paper-card",
-      "old-web",
-      "red-accent"
-    ],
-    "note": "A German developer's homepage is one long letter on a paper card: serif headline listing his expertise, bold first paragraph, 'Mieten Sie mich!' and a list of links in red. Reads as a person writing, not a template.",
-    "captured": "2026-12-16",
-    "screens": {
-      "desktop": {
-        "file": "screens/startseite-landing-desktop.jpg",
-        "width": 1440,
-        "height": 1503
-      },
-      "mobile": {
-        "file": "screens/startseite-landing-mobile.jpg",
-        "width": 390,
-        "height": 1743
-      }
-    },
-    "tokens": {
-      "title": "Startseite • Peter Kröner • Webtechnologie",
-      "fonts": [
-        "Lato",
-        "Amiri"
-      ],
-      "type": {
-        "h1": {
-          "font": "Amiri",
-          "size": 20,
-          "weight": "400",
-          "lineHeight": 1.8,
-          "letterSpacing": "normal",
-          "color": "rgb(39, 37, 46)"
-        },
-        "h2": {
-          "font": "Amiri",
-          "size": 41,
-          "weight": "400",
-          "lineHeight": 1.3,
-          "letterSpacing": "normal",
-          "color": "rgb(39, 37, 46)"
-        },
-        "h3": {
-          "font": "Amiri",
-          "size": 33,
-          "weight": "400",
-          "lineHeight": 1.3,
-          "letterSpacing": "normal",
-          "color": "rgb(39, 37, 46)"
-        },
-        "body": {
-          "font": "Lato",
-          "size": 23,
-          "weight": "700",
-          "lineHeight": 1.8,
-          "letterSpacing": "normal",
-          "color": "rgb(39, 37, 46)"
-        }
-      },
-      "colors": {
-        "background": "#f2f2f0",
-        "surfaces": [
-          "#ffffff",
-          "#27252e",
-          "#912121",
-          "#000000"
-        ],
-        "text": [
-          "#27252e",
-          "#8a1c1c",
-          "#ffffff"
-        ]
-      },
-      "buttons": [
-        {
-          "label": "Peter Kröner, Webtechnologie-Erklärbär",
-          "bg": "#912121",
-          "color": "#8a1c1c",
-          "radius": "0px",
-          "height": 68,
-          "paddingX": 0,
-          "font": "Amiri",
-          "size": 20,
-          "weight": "700"
-        },
-        {
-          "label": "Start",
-          "bg": "#000000",
-          "color": "#ffffff",
-          "radius": "0px",
-          "height": 68,
-          "paddingX": 0,
-          "font": "Amiri",
-          "size": 24,
-          "weight": "400"
-        }
-      ],
-      "contentWidth": 1000
     }
   }
 ]
