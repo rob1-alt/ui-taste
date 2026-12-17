@@ -17551,5 +17551,96 @@
    "light"
   ],
   "note": "A grid of app icons is the index: pick Photoshop or Figma and get its shortcuts. Large recognisable icons make a catalogue scannable at a glance, the brand only takes a purple corner."
+ },
+ {
+  "site": "Design Principles",
+  "type": "landing",
+  "url": "https://principles.design",
+  "tags": [
+   "yellow-accent",
+   "stats-row",
+   "catalogue",
+   "light",
+   "giant-headline"
+  ],
+  "note": "A full yellow field with three huge counts (236 examples, 1661 principles, 200 creators) right under the title. When a collection is the product, its size is the hero statement, set as big as the headline."
+ },
+ {
+  "site": "Designercize",
+  "type": "landing",
+  "url": "https://designercize.com",
+  "tags": [
+   "retro",
+   "game-ui",
+   "purple",
+   "monospace",
+   "tool-hero"
+  ],
+  "note": "The whole app is one arcade cabinet: a green CRT screen deals the design prompt, chunky coloured buttons pick difficulty and run the timer. A practice tool styled as a game console makes the exercise feel like play before you read a word."
+ },
+ {
+  "site": "Devhints",
+  "type": "landing",
+  "url": "https://devhints.io",
+  "tags": [
+   "dark-mode",
+   "card-grid",
+   "catalogue",
+   "dev-tool",
+   "search-hero"
+  ],
+  "note": "Search box first, then a wall of dark cheat-sheet tiles, then a numbered trending list. A reference site opens on the way in (search and tiles), with no pitch at all."
+ },
+ {
+  "site": "Dixon & Moe",
+  "type": "landing",
+  "url": "https://dixonandmoe.com",
+  "tags": [
+   "studio",
+   "mono-labels",
+   "light",
+   "architecture",
+   "small-type"
+  ],
+  "note": "An engineering studio for architects lays out its page like a drawing sheet: tiny mono labels (CLIENT, VENTURE), numbered rows and one wireframe sculpture behind the case study title. Borrow the client's own document format to signal you speak their language."
+ },
+ {
+  "site": "Huge",
+  "type": "landing",
+  "url": "https://www.hugeinc.com",
+  "tags": [
+   "dark",
+   "giant-headline",
+   "pink-accent",
+   "agency",
+   "bold-typography"
+  ],
+  "note": "Huge sets 'We make things that matter to people.' screen-wide in white with one word in hot pink, then an arrow list of six links as the nav. One accent word in a giant statement does the branding. (Captured with a seasonal 'Chill.' holiday hero on top.)"
+ },
+ {
+  "site": "Koniku",
+  "type": "landing",
+  "url": "http://koniku.com",
+  "tags": [
+   "condensed-caps",
+   "purple",
+   "light",
+   "manifesto",
+   "bold-typography"
+  ],
+  "note": "Stacked condensed caps in black and purple ('YOUR BIOLOGICAL PROCESSING UNITS ARE HERE.') with a demo video right after. A strange deep-tech claim gets the loudest, plainest type, not an abstract 3D render."
+ },
+ {
+  "site": "devMode.fm",
+  "type": "landing",
+  "url": "https://devmode.fm",
+  "tags": [
+   "monospace",
+   "navy",
+   "yellow-accent",
+   "offset-boxes",
+   "podcast"
+  ],
+  "note": "devMode.fm builds every block as offset navy boxes with pink mono text and yellow tag chips, the player included. A podcast for developers looks like an editor theme, down to the episode list."
  }
 ]
