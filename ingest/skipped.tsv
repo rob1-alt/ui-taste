@@ -2796,3 +2796,70 @@ http://www.catalog.style	domain taken over by casino
 https://digitalpsychology.io	hero only
 https://jasperapp.io	generic app page
 http://stefanprosch.com	hero only on desktop
+http://studioregale.com	broken (URLError) (prefilter)
+https://digitaldesign.tools	broken (URLError) (prefilter)
+https://relayforfigma.com	redirects off-site (relay.graphics) (prefilter)
+https://2018.nightlybuild.io	broken (URLError) (prefilter)
+http://grid.kkuistore.com	broken (URLError) (prefilter)
+https://www.bakucitycircuit.com/en	broken (http 404) (prefilter)
+https://webmakerapp.com	broken (URLError) (prefilter)
+https://phase.com	redirects off-site (leasetoown.com) (prefilter)
+https://getpixelsnap.com/?ref=producthunt	redirects off-site (pixelsnap.com) (prefilter)
+https://mort-modern.losttype.com	broken (http 404) (prefilter)
+https://strapi.io	region or age gate (prefilter)
+https://archetypeapp.com	redirects off-site (nextelettronica.com) (prefilter)
+https://font-display.glitch.me	broken (http 410) (prefilter)
+https://photoshopfordesignerswhodontusephotoshop.com	broken (URLError) (prefilter)
+https://popmotion.io	bot wall (prefilter)
+http://mojs.io	redirects off-site (promo.worldofwarships.eu) (prefilter)
+https://technologiecluster-zug.ch	broken (URLError) (prefilter)
+https://www.uiengineering.de	broken (URLError) (prefilter)
+https://trends.uxdesign.cc	broken (http 404) (prefilter)
+https://tryarrive.com	redirects off-site (shop.com) (prefilter)
+https://messengerkids.com	broken (http 400) (prefilter)
+http://www.sketchcleaner.com	bot wall (cloudflare) (prefilter)
+http://wallpapers.strv.com	broken (URLError) (prefilter)
+https://hellobloom.io	bot wall (cloudflare) (prefilter)
+https://teletype.atom.io	redirects off-site (blog.github.com) (prefilter)
+https://plantapp.io	broken (URLError) (prefilter)
+http://www.rohanneilkapoor.com	broken (URLError) (prefilter)
+https://poly.google.com	broken (TimeoutError) (prefilter)
+https://sketchviewer.com	broken (URLError) (prefilter)
+https://viennesemodernism2018.info/de	broken (URLError) (prefilter)
+https://responsive-screenshots.com	broken (URLError) (prefilter)
+http://talebook.io	broken (http 523) (prefilter)
+https://sonarwhal.com	broken (URLError) (prefilter)
+http://gethead.info	bot wall (cloudflare) (prefilter)
+https://afriendofmine.nl	redirects off-site (dept.global) (prefilter)
+https://www.invisionapp.com/studio	redirects off-site (miro.com:443) (prefilter)
+http://frontendchecklist.com/?ref=producthunt	bot wall (prefilter)
+https://monkeylearn.com	redirects off-site (medallia.com) (prefilter)
+https://sketchapp.com	redirects off-site (sketch.com) (prefilter)
+https://www.acclaimcontractors.com.au	hero only
+http://www.bikepacking.com	generic media grid
+http://supportdetails.net	domain taken over by casino
+https://www.byte.no	generic agency
+https://craftcampaign.com	parked domain
+https://cssgrid.io	generic course page
+https://devone.at	hero only
+https://dixonschwabl.com	generic agency
+https://hike.one	generic agency
+http://www.hochburg.design	blank
+https://www.howtographql.com	generic tutorial index
+https://getkap.co	dated gradient template
+https://midnightsketch.com	generic blog
+https://mjml.io	generic SaaS
+https://www.nordweg.com	discount modal
+https://overflow.io	generic SaaS
+https://quokkajs.com	generic dev-tool page
+https://tatafriends.com	site private
+https://thepowerofserverless.info	spam blog
+https://webcode.tools	spam tool hub
+http://toyboxsystems.com	generic SaaS
+http://uclbranding.uefa.com	suspended
+http://www.uniplan.com	carousel-only agency
+https://vueds.com	generic feature grid
+https://vue-native.io	deprecated docs
+https://vuepress.vuejs.org	generic docs
+https://wallabyjs.com	generic dev-tool page
+https://wordcounter.io	ad-heavy tool

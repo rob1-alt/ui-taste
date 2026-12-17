@@ -17475,5 +17475,81 @@
    "illustration"
   ],
   "note": "An animation studio in orange and navy with loose drawn loops and blobs, a 'Hello! We are' card, then projects as rounded illustrated tiles. Two flat colours and hand-drawn lines carry the motion idea in a still page."
+ },
+ {
+  "site": "Laws of UX",
+  "type": "landing",
+  "url": "https://lawsofux.com",
+  "tags": [
+   "card-grid",
+   "illustration",
+   "colour-blocks",
+   "catalogue",
+   "beige"
+  ],
+  "note": "Every law gets its own flat geometric poster on a coloured card: a reference list becomes a wall of collectible tiles. When the content is a list of concepts, give each one a drawn emblem in one shared system, not an icon from a set."
+ },
+ {
+  "site": "ertdfgcvb",
+  "type": "landing",
+  "url": "https://ertdfgcvb.xyz",
+  "tags": [
+   "dark",
+   "monospace",
+   "ascii",
+   "studio",
+   "small-type"
+  ],
+  "note": "The whole studio site is columns of monospace text on black with ASCII art between them, like a terminal listing. A code-art studio shows its medium by building the page out of characters, no images needed."
+ },
+ {
+  "site": "Adele",
+  "type": "landing",
+  "url": "https://adele.uxpin.com",
+  "tags": [
+   "design-system",
+   "catalogue",
+   "project-table",
+   "dark",
+   "giant-wordmark"
+  ],
+  "note": "A giant wordmark over a dark table of 100+ design systems, one row each with the columns to compare. The dataset is the page: the table starts right under the hero and runs to the end."
+ },
+ {
+  "site": "Learn CSS Grid",
+  "type": "landing",
+  "url": "http://learncssgrid.com",
+  "tags": [
+   "tutorial",
+   "yellow-accent",
+   "light",
+   "code-sample"
+  ],
+  "note": "The title is spelled on yellow Scrabble-like tiles laid out on a grid, which is the subject itself; below, each lesson pairs one line of CSS with a live pink box diagram. Teach a layout tool with the layout, beside the code that made it."
+ },
+ {
+  "site": "CSS Gradient Generator",
+  "type": "landing",
+  "url": "https://cssgradient.io",
+  "tags": [
+   "tool-hero",
+   "product-ui",
+   "light",
+   "dev-tool"
+  ],
+  "note": "The generator itself is the hero, editor and CSS output right under a strip of the current gradient; the explanation comes after. A free tool's landing is the tool."
+ },
+ {
+  "site": "Shortcuts.design",
+  "type": "landing",
+  "url": "https://shortcuts.design",
+  "tags": [
+   "catalogue",
+   "app-icons",
+   "card-grid",
+   "purple-accent",
+   "light"
+  ],
+  "note": "A grid of app icons is the index: pick Photoshop or Figma and get its shortcuts. Large recognisable icons make a catalogue scannable at a glance, the brand only takes a purple corner."
  }
 ]
